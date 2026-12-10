@@ -1,0 +1,128 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background-color: #f7f9ff;
+    color: #111114;
+    font-family: 'Inter', 'Plus Jakarta Sans', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* GSAP ScrollSmoother base structure support */
+  #smooth-wrapper {
+    width: 100%;
+    min-height: 100vh;
+  }
+
+  #smooth-content {
+    width: 100%;
+    min-height: 100vh;
+    will-change: transform;
+    transform: translateZ(0);
+    backface-visibility: hidden;
+  }
+
+  /* Elements with native scroll inside smooth content (code editors, modals, textareas) */
+  [data-scroll-ignore],
+  textarea,
+  .native-scroll {
+    overscroll-behavior: contain;
+  }
+
+  /* Smooth color/bg transitions on interactive elements - exclude transform/opacity to allow 120fps GSAP hardware acceleration */
+  a, button, input, select, textarea, [role="button"] {
+    transition-property: color, background-color, border-color, box-shadow;
+    transition-duration: 150ms;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+/* ── Custom scrollbars ── */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(138, 141, 152, 0.2);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(138, 141, 152, 0.4);
+}
+
+/* ── Segment / filter chip active pill animation ── */
+@layer utilities {
+  .chip-active {
+    @apply bg-surface-dark text-on-primary font-semibold;
+    transition: background-color 200ms ease-out, color 200ms ease-out;
+  }
+  .chip-inactive {
+    @apply text-text-secondary hover:text-text-primary hover:bg-surface-container;
+    transition: background-color 200ms ease-out, color 200ms ease-out;
+  }
+}
+
+/* ── Smooth Dropdown Menu Animations ── */
+@keyframes dropdownFadeInScale {
+  0% {
+    opacity: 0;
+    transform: translateY(-8px) scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes drawerSlideDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-dropdown {
+  animation: dropdownFadeInScale 220ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  transform-origin: top right;
+  will-change: transform, opacity;
+}
+
+.animate-dropdown-left {
+  animation: dropdownFadeInScale 220ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  transform-origin: top left;
+  will-change: transform, opacity;
+}
+
+.animate-dropdown-center {
+  animation: dropdownFadeInScale 220ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  transform-origin: top center;
+  will-change: transform, opacity;
+}
+
+.animate-drawer-down {
+  animation: drawerSlideDown 260ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  will-change: transform, opacity;
+}
+
+.dropdown-item {
+  transition: all 160ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.dropdown-item:hover {
+  transform: translateX(3px);
+}

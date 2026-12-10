@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "primary": "#000000",
+          "error": "#ba1a1a",
+          "text-tertiary": "#B0B3BD",
+          "on-error": "#ffffff",
+          "border-subtle": "#ECECEF",
+          "tertiary-container": "#0a006b",
+          "surface-light": "#FFFFFF",
+          "surface-container-high": "#e6e8ee",
+          "on-primary-fixed": "#1a1b20",
+          "success-pill-bg": "#E4F7EC",
+          "on-secondary-container": "#007260",
+          "on-background": "#181c20",
+          "secondary-fixed-dim": "#53dcbf",
+          "avatar-ring-coral": "#F0A98A",
+          "warning-amber": "#F59E0B",
+          "primary-container": "#1a1b20",
+          "text-secondary": "#8A8D98",
+          "tertiary-fixed": "#e2dfff",
+          "secondary-container": "#73f9db",
+          "on-primary-container": "#83838a",
+          "success-green": "#1FAE5F",
+          "warning-pill-bg": "#FEF3C7",
+          "tertiary-fixed-dim": "#c1c1ff",
+          "on-tertiary-fixed-variant": "#322ebc",
+          "surface-dim": "#d8dae0",
+          "on-secondary-fixed-variant": "#005143",
+          "on-tertiary-container": "#7373fc",
+          "inverse-primary": "#c7c6cd",
+          "text-primary": "#111114",
+          "on-tertiary": "#ffffff",
+          "on-primary-fixed-variant": "#46464c",
+          "on-surface-variant": "#46464b",
+          "background": "#f7f9ff",
+          "on-error-container": "#93000a",
+          "primary-fixed-dim": "#c7c6cd",
+          "surface-bright": "#f7f9ff",
+          "primary-fixed": "#e3e1e9",
+          "tertiary": "#000000",
+          "on-surface": "#181c20",
+          "surface-container": "#eceef4",
+          "surface-tint": "#5e5e64",
+          "surface-container-highest": "#e0e2e8",
+          "on-tertiary-fixed": "#0a006b",
+          "outline-variant": "#c7c6cb",
+          "surface-dark": "#14151A",
+          "on-secondary": "#ffffff",
+          "secondary": "#006b5a",
+          "surface-container-lowest": "#ffffff",
+          "hero-mint": "#7CF0D6",
+          "inverse-surface": "#2d3135",
+          "error-container": "#ffdad6",
+          "secondary-fixed": "#73f9db",
+          "on-primary": "#ffffff",
+          "surface-variant": "#e0e2e8",
+          "on-secondary-fixed": "#00201a",
+          "surface-container-low": "#f1f3f9",
+          "outline": "#77767b",
+          "inverse-on-surface": "#eff1f7",
+          "surface": "#f7f9ff"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "space-lg": "1.5rem",
+          "margin": "2rem",
+          "gutter": "1.5rem",
+          "space-xs": "0.25rem",
+          "space-xl": "2rem",
+          "space-md": "1rem",
+          "space-sm": "0.5rem"
+        },
+        "fontFamily": {
+          "headline-hero-mobile": ["Plus Jakarta Sans"],
+          "label-pill": ["Plus Jakarta Sans"],
+          "headline-hero": ["Plus Jakarta Sans"],
+          "body-base": ["Inter"],
+          "title-sm": ["Plus Jakarta Sans"],
+          "headline-md": ["Plus Jakarta Sans"],
+          "headline-lg": ["Plus Jakarta Sans"],
+          "label-nav": ["Plus Jakarta Sans"],
+          "caption": ["Inter"],
+          "metric-display": ["Plus Jakarta Sans"],
+          "body-medium": ["Inter"]
+        },
+        "fontSize": {
+          "headline-hero-mobile": ["28px", {"lineHeight": "34px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+          "label-pill": ["12px", {"lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+          "headline-hero": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.03em", "fontWeight": "700"}],
+          "body-base": ["14px", {"lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400"}],
+          "title-sm": ["16px", {"lineHeight": "22px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+          "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+          "headline-lg": ["30px", {"lineHeight": "38px", "letterSpacing": "-0.025em", "fontWeight": "700"}],
+          "label-nav": ["13px", {"lineHeight": "18px", "letterSpacing": "-0.005em", "fontWeight": "500"}],
+          "caption": ["12px", {"lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "400"}],
+          "metric-display": ["26px", {"lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+          "body-medium": ["14px", {"lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "500"}]
+        }
+      }
+    }
+  }</script></head><body class="bg-surface-container-low font-body-base text-body-base text-text-primary antialiased selection:bg-secondary-container selection:text-text-primary"><aside class="fixed top-0 left-0 bottom-0 w-72 bg-surface-container-lowest z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col flex-1 min-h-0"><div class="h-16 px-space-lg flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><img alt="Minimalist geometric modern SaaS logo mark for CareerCopilot featuring a mint teal stylized dynamic dual-wing arrow or pilot chevron enclosed in an ultra-clean rounded geometric glyph, high contrast dark navy background with mint teal highlight.. Brand logo. - Primary color: #14151a
+- Font: plusJakartaSans
+- Mode: light
+- Roundness: rounded-md
+" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1XFADY6848Z778hQBDPvzKS7yzV21ZCTpS4FUOpe0U8bfarsdHNe-jOMfxHnGrgoZW0qazr0diP6Mp66u5vC-uOYJ6q4es4ZJAEQNZwk9KqfIi43cj1ydktkrDVgJLcBfp0oOuJxjnZnbnANNeYrnGZzFNob3zmZETPRGv-PP7WT_0N4vlbl6ssRjNAc3z_nG_nc6aoJKGdffBeIVeZKR68bVWBjixj4xIvwcCKYsPByKICYFoJxb0HOpzt"/><div class="flex flex-col min-w-0"><span class="font-title-sm text-title-sm text-text-primary tracking-tight truncate">CareerCopilot</span><span class="font-caption text-caption text-text-secondary -mt-1">Intelligence Suite</span></div></div><span class="bg-surface-container text-on-surface-variant font-label-pill text-label-pill px-2 py-0.5 rounded-full">AI v2.4</span></div><div class="flex-1 overflow-y-auto px-space-md py-space-sm space-y-space-lg"><div class="space-y-1"><div class="px-3 pb-1 font-label-pill text-label-pill text-text-tertiary uppercase tracking-wider">Workspace</div><nav class="space-y-1" data-active-classes="bg-surface-dark text-on-primary font-body-medium shadow-sm"><a class="flex items-center gap-space-sm px-3 py-2 rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-body-medium text-body-medium" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[20px]">dashboard</span><span>Dashboard</span></a><a class="flex items-center gap-space-sm px-3 py-2 rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-body-medium text-body-medium" data-path="resume-library" href="#"><span class="material-symbols-outlined text-[20px]">description</span><span>Resume Library</span></a><a aria-current="page" class="flex items-center gap-space-sm px-3 py-2 rounded-xl transition-all bg-surface-dark text-on-primary font-body-medium shadow-sm" data-path="jobs" href="#"><span class="material-symbols-outlined text-[20px]">work</span><span>Jobs</span></a><a class="flex items-center gap-space-sm px-3 py-2 rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-body-medium text-body-medium" data-path="application-tracker" href="#"><span class="material-symbols-outlined text-[20px]">view_kanban</span><span>Applications</span></a><a class="flex items-center gap-space-sm px-3 py-2 rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-body-medium text-body-medium" data-path="interview-prep" href="#"><span class="material-symbols-outlined text-[20px]">forum</span><span>Interview Prep</span></a><a class="flex items-center gap-space-sm px-3 py-2 rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-body-medium text-body-medium" data-path="analytics" href="#"><span class="material-symbols-outlined text-[20px]">insights</span><span>Analytics</span></a></nav></div><div class="space-y-1"><div class="px-3 pb-1 font-label-pill text-label-pill text-text-tertiary uppercase tracking-wider">System</div><nav class="space-y-1" data-active-classes="bg-surface-dark text-on-primary font-body-medium shadow-sm"><a class="flex items-center gap-space-sm px-3 py-2 rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-body-medium text-body-medium" data-path="settings" href="#"><span class="material-symbols-outlined text-[20px]">settings</span><span>Settings</span></a><a class="flex items-center gap-space-sm px-3 py-2 rounded-xl text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all font-body-medium text-body-medium" data-path="help" href="#"><span class="material-symbols-outlined text-[20px]">help</span><span>Help &amp; Support</span></a></nav></div></div></div><div class="p-space-md bg-surface-container-lowest"><div class="bg-surface-container-low p-space-sm rounded-xl flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><div class="relative flex-shrink-0"><div class="w-9 h-9 rounded-full bg-surface-dark flex items-center justify-center ring-2 ring-avatar-ring-coral"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><span class="absolute -bottom-0.5 -right-0.5 w-2.5 h-2.5 bg-success-green rounded-full ring-2 ring-surface-container-lowest"></span></div><div class="flex flex-col min-w-0"><div class="flex items-center gap-1.5"><span class="font-title-sm text-title-sm text-text-primary truncate">Alex Morgan</span></div><div class="flex items-center gap-1.5"><span class="font-caption text-caption text-text-secondary truncate">Senior Frontend · L5</span></div></div></div><button class="text-on-surface-variant hover:text-text-primary p-1 rounded-lg hover:bg-surface-container transition-colors flex-shrink-0" type="button"><span class="material-symbols-outlined text-[20px]">logout</span></button></div><div class="mt-space-xs px-1 flex items-center justify-between"><span class="bg-success-pill-bg text-success-green font-label-pill text-label-pill px-2 py-0.5 rounded-full flex items-center gap-1">✦ Pro Member</span><span class="font-caption text-caption text-text-secondary">840 / 1000 Credits</span></div></div></aside><div class="pl-72 flex flex-col min-h-screen"><header class="fixed top-0 right-0 left-72 h-16 bg-surface-container-lowest/90 backdrop-blur-xl z-40 shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 w-full px-space-xl flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-sm text-text-secondary min-w-0"><img alt="Minimalist geometric modern SaaS logo mark for CareerCopilot featuring a mint teal stylized dynamic dual-wing arrow or pilot chevron enclosed in an ultra-clean rounded geometric glyph, high contrast dark navy background with mint teal highlight.. Brand logo. - Primary color: #14151a
+- Font: plusJakartaSans
+- Mode: light
+- Roundness: rounded-md
+" class="h-6 w-auto object-contain opacity-80 md:hidden" src="https://lh3.googleusercontent.com/aida/AEtjO1XFADY6848Z778hQBDPvzKS7yzV21ZCTpS4FUOpe0U8bfarsdHNe-jOMfxHnGrgoZW0qazr0diP6Mp66u5vC-uOYJ6q4es4ZJAEQNZwk9KqfIi43cj1ydktkrDVgJLcBfp0oOuJxjnZnbnANNeYrnGZzFNob3zmZETPRGv-PP7WT_0N4vlbl6ssRjNAc3z_nG_nc6aoJKGdffBeIVeZKR68bVWBjixj4xIvwcCKYsPByKICYFoJxb0HOpzt"/><div class="flex items-center gap-2 font-body-medium text-body-medium text-text-primary"><span class="text-text-tertiary">Workspace</span><span class="material-symbols-outlined text-[16px] text-text-tertiary">chevron_right</span><span class="font-title-sm text-title-sm text-text-primary">Executive Career Dashboard</span></div></div><div class="flex items-center gap-space-md"><div class="hidden md:flex items-center gap-space-sm bg-surface-container-low px-space-md py-1.5 rounded-full text-text-secondary hover:text-text-primary transition-colors cursor-pointer"><span class="material-symbols-outlined text-[18px]">search</span><span class="font-body-base text-body-base text-text-tertiary">Search role, resumes, metrics...</span><kbd class="bg-surface-container text-on-surface-variant font-label-pill text-label-pill px-1.5 py-0.5 rounded">⌘K</kbd></div><div class="flex items-center gap-space-xs"><button class="relative p-2 rounded-full text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-2 right-2 w-2 h-2 bg-warning-amber rounded-full ring-2 ring-surface-container-lowest"></span></button><button class="p-2 rounded-full text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">tune</span></button></div><button class="bg-surface-dark hover:bg-primary-container text-on-primary font-body-medium text-body-medium px-space-md py-2 rounded-full flex items-center gap-1.5 transition-all shadow-sm" type="button"><span class="material-symbols-outlined text-[18px]">add</span><span>Quick Action</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ring-2 ring-avatar-ring-coral"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-16 bg-surface-container-low min-h-screen px-space-xl py-space-xl"><div class="flex flex-col w-full space-y-space-xl">
+<!-- Top Header & View Action Controls -->
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div class="space-y-1">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-lg text-headline-lg text-text-primary tracking-tight">Saved Jobs &amp; Intelligence</span>
+<span class="bg-surface-container text-on-surface-variant font-label-pill text-label-pill px-2.5 py-0.5 rounded-full">4 Active Analyses</span>
+</div>
+<p class="font-body-base text-body-base text-text-secondary max-w-2xl">
+        Every job description you've analyzed and scored against your active resumes with neural ATS calibration.
+      </p>
+</div>
+<!-- Segmented Control & Primary Action -->
+<div class="flex items-center gap-space-sm self-start md:self-auto flex-wrap sm:flex-nowrap">
+<div class="bg-surface-container p-1 rounded-full flex items-center shadow-sm">
+<button class="bg-surface-dark text-on-primary font-body-medium text-body-medium px-4 py-1.5 rounded-full flex items-center gap-1.5 transition-all" id="viewTableBtn" type="button">
+<span class="material-symbols-outlined text-[18px]">table_rows</span>
+<span>Table View</span>
+</button>
+<button class="text-text-secondary hover:text-text-primary font-body-medium text-body-medium px-4 py-1.5 rounded-full flex items-center gap-1.5 transition-all" id="viewCardBtn" type="button">
+<span class="material-symbols-outlined text-[18px]">grid_view</span>
+<span>Card View</span>
+</button>
+</div>
+<button class="bg-surface-dark hover:bg-primary-container text-on-primary font-body-medium text-body-medium px-5 py-2.5 rounded-full flex items-center gap-2 shadow-sm transition-all hover:scale-[1.01]" onclick="document.getElementById('quickAnalyzeDrawer').classList.toggle('hidden')" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>Analyze New Job</span>
+</button>
+</div>
+</div>
+<!-- Metric Quick Glances (Fintech bento card trio inspired by reference visual) -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-space-lg">
+<!-- Stat 1: Overall Match Index -->
+<div class="bg-surface-container-lowest p-space-md rounded-2xl shadow-sm flex flex-col justify-between space-y-space-sm hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between">
+<span class="font-caption text-caption text-text-secondary uppercase font-medium tracking-wider">Avg ATS Match</span>
+<div class="w-7 h-7 rounded-full bg-surface-container flex items-center justify-center text-text-primary">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+</div>
+</div>
+<div>
+<div class="flex items-baseline gap-2">
+<span class="font-metric-display text-metric-display text-text-primary">87.2%</span>
+<span class="bg-success-pill-bg text-success-green font-label-pill text-label-pill px-2 py-0.5 rounded-full">+5.9%</span>
+</div>
+<span class="font-caption text-caption text-text-secondary">vs previous iteration</span>
+</div>
+<div class="bg-surface-dark p-2.5 rounded-xl flex items-center justify-between mt-1 text-on-primary">
+<div class="flex items-center gap-2">
+<span class="inline-block w-2 h-2 rounded-full bg-hero-mint"></span>
+<span class="font-caption text-caption text-on-primary-container">Frontend v3.2</span>
+</div>
+<span class="font-label-pill text-label-pill text-hero-mint font-semibold">Calibrated</span>
+</div>
+</div>
+<!-- Stat 2: Pipeline Velocity -->
+<div class="bg-surface-container-lowest p-space-md rounded-2xl shadow-sm flex flex-col justify-between space-y-space-sm hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between">
+<span class="font-caption text-caption text-text-secondary uppercase font-medium tracking-wider">Applications Tracked</span>
+<div class="w-7 h-7 rounded-full bg-surface-container flex items-center justify-center text-text-primary">
+<span class="material-symbols-outlined text-[16px]">send</span>
+</div>
+</div>
+<div>
+<div class="flex items-baseline gap-2">
+<span class="font-metric-display text-metric-display text-text-primary">12</span>
+<span class="bg-success-pill-bg text-success-green font-label-pill text-label-pill px-2 py-0.5 rounded-full">3 Active</span>
+</div>
+<span class="font-caption text-caption text-text-secondary">75% response rate</span>
+</div>
+<div class="bg-secondary-container/40 p-2.5 rounded-xl flex items-center justify-between mt-1">
+<span class="font-caption text-caption text-on-secondary-container font-medium">1 In Final Stage</span>
+<span class="material-symbols-outlined text-secondary text-[16px]">trending_up</span>
+</div>
+</div>
+<!-- Stat 3: Highest Scoring Pipeline -->
+<div class="bg-surface-container-lowest p-space-md rounded-2xl shadow-sm flex flex-col justify-between space-y-space-sm hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between">
+<span class="font-caption text-caption text-text-secondary uppercase font-medium tracking-wider">Top Prospect</span>
+<div class="w-7 h-7 rounded-full bg-surface-container flex items-center justify-center text-text-primary">
+<span class="material-symbols-outlined text-[16px]">star</span>
+</div>
+</div>
+<div>
+<div class="flex items-baseline gap-2">
+<span class="font-metric-display text-metric-display text-text-primary">94%</span>
+<span class="bg-success-pill-bg text-success-green font-label-pill text-label-pill px-2 py-0.5 rounded-full">Linear</span>
+</div>
+<span class="font-caption text-caption text-text-secondary">Offer extended stage</span>
+</div>
+<div class="bg-surface-dark p-2.5 rounded-xl flex items-center justify-between mt-1 text-on-primary">
+<span class="font-caption text-caption text-hero-mint">Zero keyword deficits</span>
+<span class="material-symbols-outlined text-hero-mint text-[16px]">check_circle</span>
+</div>
+</div>
+<!-- Stat 4: AI Copilot Optimization Module -->
+<div class="bg-surface-dark text-on-primary p-space-md rounded-2xl shadow-sm flex flex-col justify-between relative overflow-hidden">
+<div class="absolute -right-6 -bottom-6 w-24 h-24 rounded-full bg-hero-mint/10 blur-xl pointer-events-none"></div>
+<div class="flex items-center justify-between">
+<span class="font-label-pill text-label-pill text-hero-mint flex items-center gap-1 font-semibold">✦ Copilot Insights</span>
+<span class="bg-surface-container-high/20 px-2 py-0.5 rounded-full font-caption text-caption text-on-primary">1 Update</span>
+</div>
+<div class="my-1">
+<p class="font-title-sm text-title-sm leading-snug">Add AWS &amp; Docker keywords to Netflix JD</p>
+<span class="font-caption text-caption text-on-primary-container">+14% projected match boost</span>
+</div>
+<button class="w-full bg-hero-mint hover:bg-secondary-fixed-dim text-surface-dark font-body-medium text-body-medium py-1.5 px-3 rounded-full flex items-center justify-center gap-1.5 transition-all text-center" type="button">
+<span>Auto-Align Resume</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Quick Analyzer Collapsible Input Strip -->
+<div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm space-y-space-sm transition-all" id="quickAnalyzeDrawer">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-surface-dark text-hero-mint flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">bolt</span>
+</div>
+<div>
+<span class="font-title-sm text-title-sm text-text-primary">Instant JD Ingestion &amp; Calibration</span>
+<p class="font-caption text-caption text-text-secondary">Paste a job posting URL (LinkedIn, Indeed, Greenhouse, Lever) or raw JD text for real-time gap scoring.</p>
+</div>
+</div>
+<span class="bg-success-pill-bg text-success-green font-label-pill text-label-pill px-2.5 py-1 rounded-full flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-success-green animate-pulse"></span> ATS Model 2.4 Ready
+      </span>
+</div>
+<div class="flex flex-col sm:flex-row items-center gap-space-sm pt-2">
+<div class="relative flex-1 w-full">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-text-tertiary text-[20px]">link</span>
+<input class="w-full bg-surface-container-low focus:bg-surface-container-lowest pl-11 pr-4 py-2.5 rounded-full font-body-base text-body-base text-text-primary placeholder:text-text-tertiary outline-none transition-all shadow-inner focus:shadow-sm" placeholder="https://boards.greenhouse.io/company/jobs/..." type="text"/>
+</div>
+<div class="flex items-center gap-space-sm w-full sm:w-auto justify-end">
+<button class="bg-surface-container hover:bg-surface-container-high text-text-primary font-body-medium text-body-medium px-4 py-2.5 rounded-full transition-all flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[18px]">notes</span>
+<span>Paste Text</span>
+</button>
+<button class="bg-surface-dark hover:bg-primary-container text-on-primary font-body-medium text-body-medium px-6 py-2.5 rounded-full transition-all flex items-center gap-2 shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px]">auto_awesome</span>
+<span>Analyze Now</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Search, Filter & View Manipulation Controls -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md bg-surface-container-lowest p-space-md rounded-2xl shadow-sm">
+<!-- Search Bar -->
+<div class="relative flex-1 max-w-md">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-text-tertiary text-[20px]">search</span>
+<input class="w-full bg-surface-container-low pl-11 pr-4 py-2 rounded-full font-body-base text-body-base text-text-primary placeholder:text-text-tertiary outline-none focus:bg-surface-container transition-all" placeholder="Search by job title, company, or tech stack..." type="text"/>
+</div>
+<!-- Filter Pills Group -->
+<div class="flex items-center gap-2 overflow-x-auto pb-1 lg:pb-0 scrollbar-none">
+<button class="bg-surface-dark text-on-primary font-label-pill text-label-pill px-3.5 py-1.5 rounded-full whitespace-nowrap shadow-sm" type="button">All Match Scores (4)</button>
+<button class="bg-surface-container hover:bg-surface-container-high text-text-secondary hover:text-text-primary font-label-pill text-label-pill px-3.5 py-1.5 rounded-full whitespace-nowrap transition-colors" type="button">High Match (&gt;80%)</button>
+<button class="bg-surface-container hover:bg-surface-container-high text-text-secondary hover:text-text-primary font-label-pill text-label-pill px-3.5 py-1.5 rounded-full whitespace-nowrap transition-colors" type="button">Active Applications</button>
+<button class="bg-surface-container hover:bg-surface-container-high text-text-secondary hover:text-text-primary font-label-pill text-label-pill px-3.5 py-1.5 rounded-full whitespace-nowrap transition-colors flex items-center gap-1" type="button">
+<span class="w-2 h-2 rounded-full bg-warning-amber"></span> Needs Attention
+      </button>
+</div>
+<!-- Sort Dropdown Trigger -->
+<div class="flex items-center gap-2 self-end lg:self-auto">
+<span class="font-caption text-caption text-text-secondary whitespace-nowrap">Sort:</span>
+<button class="bg-surface-container hover:bg-surface-container-high px-3.5 py-1.5 rounded-full font-body-medium text-body-medium text-text-primary flex items-center gap-1.5 transition-all" type="button">
+<span>Highest Match First</span>
+<span class="material-symbols-outlined text-[16px] text-text-secondary">expand_more</span>
+</button>
+</div>
+</div>
+<!-- Primary Main Split Area: Jobs List / Table + Inspection Panel -->
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-space-lg items-start">
+<!-- Left / Center: Saved Jobs Container (8 cols) -->
+<div class="xl:col-span-8 flex flex-col space-y-space-md">
+<!-- Main Table Container Card -->
+<div class="bg-surface-container-lowest rounded-2xl shadow-sm overflow-hidden">
+<div class="p-space-lg flex items-center justify-between">
+<div>
+<span class="font-title-sm text-title-sm text-text-primary">Analyzed Job Opportunities</span>
+<p class="font-caption text-caption text-text-secondary">Click any job row to inspect neural score break-outs and keyword alignment.</p>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-caption text-caption text-text-secondary">Active Resume:</span>
+<span class="bg-surface-container px-2.5 py-1 rounded-full font-label-pill text-label-pill text-text-primary font-medium">Frontend v3.2 (Primary)</span>
+</div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left font-body-base text-body-base">
+<thead>
+<tr class="bg-surface-container-low text-text-secondary font-label-pill text-label-pill uppercase tracking-wider">
+<th class="py-3 px-space-md font-semibold">Job Title &amp; Company</th>
+<th class="py-3 px-space-md font-semibold">Date Analyzed</th>
+<th class="py-3 px-space-md font-semibold">Target Resume</th>
+<th class="py-3 px-space-md font-semibold">ATS Match Score</th>
+<th class="py-3 px-space-md font-semibold">Status</th>
+<th class="py-3 px-space-md text-right font-semibold">Actions</th>
+</tr>
+</thead>
+<tbody class="text-text-primary">
+<!-- Row 1: Google (Active / Selected) -->
+<tr class="hover:bg-surface-container-low/70 transition-colors cursor-pointer bg-surface-container-low/40">
+<td class="py-4 px-space-md">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-surface-dark flex items-center justify-center flex-shrink-0 text-hero-mint font-title-sm text-title-sm font-bold shadow-sm">
+                      G
+                    </div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-sm text-title-sm text-text-primary truncate">Senior Frontend Developer</span>
+<span class="font-caption text-caption text-text-secondary truncate">Google · Mountain View, CA (Hybrid)</span>
+</div>
+</div>
+</td>
+<td class="py-4 px-space-md font-caption text-caption text-text-secondary whitespace-nowrap">
+                  Oct 14, 2024
+                </td>
+<td class="py-4 px-space-md whitespace-nowrap">
+<span class="bg-surface-container text-text-primary font-caption text-caption px-2.5 py-1 rounded-full">Frontend v3.2</span>
+</td>
+<td class="py-4 px-space-md whitespace-nowrap">
+<div class="flex items-center gap-2">
+<div class="w-9 h-9 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container font-label-pill text-label-pill font-bold">
+                      91%
+                    </div>
+<span class="font-caption text-caption text-secondary font-medium">High Calibration</span>
+</div>
+</td>
+<td class="py-4 px-space-md whitespace-nowrap">
+<span class="bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-pill text-label-pill px-3 py-1 rounded-full inline-flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-on-tertiary-fixed-variant"></span>
+                    Interview Scheduled
+                  </span>
+</td>
+<td class="py-4 px-space-md text-right whitespace-nowrap">
+<div class="flex items-center justify-end gap-2">
+<button class="bg-surface-dark hover:bg-primary-container text-on-primary font-label-pill text-label-pill px-3 py-1.5 rounded-full transition-all" type="button">View Analysis</button>
+<button class="bg-surface-container hover:bg-surface-container-high text-text-primary font-label-pill text-label-pill px-3 py-1.5 rounded-full transition-all" type="button">Track</button>
+</div>
+</td>
+</tr>
+<!-- Row 2: Stripe -->
+<tr class="hover:bg-surface-container-low/70 transition-colors cursor-pointer">
+<td class="py-4 px-space-md">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-surface-container flex items-center justify-center flex-shrink-0 text-text-primary font-title-sm text-title-sm font-bold shadow-sm">
+                      S
+                    </div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-sm text-title-sm text-text-primary truncate">Staff UI Engineer</span>
+<span class="font-caption text-caption text-text-secondary truncate">Stripe · San Francisco, CA (Remote)</span>
+</div>
+</div>
+</td>
+<td class="py-4 px-space-md font-caption text-caption text-text-secondary whitespace-nowrap">
+                  Oct 10, 2024
+                </td>
+<td class="py-4 px-space-md whitespace-nowrap">
+<span class="bg-surface-container text-text-primary font-caption text-caption px-2.5 py-1 rounded-full">Frontend v3.2</span>
+</td>
+<td class="py-4 px-space-md whitespace-nowrap">
+<div class="flex items-center gap-2">
+<div class="w-9 h-9 rounded-full bg-secondary-container/70 flex items-center justify-center text-on-secondary-container font-label-pill text-label-pill font-bold">
+                      86%
+                    </div>
+<span class="font-caption text-caption text-success-green font-medium">Strong Match</span>
+</div>
+</td>
+<td class="py-4 px-space-md whitespace-nowrap">
+<span class="bg-success-pill-bg text-success-green font-label-pill text-label-pill px-3 py-1 rounded-full inline-flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-success-green"></span>
+                    Applied · Oct 10
+                  </span>
+</td>
+<td class="py-4 px-space-md text-right whitespace-nowrap">
+<div class="flex items-center justify-end gap-2">
+<button class="bg-surface-container hover:bg-surface-container-high text-text-primary font-label-pill text-label-pill px-3 py-1.5 rounded-full transition-all" type="button">View Analysis</button>
+<button class="bg-surface-container hover:bg-surface-container-high text-text-primary font-label-pill text-label-pill px-3 py-1.5 rounded-full transition-all" type="button">Update</button>
+</div>
+</td>
+</tr>
+<!-- Row 3: Netflix -->
+<tr class="hover:bg-surface-container-low/70 transition-colors cursor-pointer">
+<td class="py-4 px-space-md">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-error-container text-on-error-container flex items-center justify-center flex-shrink-0 font-title-sm text-title-sm font-bold shadow-sm">
+                      N
+                    </div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-sm text-title-sm text-text-primary truncate">Lead Frontend Architect</span>
+<span class="font-caption text-caption text-text-secondary truncate">Netflix · Los Gatos, CA</span>
+</div>
+</div>
+</td>
+<td class="py-4 px-space-md font-caption text-caption text-text-secondary whitespace-nowrap">
+                  Oct 08, 2024
+                </td>
+<td class="py-4 px-space-md whitespace-nowrap">
+<span class="bg-surface-container text-text-primary font-caption text-caption px-2.5 py-1 rounded-full">Full Stack v2.0</span>
+</td>
+<td class="py-4 px-space-md whitespace-nowrap">
+<div class="flex items-center gap-2">
+<div class="w-9 h-9 rounded-full bg-warning-pill-bg flex items-center justify-center text-warning-amber font-label-pill text-label-pill font-bold">
+                      78%
+                    </div>
+<span class="font-caption text-caption text-warning-amber font-medium">Gap Detected</span>
+</div>
+</td>
+<td class="py-4 px-space-md whitespace-nowrap">
+<span class="bg-surface-container text-text-secondary font-label-pill text-label-pill px-3 py-1 rounded-full inline-flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-text-tertiary"></span>
+                    Saved (Not Applied)
+                  </span>
+</td>
+<td class="py-4 px-space-md text-right whitespace-nowrap">
+<button class="text-secondary hover:text-on-secondary-container font-label-pill text-label-pill font-medium hover:underline inline-flex items-center gap-1" type="button">
+<span>Track this application</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</button>
+</td>
+</tr>
+<!-- Row 4: Linear -->
+<tr class="hover:bg-surface-container-low/70 transition-colors cursor-pointer">
+<td class="py-4 px-space-md">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-surface-dark text-hero-mint flex items-center justify-center flex-shrink-0 font-title-sm text-title-sm font-bold shadow-sm">
+                      L
+                    </div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-sm text-title-sm text-text-primary truncate">Product Engineer</span>
+<span class="font-caption text-caption text-text-secondary truncate">Linear · Remote</span>
+</div>
+</div>
+</td>
+<td class="py-4 px-space-md font-caption text-caption text-text-secondary whitespace-nowrap">
+                  Sep 28, 2024
+                </td>
+<td class="py-4 px-space-md whitespace-nowrap">
+<span class="bg-surface-container text-text-primary font-caption text-caption px-2.5 py-1 rounded-full">Frontend v3.2</span>
+</td>
+<td class="py-4 px-space-md whitespace-nowrap">
+<div class="flex items-center gap-2">
+<div class="w-9 h-9 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container font-label-pill text-label-pill font-bold">
+                      94%
+                    </div>
+<span class="bg-success-pill-bg text-success-green font-label-pill text-label-pill px-2 py-0.5 rounded-full">Star Match</span>
+</div>
+</td>
+<td class="py-4 px-space-md whitespace-nowrap">
+<span class="bg-success-pill-bg text-success-green font-label-pill text-label-pill px-3 py-1 rounded-full inline-flex items-center gap-1.5 font-semibold">
+<span class="material-symbols-outlined text-[14px]">celebration</span>
+                    Offer Extended
+                  </span>
+</td>
+<td class="py-4 px-space-md text-right whitespace-nowrap">
+<button class="bg-surface-dark hover:bg-primary-container text-on-primary font-label-pill text-label-pill px-3 py-1.5 rounded-full transition-all inline-flex items-center gap-1" type="button">
+<span>View Offer Details</span>
+<span class="material-symbols-outlined text-[14px]">verified</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="p-space-md bg-surface-container-low flex items-center justify-between text-text-secondary font-caption text-caption">
+<span>Showing 4 of 4 calibrated job analyses</span>
+<div class="flex items-center gap-2">
+<button class="p-1 rounded hover:bg-surface-container text-text-primary disabled:opacity-40" disabled="" type="button">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+</button>
+<span class="font-medium text-text-primary">Page 1 of 1</span>
+<button class="p-1 rounded hover:bg-surface-container text-text-primary disabled:opacity-40" disabled="" type="button">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Quick Tips Card Inspired by High-Contrast Reference Panels -->
+<div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm flex flex-col md:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-2xl bg-surface-dark flex items-center justify-center text-hero-mint flex-shrink-0">
+<span class="material-symbols-outlined text-[24px]">psychology</span>
+</div>
+<div>
+<span class="font-title-sm text-title-sm text-text-primary">ATS Calibration Engine Sync</span>
+<p class="font-body-base text-body-base text-text-secondary">Your target resumes are auto-scanned across 14 top applicant tracking systems (Workday, Greenhouse, Taleo, Ashby).</p>
+</div>
+</div>
+<button class="bg-surface-container hover:bg-surface-container-high text-text-primary font-body-medium text-body-medium px-4 py-2 rounded-full whitespace-nowrap transition-all" type="button">
+          Manage ATS Presets
+        </button>
+</div>
+</div>
+<!-- Right: Deep Inspection Panel (4 cols) -->
+<div class="xl:col-span-4 space-y-space-lg">
+<!-- Docked Summary Card: Google Frontend Developer -->
+<div class="bg-surface-container-lowest rounded-2xl shadow-sm p-space-lg space-y-space-lg">
+<!-- Job Header & Badge -->
+<div class="flex items-start justify-between gap-space-sm">
+<div class="space-y-1">
+<div class="flex items-center gap-2">
+<span class="bg-surface-container text-on-surface-variant font-label-pill text-label-pill px-2.5 py-0.5 rounded-full">Active Inspect</span>
+<span class="font-caption text-caption text-text-tertiary">#JD-8941</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-text-primary tracking-tight">Google — Senior Frontend Developer</h3>
+<p class="font-caption text-caption text-text-secondary">Mountain View, CA · Hybrid · Target: Frontend v3.2</p>
+</div>
+<div class="w-12 h-12 rounded-2xl bg-surface-dark flex items-center justify-center text-hero-mint font-bold text-headline-md flex-shrink-0 shadow-sm">
+            G
+          </div>
+</div>
+<!-- Metric Breakdown Pods (Reference style with dark pod aesthetic) -->
+<div class="bg-surface-dark text-on-primary p-space-md rounded-2xl space-y-space-md relative overflow-hidden">
+<div class="flex items-center justify-between">
+<span class="font-caption text-caption text-on-primary-container uppercase font-semibold tracking-wider">Calibration Breakdown</span>
+<span class="font-label-pill text-label-pill text-hero-mint bg-surface-container-high/10 px-2 py-0.5 rounded-full">Neural Match</span>
+</div>
+<!-- Circular Metric Progress visual -->
+<div class="grid grid-cols-2 gap-3 pt-1">
+<div class="bg-surface-container-high/10 p-3 rounded-xl">
+<span class="font-caption text-caption text-on-primary-container block">Overall Match</span>
+<span class="font-metric-display text-metric-display text-on-primary">82%</span>
+<div class="w-full bg-surface-container-high/20 h-1.5 rounded-full mt-2 overflow-hidden">
+<div class="bg-hero-mint h-full rounded-full" style="width: 82%;"></div>
+</div>
+</div>
+<div class="bg-surface-container-high/10 p-3 rounded-xl">
+<span class="font-caption text-caption text-on-primary-container block">ATS Score</span>
+<span class="font-metric-display text-metric-display text-hero-mint">87%</span>
+<div class="w-full bg-surface-container-high/20 h-1.5 rounded-full mt-2 overflow-hidden">
+<div class="bg-secondary-fixed h-full rounded-full" style="width: 87%;"></div>
+</div>
+</div>
+<div class="bg-surface-container-high/10 p-3 rounded-xl">
+<span class="font-caption text-caption text-on-primary-container block">Skills Match</span>
+<span class="font-metric-display text-metric-display text-on-primary">79%</span>
+<div class="w-full bg-surface-container-high/20 h-1.5 rounded-full mt-2 overflow-hidden">
+<div class="bg-warning-amber h-full rounded-full" style="width: 79%;"></div>
+</div>
+</div>
+<div class="bg-surface-container-high/10 p-3 rounded-xl">
+<span class="font-caption text-caption text-on-primary-container block">Experience</span>
+<span class="font-metric-display text-metric-display text-on-primary">84%</span>
+<div class="w-full bg-surface-container-high/20 h-1.5 rounded-full mt-2 overflow-hidden">
+<div class="bg-hero-mint h-full rounded-full" style="width: 84%;"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Matched Skills Badges -->
+<div class="space-y-2">
+<div class="flex items-center justify-between">
+<span class="font-title-sm text-title-sm text-text-primary">Matching Skills (6)</span>
+<span class="font-caption text-caption text-success-green font-medium">100% Core Alignment</span>
+</div>
+<div class="flex flex-wrap gap-1.5">
+<span class="bg-success-pill-bg text-success-green font-label-pill text-label-pill px-3 py-1 rounded-full flex items-center gap-1">
+              ✓ React
+            </span>
+<span class="bg-success-pill-bg text-success-green font-label-pill text-label-pill px-3 py-1 rounded-full flex items-center gap-1">
+              ✓ JavaScript
+            </span>
+<span class="bg-success-pill-bg text-success-green font-label-pill text-label-pill px-3 py-1 rounded-full flex items-center gap-1">
+              ✓ HTML
+            </span>
+<span class="bg-success-pill-bg text-success-green font-label-pill text-label-pill px-3 py-1 rounded-full flex items-center gap-1">
+              ✓ CSS
+            </span>
+<span class="bg-success-pill-bg text-success-green font-label-pill text-label-pill px-3 py-1 rounded-full flex items-center gap-1">
+              ✓ Git
+            </span>
+<span class="bg-success-pill-bg text-success-green font-label-pill text-label-pill px-3 py-1 rounded-full flex items-center gap-1">
+              ✓ REST APIs
+            </span>
+</div>
+</div>
+<!-- Missing / Target Skills Badges -->
+<div class="space-y-2">
+<div class="flex items-center justify-between">
+<span class="font-title-sm text-title-sm text-text-primary">Missing or Deficit Skills (4)</span>
+<span class="font-caption text-caption text-warning-amber font-medium">Actionable</span>
+</div>
+<div class="flex flex-wrap gap-1.5">
+<span class="bg-warning-pill-bg text-warning-amber font-label-pill text-label-pill px-3 py-1 rounded-full flex items-center gap-1">
+              + TypeScript
+            </span>
+<span class="bg-warning-pill-bg text-warning-amber font-label-pill text-label-pill px-3 py-1 rounded-full flex items-center gap-1">
+              + Docker
+            </span>
+<span class="bg-warning-pill-bg text-warning-amber font-label-pill text-label-pill px-3 py-1 rounded-full flex items-center gap-1">
+              + AWS
+            </span>
+<span class="bg-warning-pill-bg text-warning-amber font-label-pill text-label-pill px-3 py-1 rounded-full flex items-center gap-1">
+              + Jest
+            </span>
+</div>
+<div class="bg-surface-container-low p-2.5 rounded-xl flex items-center gap-2 mt-1">
+<span class="material-symbols-outlined text-warning-amber text-[18px]">info</span>
+<span class="font-caption text-caption text-text-secondary"><strong class="text-text-primary font-medium">Jest &amp; TypeScript</strong> were mentioned 8 times across the job requirements.</span>
+</div>
+</div>
+<!-- AI Recommended Tailoring Callout -->
+<div class="bg-gradient-to-br from-secondary-container/40 via-surface-container-low to-tertiary-fixed/30 p-space-md rounded-2xl space-y-space-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-on-secondary-container text-[20px]">auto_fix_high</span>
+<span class="font-title-sm text-title-sm text-text-primary">Recommended AI Adaptation</span>
+</div>
+<p class="font-body-base text-body-base text-text-secondary">
+            Synthesize your 3 years of unit testing into a dedicated Jest bullet under your Senior role at Acme Corp.
+          </p>
+<div class="pt-1 flex items-center gap-2">
+<button class="w-full bg-surface-dark hover:bg-primary-container text-on-primary font-body-medium text-body-medium py-2 px-4 rounded-full flex items-center justify-center gap-1.5 transition-all shadow-sm" type="button">
+<span>1-Click Apply Tailoring</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Action Button Strip -->
+<div class="pt-2 flex items-center gap-2">
+<button class="flex-1 bg-surface-container hover:bg-surface-container-high text-text-primary font-body-medium text-body-medium py-2 rounded-full transition-all text-center" type="button">
+            Export Report
+          </button>
+<button class="flex-1 bg-surface-container hover:bg-surface-container-high text-text-primary font-body-medium text-body-medium py-2 rounded-full transition-all text-center" type="button">
+            Open Posting ↗
+          </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Simple micro-interaction for view switcher
+  const viewTableBtn = document.getElementById('viewTableBtn');
+  const viewCardBtn = document.getElementById('viewCardBtn');
+
+  if (viewTableBtn && viewCardBtn) {
+    viewTableBtn.addEventListener('click', () => {
+      viewTableBtn.className = 'bg-surface-dark text-on-primary font-body-medium text-body-medium px-4 py-1.5 rounded-full flex items-center gap-1.5 transition-all';
+      viewCardBtn.className = 'text-text-secondary hover:text-text-primary font-body-medium text-body-medium px-4 py-1.5 rounded-full flex items-center gap-1.5 transition-all';
+    });
+
+    viewCardBtn.addEventListener('click', () => {
+      viewCardBtn.className = 'bg-surface-dark text-on-primary font-body-medium text-body-medium px-4 py-1.5 rounded-full flex items-center gap-1.5 transition-all';
+      viewTableBtn.className = 'text-text-secondary hover:text-text-primary font-body-medium text-body-medium px-4 py-1.5 rounded-full flex items-center gap-1.5 transition-all';
+    });
+  }
+</script></main></div></body></html>

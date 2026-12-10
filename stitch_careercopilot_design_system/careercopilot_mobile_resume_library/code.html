@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+
+<html class="h-full" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Plus+Jakarta+Sans:wght@100..900&display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-surface": "#181c20", "error-container": "#ffdad6", "background": "#f7f9ff", "on-error": "#ffffff", "text-primary": "#111114", "warning-pill-bg": "#FEF3C7", "error": "#ba1a1a", "primary": "#000000", "inverse-surface": "#2d3135", "secondary-fixed-dim": "#53dcbf", "primary-fixed": "#e3e1e9", "secondary": "#006b5a", "tertiary-container": "#0a006b", "outline": "#77767b", "on-primary": "#ffffff", "on-tertiary-fixed": "#0a006b", "on-tertiary-fixed-variant": "#322ebc", "inverse-on-surface": "#eff1f7", "on-primary-fixed": "#1a1b20", "tertiary": "#000000", "success-pill-bg": "#E4F7EC", "text-tertiary": "#B0B3BD", "on-secondary-fixed": "#00201a", "surface": "#f7f9ff", "surface-container-low": "#f1f3f9", "surface-variant": "#e0e2e8", "on-secondary-fixed-variant": "#005143", "inverse-primary": "#c7c6cd", "surface-tint": "#5e5e64", "outline-variant": "#c7c6cb", "surface-dim": "#d8dae0", "on-surface-variant": "#46464b", "on-background": "#181c20", "tertiary-fixed-dim": "#c1c1ff", "text-secondary": "#8A8D98", "on-tertiary": "#ffffff", "on-error-container": "#93000a", "hero-mint": "#7CF0D6", "surface-container-lowest": "#ffffff", "surface-light": "#FFFFFF", "border-subtle": "#ECECEF", "secondary-fixed": "#73f9db", "primary-container": "#1a1b20", "on-tertiary-container": "#7373fc", "primary-fixed-dim": "#c7c6cd", "warning-amber": "#F59E0B", "surface-container": "#eceef4", "surface-container-highest": "#e0e2e8", "success-green": "#1FAE5F", "on-secondary-container": "#007260", "tertiary-fixed": "#e2dfff", "surface-container-high": "#e6e8ee", "on-primary-container": "#83838a", "on-primary-fixed-variant": "#46464c", "avatar-ring-coral": "#F0A98A", "on-secondary": "#ffffff", "surface-bright": "#f7f9ff", "surface-dark": "#14151A", "secondary-container": "#73f9db" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "margin": "2rem", "space-md": "1rem", "space-xl": "2rem", "gutter": "1.5rem", "space-sm": "0.5rem", "space-lg": "1.5rem", "space-xs": "0.25rem" }, fontFamily: { "headline-md": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "label-pill": ["Plus Jakarta Sans"], "headline-hero": ["Plus Jakarta Sans"], "title-sm": ["Plus Jakarta Sans"], "label-nav": ["Plus Jakarta Sans"], "caption": ["Inter"], "body-base": ["Inter"], "body-medium": ["Inter"], "metric-display": ["Plus Jakarta Sans"], "headline-hero-mobile": ["Plus Jakarta Sans"] }, fontSize: { "headline-md": ["24px", { lineHeight: "32px", letterSpacing: "-0.02em", fontWeight: "600" }], "headline-lg": ["30px", { lineHeight: "38px", letterSpacing: "-0.025em", fontWeight: "700" }], "label-pill": ["12px", { lineHeight: "14px", letterSpacing: "0.02em", fontWeight: "600" }], "headline-hero": ["36px", { lineHeight: "44px", letterSpacing: "-0.03em", fontWeight: "700" }], "title-sm": ["16px", { lineHeight: "22px", letterSpacing: "-0.01em", fontWeight: "600" }], "label-nav": ["13px", { lineHeight: "18px", letterSpacing: "-0.005em", fontWeight: "500" }], "caption": ["12px", { lineHeight: "16px", letterSpacing: "0.01em", fontWeight: "400" }], "body-base": ["14px", { lineHeight: "20px", letterSpacing: "0em", fontWeight: "400" }], "body-medium": ["14px", { lineHeight: "20px", letterSpacing: "0em", fontWeight: "500" }], "metric-display": ["26px", { lineHeight: "32px", letterSpacing: "-0.02em", fontWeight: "700" }], "headline-hero-mobile": ["28px", { lineHeight: "34px", letterSpacing: "-0.02em", fontWeight: "700" }] } } } }</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-base text-body-base text-on-surface min-h-full flex flex-col antialiased selection:bg-hero-mint selection:text-surface-dark"><header class="fixed top-0 inset-x-0 z-50 bg-surface-light/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-16 px-space-md flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="Minimalist geometric modern SaaS logo mark for CareerCopilot featuring a mint teal stylized dynamic dual-wing arrow or pilot chevron enclosed in an ultra-clean rounded geometric glyph, high contrast dark navy background with mint teal highlight.. Brand logo. - Primary color: #14151a - Font: plusJakartaSans - Mode: light - Roundness: rounded-md" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1XFADY6848Z778hQBDPvzKS7yzV21ZCTpS4FUOpe0U8bfarsdHNe-jOMfxHnGrgoZW0qazr0diP6Mp66u5vC-uOYJ6q4es4ZJAEQNZwk9KqfIi43cj1ydktkrDVgJLcBfp0oOuJxjnZnbnANNeYrnGZzFNob3zmZETPRGv-PP7WT_0N4vlbl6ssRjNAc3z_nG_nc6aoJKGdffBeIVeZKR68bVWBjixj4xIvwcCKYsPByKICYFoJxb0HOpzt"/><div class="flex flex-col"><span class="font-title-sm text-title-sm text-text-primary tracking-tight leading-none">CareerCopilot</span><span class="font-caption text-caption text-text-secondary leading-none mt-0.5">Resumes</span></div></div><div class="flex items-center gap-space-xs"><button aria-label="Notifications" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container-low transition-colors relative"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-hero-mint"></span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-28 bg-surface"><div class="flex flex-col w-full px-space-md py-space-md gap-space-lg">
+<!-- 1. Header with Count & Upload Action -->
+<div class="flex items-center justify-between gap-space-sm pt-space-xs">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<h1 class="font-headline-md text-headline-md text-text-primary tracking-tight">Resume Library</h1>
+</div>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-surface-container-high text-text-secondary font-label-pill text-[11px]">
+          2 Active Versions
+        </span>
+<span class="inline-flex w-1.5 h-1.5 rounded-full bg-hero-mint"></span>
+<span class="font-caption text-caption text-text-secondary">Syncing ready</span>
+</div>
+</div>
+<button aria-label="Upload New Resume" class="flex items-center gap-1 bg-surface-dark text-on-primary font-title-sm text-[13px] px-3.5 py-2 rounded-full shadow-sm active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[16px]">add</span>
+<span>Upload</span>
+</button>
+</div>
+<!-- 2. Plan Quota Alert Banner -->
+<div class="flex items-center justify-between p-3.5 rounded-[20px] bg-surface-container-low shadow-sm transition-all duration-300" id="quota-banner">
+<div class="flex items-center gap-2.5 min-w-0">
+<div class="w-8 h-8 rounded-full bg-primary/5 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-text-primary text-[18px]">inventory_2</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-body-medium text-text-primary text-[12px] truncate">Capacity: 2 of 2 slots utilized</span>
+<span class="px-1.5 py-0.2 rounded-full bg-surface-container-high text-text-secondary font-label-pill text-[10px]">Standard</span>
+</div>
+<a class="font-label-pill text-[11px] text-secondary hover:underline flex items-center gap-0.5 mt-0.5" href="#">
+          Upgrade to Pro for unlimited <span class="material-symbols-outlined text-[12px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<button aria-label="Dismiss banner" class="w-7 h-7 rounded-full flex items-center justify-center text-text-secondary hover:bg-surface-container transition-colors shrink-0 ml-2" onclick="document.getElementById('quota-banner').style.display='none'">
+<span class="material-symbols-outlined text-[16px]">close</span>
+</button>
+</div>
+<!-- 3. Active Resumes Section -->
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<span class="font-title-sm text-title-sm text-text-primary">Managed Profiles</span>
+<span class="font-caption text-caption text-text-secondary">Sorted by activity</span>
+</div>
+<!-- Resume Card 1: Default Master Revision -->
+<div class="bg-surface-light rounded-[20px] p-space-md shadow-sm flex flex-col gap-space-md">
+<!-- Title row & badges -->
+<div class="flex items-start justify-between gap-space-xs">
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-2 flex-wrap mb-1">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-success-pill-bg text-success-green font-label-pill text-[11px]">
+<span class="material-symbols-outlined text-[12px]">check_circle</span> Default
+            </span>
+<span class="font-caption text-caption text-text-secondary">Updated 2d ago</span>
+</div>
+<h2 class="font-title-sm text-title-sm text-text-primary truncate">Frontend Engineer — Tier 1 Tech</h2>
+<span class="font-caption text-caption text-text-secondary">Master Revision v3.2 · PDF (142 KB)</span>
+</div>
+<button aria-label="More options" class="w-8 h-8 rounded-full flex items-center justify-center text-text-secondary hover:bg-surface-container transition-colors shrink-0">
+<span class="material-symbols-outlined text-[20px]">more_vert</span>
+</button>
+</div>
+<!-- Score & Gauge Breakdown Pod -->
+<div class="bg-surface-container-low rounded-[16px] p-3 flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-3">
+<!-- Circular ATS Score Gauge (SVG) -->
+<div class="relative w-14 h-14 flex items-center justify-center shrink-0">
+<svg class="w-14 h-14 -rotate-90" viewbox="0 0 48 48">
+<circle class="text-surface-container-high" cx="24" cy="24" fill="transparent" r="20" stroke="currentColor" stroke-width="4"></circle>
+<circle class="text-success-green" cx="24" cy="24" fill="transparent" r="20" stroke="currentColor" stroke-dasharray="125.6" stroke-dashoffset="11.3" stroke-linecap="round" stroke-width="4"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="font-title-sm text-title-sm text-text-primary leading-none">91</span>
+<span class="font-caption text-[8px] text-text-secondary uppercase tracking-tight leading-none mt-0.5">ATS</span>
+</div>
+</div>
+<div class="flex flex-col">
+<span class="font-label-pill text-[12px] text-success-green">Optima Rank</span>
+<span class="font-caption text-[11px] text-text-secondary">Top 5% candidate match</span>
+</div>
+</div>
+<div class="flex items-center gap-3 pl-2">
+<div class="flex flex-col items-center">
+<span class="font-title-sm text-[13px] text-text-primary leading-none">88%</span>
+<span class="font-caption text-[10px] text-text-secondary mt-0.5">Content</span>
+</div>
+<div class="w-px h-6 bg-surface-container-highest"></div>
+<div class="flex flex-col items-center">
+<span class="font-title-sm text-[13px] text-text-primary leading-none">94%</span>
+<span class="font-caption text-[10px] text-text-secondary mt-0.5">Keywords</span>
+</div>
+</div>
+</div>
+<!-- Skills / Target Tags -->
+<div class="flex flex-wrap gap-1.5">
+<span class="px-2.5 py-1 rounded-full bg-surface-container-high text-text-primary font-caption text-[11px]">Frontend Developer</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-high text-text-primary font-caption text-[11px]">React Specialist</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-high text-text-primary font-caption text-[11px]">UI Engineer</span>
+</div>
+<!-- Action buttons -->
+<div class="grid grid-cols-2 gap-space-sm pt-1">
+<button class="w-full h-10 rounded-full bg-surface-dark text-on-primary font-title-sm text-[13px] flex items-center justify-center gap-1.5 shadow-sm active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[16px] text-hero-mint">auto_awesome</span>
+<span>Analyze Match</span>
+</button>
+<button class="w-full h-10 rounded-full bg-surface-light text-text-primary font-title-sm text-[13px] flex items-center justify-center gap-1 shadow-sm active:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[16px]">edit</span>
+<span>Edit</span>
+</button>
+</div>
+</div>
+<!-- Resume Card 2: Secondary Revision -->
+<div class="bg-surface-light rounded-[20px] p-space-md shadow-sm flex flex-col gap-space-md">
+<!-- Title row & badges -->
+<div class="flex items-start justify-between gap-space-xs">
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-2 flex-wrap mb-1">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-surface-container-high text-text-secondary font-label-pill text-[11px]">
+              Variant B
+            </span>
+<span class="font-caption text-caption text-text-secondary">Updated Oct 04</span>
+</div>
+<h2 class="font-title-sm text-title-sm text-text-primary truncate">Full Stack & Design Systems</h2>
+<span class="font-caption text-caption text-text-secondary">Revision v2.0 · DOCX (98 KB)</span>
+</div>
+<button aria-label="More options" class="w-8 h-8 rounded-full flex items-center justify-center text-text-secondary hover:bg-surface-container transition-colors shrink-0">
+<span class="material-symbols-outlined text-[20px]">more_vert</span>
+</button>
+</div>
+<!-- Score & Gauge Breakdown Pod -->
+<div class="bg-surface-container-low rounded-[16px] p-3 flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-3">
+<!-- Circular ATS Score Gauge (SVG) -->
+<div class="relative w-14 h-14 flex items-center justify-center shrink-0">
+<svg class="w-14 h-14 -rotate-90" viewbox="0 0 48 48">
+<circle class="text-surface-container-high" cx="24" cy="24" fill="transparent" r="20" stroke="currentColor" stroke-width="4"></circle>
+<circle class="text-secondary" cx="24" cy="24" fill="transparent" r="20" stroke="currentColor" stroke-dasharray="125.6" stroke-dashoffset="20.1" stroke-linecap="round" stroke-width="4"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="font-title-sm text-title-sm text-text-primary leading-none">84</span>
+<span class="font-caption text-[8px] text-text-secondary uppercase tracking-tight leading-none mt-0.5">ATS</span>
+</div>
+</div>
+<div class="flex flex-col">
+<span class="font-label-pill text-[12px] text-secondary">Strong Fit</span>
+<span class="font-caption text-[11px] text-text-secondary">Passing 84% benchmark</span>
+</div>
+</div>
+<div class="flex items-center gap-3 pl-2">
+<div class="flex flex-col items-center">
+<span class="font-title-sm text-[13px] text-text-primary leading-none">82%</span>
+<span class="font-caption text-[10px] text-text-secondary mt-0.5">Content</span>
+</div>
+<div class="w-px h-6 bg-surface-container-highest"></div>
+<div class="flex flex-col items-center">
+<span class="font-title-sm text-[13px] text-text-primary leading-none">80%</span>
+<span class="font-caption text-[10px] text-text-secondary mt-0.5">Keywords</span>
+</div>
+</div>
+</div>
+<!-- Skills / Target Tags -->
+<div class="flex flex-wrap gap-1.5">
+<span class="px-2.5 py-1 rounded-full bg-surface-container-high text-text-primary font-caption text-[11px]">Full Stack Engineer</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-high text-text-primary font-caption text-[11px]">Design Technologist</span>
+</div>
+<!-- Action buttons -->
+<div class="grid grid-cols-2 gap-space-sm pt-1">
+<button class="w-full h-10 rounded-full bg-surface-dark text-on-primary font-title-sm text-[13px] flex items-center justify-center gap-1.5 shadow-sm active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[16px] text-hero-mint">auto_awesome</span>
+<span>Analyze Match</span>
+</button>
+<button class="w-full h-10 rounded-full bg-surface-light text-text-primary font-title-sm text-[13px] flex items-center justify-center gap-1 shadow-sm active:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[16px]">edit</span>
+<span>Edit</span>
+</button>
+</div>
+</div>
+</div>
+<!-- 4. Upload Zone Dropzone Area -->
+<div class="rounded-[20px] bg-surface-container-low p-space-md flex flex-col items-center text-center justify-center gap-2.5 py-6">
+<div class="w-12 h-12 rounded-full bg-surface-light flex items-center justify-center text-text-primary shadow-sm">
+<span class="material-symbols-outlined text-[24px]">cloud_upload</span>
+</div>
+<div class="flex flex-col gap-0.5">
+<span class="font-title-sm text-[14px] text-text-primary">Tap to upload or browse PDF/DOCX</span>
+<span class="font-caption text-caption text-text-secondary">Parsed instantly by CareerCopilot AI</span>
+</div>
+<button class="mt-1 px-4 py-2 rounded-full bg-surface-light text-text-primary font-title-sm text-[12px] shadow-sm hover:bg-surface transition-colors">
+      Select File
+    </button>
+</div>
+<!-- 5. Mobile Resume Diagnostic Rubric -->
+<div class="bg-surface-light rounded-[20px] p-space-md shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-full bg-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary text-[16px]">fact_check</span>
+</div>
+<span class="font-title-sm text-title-sm text-text-primary">Diagnostic Rubric</span>
+</div>
+<span class="font-label-pill text-[11px] text-success-green bg-success-pill-bg px-2 py-0.5 rounded-full">v3.2 Audited</span>
+</div>
+<div class="flex flex-col gap-3.5">
+<!-- Item 1: ATS Compatibility -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between font-caption text-[12px]">
+<span class="font-body-medium text-text-primary">ATS Compatibility</span>
+<span class="font-title-sm text-[12px] text-text-primary">91%</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-hero-mint rounded-full" style="width: 91%"></div>
+</div>
+<span class="font-caption text-[11px] text-text-secondary">Excellent clean structural parsing</span>
+</div>
+<!-- Item 2: Action Verb Punch -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between font-caption text-[12px]">
+<span class="font-body-medium text-text-primary">Action Verb Punch</span>
+<span class="font-title-sm text-[12px] text-text-primary">86%</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 86%"></div>
+</div>
+<span class="font-caption text-[11px] text-text-secondary">Strong adherence to XYZ formula</span>
+</div>
+<!-- Item 3: Hard Skills Depth -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between font-caption text-[12px]">
+<span class="font-body-medium text-text-primary">Hard Skills Depth</span>
+<span class="font-title-sm text-[12px] text-text-primary">89%</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-hero-mint rounded-full" style="width: 89%"></div>
+</div>
+<span class="font-caption text-[11px] text-text-secondary">High frequency: React, TypeScript, GraphQL</span>
+</div>
+<!-- Item 4: Formatting & Layout -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between font-caption text-[12px]">
+<span class="font-body-medium text-text-primary">Formatting & Layout</span>
+<span class="font-title-sm text-[12px] text-text-primary">94%</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-success-green rounded-full" style="width: 94%"></div>
+</div>
+<span class="font-caption text-[11px] text-text-secondary">Single-column standard compliant</span>
+</div>
+</div>
+</div>
+<!-- 6. Algorithmic Keyword Radar (High-Contrast Navy Pod) -->
+<div class="bg-surface-dark text-on-primary rounded-[20px] p-space-md shadow-md flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-on-primary/10 flex items-center justify-center text-hero-mint">
+<span class="material-symbols-outlined text-[18px]">radar</span>
+</div>
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm text-on-primary">Keyword Radar</span>
+<span class="font-caption text-[11px] text-text-tertiary">Senior Frontend Benchmarks</span>
+</div>
+</div>
+<div class="flex items-center gap-1 bg-on-primary/10 px-2.5 py-1 rounded-full">
+<span class="font-title-sm text-[12px] text-hero-mint">94%</span>
+<span class="font-caption text-[10px] text-text-tertiary">Coverage</span>
+</div>
+</div>
+<!-- Keyword Badges Lists -->
+<div class="flex flex-col gap-2.5">
+<div class="flex flex-col gap-1.5">
+<span class="font-caption text-[11px] text-text-tertiary uppercase tracking-wider">Verified High Resonance</span>
+<div class="flex flex-wrap gap-1.5">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-success-pill-bg text-success-green font-label-pill text-[11px]">
+            ✓ React 19
+          </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-success-pill-bg text-success-green font-label-pill text-[11px]">
+            ✓ TypeScript
+          </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-success-pill-bg text-success-green font-label-pill text-[11px]">
+            ✓ Web Performance
+          </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-success-pill-bg text-success-green font-label-pill text-[11px]">
+            ✓ Next.js App Router
+          </span>
+</div>
+</div>
+<div class="flex flex-col gap-1.5 pt-1">
+<span class="font-caption text-[11px] text-text-tertiary uppercase tracking-wider">Missing High-Impact Signals</span>
+<div class="flex flex-wrap gap-1.5">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-warning-pill-bg text-warning-amber font-label-pill text-[11px]">
+            + WebGL / Three.js
+          </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-warning-pill-bg text-warning-amber font-label-pill text-[11px]">
+            + Distributed Tracing
+          </span>
+</div>
+</div>
+</div>
+<!-- AI Action Button -->
+<button class="w-full h-11 rounded-full bg-hero-mint text-surface-dark font-title-sm text-[13px] flex items-center justify-center gap-1.5 shadow-sm active:scale-[0.98] transition-transform">
+<span class="material-symbols-outlined text-[18px]">bolt</span>
+<span>Auto-Inject Missing Keywords</span>
+</button>
+</div>
+</div>
+<script>
+  // Simple micro-interaction for Auto-Inject feedback
+  document.addEventListener('DOMContentLoaded', () => {
+    const injectBtn = document.querySelector('button:has(.material-symbols-outlined:contains("bolt"))') || document.querySelectorAll('button')[4];
+    if (injectBtn) {
+      injectBtn.addEventListener('click', () => {
+        const originalText = injectBtn.innerHTML;
+        injectBtn.innerHTML = '<span class="material-symbols-outlined text-[18px] animate-spin">refresh</span><span>Optimizing ATS Tokens...</span>';
+        setTimeout(() => {
+          injectBtn.innerHTML = '<span class="material-symbols-outlined text-[18px]">done</span><span>Keywords Injected to v3.2!</span>';
+          setTimeout(() => {
+            injectBtn.innerHTML = originalText;
+          }, 2400);
+        }, 1200);
+      });
+    }
+  });
+</script></main><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface-light/90 backdrop-blur-xl shadow-[0_-1px_10px_rgba(0,0,0,0.05)]" data-active-classes="bg-surface-dark text-on-primary shadow-sm"><div class="h-16 px-space-xs flex items-center justify-around"><a class="flex flex-col items-center justify-center min-w-[58px] h-11 px-space-sm rounded-full text-text-secondary hover:text-text-primary transition-all duration-200" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[20px]">dashboard</span><span class="font-label-pill text-[10px] tracking-wide mt-0.5 leading-none">Dash</span></a><a aria-current="page" class="flex flex-col items-center justify-center min-w-[58px] h-11 px-space-sm rounded-full transition-all duration-200 bg-surface-dark text-on-primary shadow-sm" data-path="resumes" href="#"><span class="material-symbols-outlined text-[20px]">description</span><span class="font-label-pill text-[10px] tracking-wide mt-0.5 leading-none">Resumes</span></a><a class="flex flex-col items-center justify-center min-w-[58px] h-11 px-space-sm rounded-full text-text-secondary hover:text-text-primary transition-all duration-200" data-path="jobs" href="#"><span class="material-symbols-outlined text-[20px]">travel_explore</span><span class="font-label-pill text-[10px] tracking-wide mt-0.5 leading-none">Jobs</span></a><a class="flex flex-col items-center justify-center min-w-[58px] h-11 px-space-sm rounded-full text-text-secondary hover:text-text-primary transition-all duration-200" data-path="applications" href="#"><span class="material-symbols-outlined text-[20px]">send</span><span class="font-label-pill text-[10px] tracking-wide mt-0.5 leading-none">Pipeline</span></a><a class="flex flex-col items-center justify-center min-w-[58px] h-11 px-space-sm rounded-full text-text-secondary hover:text-text-primary transition-all duration-200" data-path="prep-more" href="#"><span class="material-symbols-outlined text-[20px]">psychology</span><span class="font-label-pill text-[10px] tracking-wide mt-0.5 leading-none">Prep</span></a></div></nav></body></html>

@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "inverse-primary": "#c7c6cd", "secondary-fixed-dim": "#53dcbf", "on-tertiary": "#ffffff", "text-primary": "#111114", "on-background": "#181c20", "text-tertiary": "#B0B3BD", "inverse-on-surface": "#eff1f7", "primary": "#000000", "on-primary": "#ffffff", "surface-tint": "#5e5e64", "on-secondary-fixed-variant": "#005143", "warning-pill-bg": "#FEF3C7", "on-secondary-container": "#007260", "tertiary-container": "#0a006b", "outline-variant": "#c7c6cb", "on-primary-container": "#83838a", "surface-dim": "#d8dae0", "background": "#f7f9ff", "on-surface": "#181c20", "surface": "#f7f9ff", "surface-container-lowest": "#ffffff", "surface-container": "#eceef4", "on-error-container": "#93000a", "tertiary": "#000000", "on-primary-fixed": "#1a1b20", "outline": "#77767b", "on-tertiary-fixed-variant": "#322ebc", "surface-variant": "#e0e2e8", "on-error": "#ffffff", "surface-bright": "#f7f9ff", "on-surface-variant": "#46464b", "avatar-ring-coral": "#F0A98A", "on-tertiary-container": "#7373fc", "primary-fixed-dim": "#c7c6cd", "on-secondary": "#ffffff", "tertiary-fixed": "#e2dfff", "secondary-container": "#73f9db", "tertiary-fixed-dim": "#c1c1ff", "on-secondary-fixed": "#00201a", "border-subtle": "#ECECEF", "primary-fixed": "#e3e1e9", "on-tertiary-fixed": "#0a006b", "surface-container-high": "#e6e8ee", "secondary-fixed": "#73f9db", "warning-amber": "#F59E0B", "error": "#ba1a1a", "surface-dark": "#14151A", "inverse-surface": "#2d3135", "secondary": "#006b5a", "error-container": "#ffdad6", "surface-light": "#FFFFFF", "primary-container": "#1a1b20", "hero-mint": "#7CF0D6", "on-primary-fixed-variant": "#46464c", "success-green": "#1FAE5F", "text-secondary": "#8A8D98", "success-pill-bg": "#E4F7EC", "surface-container-low": "#f1f3f9", "surface-container-highest": "#e0e2e8" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-sm": "0.5rem", "space-xs": "0.25rem", "gutter": "1.5rem", "margin": "2rem", "space-md": "1rem", "space-xl": "2rem", "space-lg": "1.5rem" }, "fontFamily": { "metric-display": [ "Plus Jakarta Sans" ], "caption": [ "Inter" ], "headline-hero": [ "Plus Jakarta Sans" ], "headline-lg": [ "Plus Jakarta Sans" ], "headline-md": [ "Plus Jakarta Sans" ], "label-pill": [ "Plus Jakarta Sans" ], "body-base": [ "Inter" ], "title-sm": [ "Plus Jakarta Sans" ], "body-medium": [ "Inter" ], "label-nav": [ "Plus Jakarta Sans" ], "headline-hero-mobile": [ "Plus Jakarta Sans" ] }, "fontSize": { "metric-display": [ "26px", { "lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "caption": [ "12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "400" } ], "headline-hero": [ "36px", { "lineHeight": "44px", "letterSpacing": "-0.03em", "fontWeight": "700" } ], "headline-lg": [ "30px", { "lineHeight": "38px", "letterSpacing": "-0.025em", "fontWeight": "700" } ], "headline-md": [ "24px", { "lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "600" } ], "label-pill": [ "12px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "600" } ], "body-base": [ "14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" } ], "title-sm": [ "16px", { "lineHeight": "22px", "letterSpacing": "-0.01em", "fontWeight": "600" } ], "body-medium": [ "14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "500" } ], "label-nav": [ "13px", { "lineHeight": "18px", "letterSpacing": "-0.005em", "fontWeight": "500" } ], "headline-hero-mobile": [ "28px", { "lineHeight": "34px", "letterSpacing": "-0.02em", "fontWeight": "700" } ] } } } };</script><style>@layer base{html,body{width:100%;min-height:100%;margin:0;padding:0;}body{overscroll-behavior-y:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface font-body-base text-body-base min-h-screen flex flex-col antialiased selection:bg-secondary-container selection:text-on-secondary-fixed"><header class="fixed top-0 w-full z-50 pt-safe bg-surface-container-lowest/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.03)]"><div class="h-16 px-space-md flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0 flex-1"><img alt="Minimalist geometric modern SaaS logo mark for CareerCopilot featuring a mint teal stylized dynamic dual-wing arrow or pilot chevron enclosed in an ultra-clean rounded geometric glyph, high contrast dark navy background with mint teal highlight.. Brand logo. - Primary color: #14151a
+- Font: plusJakartaSans
+- Mode: light
+- Roundness: rounded-md
+" class="h-8 w-auto object-contain flex-shrink-0" src="https://lh3.googleusercontent.com/aida/AEtjO1XFADY6848Z778hQBDPvzKS7yzV21ZCTpS4FUOpe0U8bfarsdHNe-jOMfxHnGrgoZW0qazr0diP6Mp66u5vC-uOYJ6q4es4ZJAEQNZwk9KqfIi43cj1ydktkrDVgJLcBfp0oOuJxjnZnbnANNeYrnGZzFNob3zmZETPRGv-PP7WT_0N4vlbl6ssRjNAc3z_nG_nc6aoJKGdffBeIVeZKR68bVWBjixj4xIvwcCKYsPByKICYFoJxb0HOpzt"/><div class="flex flex-col min-w-0 leading-tight"><div class="flex items-center gap-space-xs"><span class="font-title-sm text-title-sm text-text-primary tracking-tight truncate">CareerCopilot</span><span class="inline-flex items-center px-space-xs py-[2px] rounded-full bg-secondary-container text-on-secondary-fixed text-[10px] font-semibold leading-none">PRO</span></div><span class="font-caption text-caption text-text-secondary truncate">Prep</span></div></div><div class="flex items-center gap-space-xs flex-shrink-0"><button aria-label="Notifications" class="relative w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-text-primary hover:bg-surface-container-low transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-hero-mint"></span></button><a aria-label="Account Settings" class="w-11 h-11 flex items-center justify-center rounded-full transition-transform active:scale-95" data-path="settings" href="#"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></a></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-24 bg-surface"><div class="flex flex-col w-full px-space-md space-y-space-lg pb-12">
+<!-- Role Meta & Calibration Banner -->
+<section class="flex flex-col space-y-space-sm pt-2">
+<div class="flex items-center justify-between gap-space-xs flex-wrap">
+<button class="inline-flex items-center gap-space-xs bg-surface-container-lowest px-3 py-1.5 rounded-full shadow-sm active:scale-95 transition-transform" type="button">
+<span class="w-2 h-2 rounded-full bg-hero-mint"></span>
+<span class="font-title-sm text-[13px] font-semibold text-text-primary">Google — Senior Frontend (Round 2)</span>
+<span class="material-symbols-outlined text-[16px] text-text-secondary">expand_more</span>
+</button>
+<div class="flex items-center gap-1.5">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container-high text-[11px] font-semibold text-on-surface-variant font-label-pill">
+<span class="material-symbols-outlined text-[13px] text-secondary">tune</span>
+          Rubric v4.8
+        </span>
+<span class="inline-flex items-center px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-fixed text-[11px] font-semibold font-label-pill">
+          Target L5
+        </span>
+</div>
+</div>
+<!-- Progress Indicator -->
+<div class="bg-surface-container-lowest p-3 rounded-2xl shadow-sm flex flex-col space-y-2">
+<div class="flex items-center justify-between text-caption font-caption text-text-secondary">
+<span class="font-medium text-text-primary">Question 4 of 15</span>
+<span>Technical Architecture • 27% Done</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-high overflow-hidden flex">
+<div class="h-full bg-surface-dark rounded-full transition-all duration-500" style="width: 27%;"></div>
+</div>
+</div>
+</section>
+<!-- Interview Question Card (Bento Base) -->
+<section class="bg-surface-container-lowest rounded-3xl p-5 shadow-sm flex flex-col space-y-4">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-full bg-surface-container flex items-center justify-center text-text-primary">
+<span class="material-symbols-outlined text-[17px]">psychology</span>
+</div>
+<span class="font-label-pill text-label-pill text-text-secondary uppercase tracking-wider">System Design &amp; Live Coding</span>
+</div>
+<span class="inline-flex items-center gap-1 text-[11px] font-caption text-text-tertiary bg-surface-container-low px-2 py-0.5 rounded-full">
+<span class="material-symbols-outlined text-[12px]">link</span> Ref: Frontend v3.2
+      </span>
+</div>
+<h1 class="font-headline-hero-mobile text-headline-hero-mobile text-text-primary font-bold tracking-tight">
+      Explain how you would architect a real-time collaborative state management system in React, and contrast optimistic UI updates with CRDT synchronization.
+    </h1>
+<div class="flex items-center gap-2 pt-1">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-success-pill-bg text-success-green font-label-pill text-[11px] font-semibold">
+<span class="material-symbols-outlined text-[13px]">verified</span> High Priority Google L5 Prompt
+      </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container-low text-text-secondary font-label-pill text-[11px]">
+<span class="material-symbols-outlined text-[13px]">timer</span> Recommended: 4-6 min
+      </span>
+</div>
+</section>
+<!-- Interactive Recording / Simulator Console -->
+<section class="flex flex-col space-y-space-md">
+<!-- Segmented Mode Control -->
+<div class="p-1 bg-surface-container-high rounded-full flex items-center shadow-inner self-start">
+<button class="px-4 py-2 rounded-full bg-surface-dark text-on-primary font-title-sm text-[12px] shadow-sm flex items-center gap-1.5 transition-all" id="tab-voice" type="button">
+<span class="material-symbols-outlined text-[15px] text-hero-mint">mic</span>
+        Voice Recording Mode
+      </button>
+<button class="px-4 py-2 rounded-full text-text-secondary font-title-sm text-[12px] flex items-center gap-1.5 transition-all hover:text-text-primary" id="tab-code" type="button">
+<span class="material-symbols-outlined text-[15px]">code_blocks</span>
+        Text / Code Sandbox
+      </button>
+</div>
+<!-- Audio Visualizer Pod (Near-Black Navy Bento Panel) -->
+<div class="bg-surface-dark text-on-primary rounded-3xl p-5 shadow-lg flex flex-col space-y-4 relative overflow-hidden">
+<!-- Ambient Glow Decorator -->
+<div class="absolute -right-8 -top-8 w-32 h-32 rounded-full bg-hero-mint/10 blur-2xl pointer-events-none"></div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="relative flex h-2.5 w-2.5">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-hero-mint opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-hero-mint"></span>
+</span>
+<span class="font-label-pill text-[11px] uppercase tracking-wider text-hero-mint font-semibold">Live Input Stream</span>
+</div>
+<div class="font-metric-display text-[15px] font-bold tracking-tight text-surface-light bg-primary-container px-3 py-1 rounded-full">
+          02:45 <span class="text-text-secondary text-[12px] font-normal">/ 05:00</span>
+</div>
+</div>
+<!-- Animated Soundwave Canvas/Bars -->
+<div class="h-20 w-full flex items-center justify-center gap-[4px] px-1 py-2">
+<span class="w-1 rounded-full bg-hero-mint h-6 animate-pulse"></span>
+<span class="w-1 rounded-full bg-hero-mint/80 h-10 animate-pulse delay-75"></span>
+<span class="w-1 rounded-full bg-hero-mint h-14 animate-pulse delay-150"></span>
+<span class="w-1 rounded-full bg-surface-light h-16 animate-pulse"></span>
+<span class="w-1 rounded-full bg-hero-mint h-8 animate-pulse delay-100"></span>
+<span class="w-1 rounded-full bg-surface-light/80 h-12 animate-pulse"></span>
+<span class="w-1 rounded-full bg-hero-mint h-16 animate-pulse delay-75"></span>
+<span class="w-1 rounded-full bg-hero-mint h-12 animate-pulse delay-200"></span>
+<span class="w-1 rounded-full bg-surface-light h-7 animate-pulse"></span>
+<span class="w-1 rounded-full bg-hero-mint/70 h-14 animate-pulse delay-150"></span>
+<span class="w-1 rounded-full bg-hero-mint h-10 animate-pulse"></span>
+<span class="w-1 rounded-full bg-surface-light h-5 animate-pulse delay-100"></span>
+<span class="w-1 rounded-full bg-hero-mint/90 h-14 animate-pulse"></span>
+<span class="w-1 rounded-full bg-hero-mint h-16 animate-pulse delay-300"></span>
+<span class="w-1 rounded-full bg-surface-light h-11 animate-pulse delay-75"></span>
+<span class="w-1 rounded-full bg-hero-mint h-8 animate-pulse"></span>
+<span class="w-1 rounded-full bg-hero-mint/60 h-4 animate-pulse delay-150"></span>
+</div>
+<div class="flex items-center justify-between text-[11px] font-caption text-text-tertiary pt-1">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px] text-hero-mint">graphic_eq</span>
+          44.1 kHz • Dual Mic Noise Reduction Active
+        </span>
+<span>Crisp Transients</span>
+</div>
+</div>
+<!-- Live Transcription & Flagged Keywords Bento Card -->
+<div class="bg-surface-container-lowest rounded-3xl p-5 shadow-sm flex flex-col space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-secondary">speech_to_text</span>
+<h2 class="font-title-sm text-title-sm text-text-primary">Live Transcription &amp; Entities</h2>
+</div>
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-fixed text-[10px] font-bold">
+          4 Key Phrases Flagged
+        </span>
+</div>
+<div class="p-3.5 rounded-2xl bg-surface-container-low font-body-base text-[13px] leading-relaxed text-text-primary">
+        “...For real-time synchronisation, I'd deploy a 
+        <span class="inline-block px-1.5 py-0.5 rounded-md bg-secondary-container text-on-secondary-fixed font-semibold text-[11px]">WebSocket gateway</span>
+        backed by Redis pub/sub. On the client side, utilizing React's
+        <span class="inline-block px-1.5 py-0.5 rounded-md bg-secondary-container text-on-secondary-fixed font-semibold text-[11px]">useOptimistic hook</span>
+        enables zero-latency canvas redraws. However, when concurrent edits collide, we require deterministic
+        <span class="inline-block px-1.5 py-0.5 rounded-md bg-secondary-container text-on-secondary-fixed font-semibold text-[11px]">conflict resolution</span>
+        via CRDT vectors, maintaining an offline-first
+        <span class="inline-block px-1.5 py-0.5 rounded-md bg-secondary-container text-on-secondary-fixed font-semibold text-[11px]">local IndexedDB fallback</span>...”
+      </div>
+<!-- Action Buttons Row -->
+<div class="grid grid-cols-2 gap-2 pt-1">
+<button class="h-11 px-3 rounded-full bg-surface-container-low text-text-primary font-title-sm text-[13px] font-semibold flex items-center justify-center gap-1 active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]">pause_circle</span>
+          Pause Recording
+        </button>
+<button class="h-11 px-3 rounded-full bg-surface-container-low text-text-primary font-title-sm text-[13px] font-semibold flex items-center justify-center gap-1 active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-[16px] text-secondary">visibility</span>
+          Model Answer
+        </button>
+</div>
+<button class="w-full h-12 rounded-full bg-surface-dark text-on-primary font-title-sm text-title-sm font-semibold flex items-center justify-center gap-2 shadow-md active:scale-98 transition-all hover:bg-primary-container" type="button">
+<span class="material-symbols-outlined text-[18px] text-hero-mint">auto_awesome</span>
+        Submit for AI Scoring &amp; Rubric
+        <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</section>
+<!-- Real-time AI Rubric Diagnostic Card -->
+<section class="bg-surface-container-lowest rounded-3xl p-5 shadow-sm flex flex-col space-y-5">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px] text-on-secondary-fixed">analytics</span>
+</div>
+<div>
+<h2 class="font-title-sm text-title-sm text-text-primary">Live Evaluation Rubric</h2>
+<p class="font-caption text-caption text-text-secondary">Benchmark: Google L5 Staff Assessor</p>
+</div>
+</div>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-success-pill-bg text-success-green font-label-pill text-[11px] font-bold">
+<span class="material-symbols-outlined text-[12px]">done_all</span> Calibrated
+      </span>
+</div>
+<!-- Circular Score Indicator Hero Pod -->
+<div class="p-4 rounded-2xl bg-surface-container-low flex items-center gap-4">
+<div class="relative w-18 h-18 flex-shrink-0 flex items-center justify-center">
+<!-- Progress Ring SVG -->
+<svg class="w-16 h-16 -rotate-90" viewbox="0 0 36 36">
+<path class="text-surface-container-high" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-width="3.5"></path>
+<path class="text-secondary" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-dasharray="82, 100" stroke-linecap="round" stroke-width="3.5"></path>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="font-metric-display text-[18px] font-bold text-text-primary leading-none">82</span>
+<span class="text-[9px] font-caption text-text-secondary leading-none mt-0.5">/100</span>
+</div>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-title-sm text-[14px] font-bold text-text-primary">Strong Senior Hire</span>
+<span class="w-1.5 h-1.5 rounded-full bg-success-green"></span>
+</div>
+<p class="font-caption text-caption text-text-secondary mt-0.5">
+          Top 8% of Target L5 candidates in technical architecture scoping.
+        </p>
+</div>
+</div>
+<!-- 5-Factor Progress Bar Metrics -->
+<div class="space-y-3 pt-1">
+<div class="space-y-1">
+<div class="flex justify-between text-caption font-caption">
+<span class="font-medium text-text-primary">Technical Architecture Depth</span>
+<span class="font-bold text-text-primary">88%</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-surface-dark rounded-full" style="width: 88%;"></div>
+</div>
+</div>
+<div class="space-y-1">
+<div class="flex justify-between text-caption font-caption">
+<span class="font-medium text-text-primary">Relevance to JD &amp; Scope</span>
+<span class="font-bold text-text-primary">85%</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-surface-dark rounded-full" style="width: 85%;"></div>
+</div>
+</div>
+<div class="space-y-1">
+<div class="flex justify-between text-caption font-caption">
+<span class="font-medium text-text-primary">Communication &amp; STAR Rigor</span>
+<span class="font-bold text-text-primary">84%</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 84%;"></div>
+</div>
+</div>
+<div class="space-y-1">
+<div class="flex justify-between text-caption font-caption">
+<span class="font-medium text-text-primary">Tradeoff &amp; Fallback Analysis</span>
+<span class="font-bold text-text-primary">78%</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 78%;"></div>
+</div>
+</div>
+<div class="space-y-1">
+<div class="flex justify-between text-caption font-caption">
+<span class="font-medium text-text-primary">Pacing &amp; Delivery Confidence</span>
+<span class="font-bold text-text-primary">76% (138 WPM)</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-on-tertiary-container rounded-full" style="width: 76%;"></div>
+</div>
+</div>
+</div>
+<!-- Strengths & Calibration Gaps Bento Pods -->
+<div class="space-y-3 pt-2">
+<!-- Strengths -->
+<div class="p-3.5 rounded-2xl bg-success-pill-bg text-on-surface space-y-2">
+<div class="flex items-center gap-1.5 text-success-green font-title-sm text-[12px] font-bold">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+          Strengths Identified
+        </div>
+<ul class="space-y-1.5 font-caption text-caption text-text-primary pl-1">
+<li class="flex items-start gap-1.5">
+<span class="text-success-green font-bold text-[13px]">•</span>
+<span>Explicitly separated client-side optimistic latency from authoritative CRDT consensus.</span>
+</li>
+<li class="flex items-start gap-1.5">
+<span class="text-success-green font-bold text-[13px]">•</span>
+<span>Referenced standard ecosystem toolchains (Yjs / Automerge) effortlessly.</span>
+</li>
+</ul>
+</div>
+<!-- Calibration Gap -->
+<div class="p-3.5 rounded-2xl bg-warning-pill-bg text-on-surface space-y-2">
+<div class="flex items-center gap-1.5 text-warning-amber font-title-sm text-[12px] font-bold">
+<span class="material-symbols-outlined text-[16px]">warning</span>
+          Key Calibration Gap
+        </div>
+<p class="font-caption text-caption text-text-primary leading-relaxed">
+          Could elaborate further on network reconnect re-sync storms and how state mutations scale when concurrent nodes reach 10,000+.
+        </p>
+</div>
+<!-- Suggested L5 Phrasing Card (Gradient AI Insight Moment) -->
+<div class="p-4 rounded-2xl bg-gradient-to-br from-hero-mint/20 via-surface-container-low to-tertiary-fixed/30 space-y-2 relative overflow-hidden">
+<div class="flex items-center justify-between">
+<span class="font-label-pill text-[11px] font-bold uppercase tracking-wider text-text-primary flex items-center gap-1">
+<span class="text-secondary font-bold">✦</span> Recommended L5 Pivot Phrasing
+          </span>
+<span class="material-symbols-outlined text-[16px] text-text-secondary">content_copy</span>
+</div>
+<p class="font-caption text-caption text-text-primary italic leading-normal">
+          “To mitigate synchronization storms upon partition recovery, I apply an exponential jitter backoff algorithm alongside binary delta compression.”
+        </p>
+</div>
+</div>
+</section>
+<!-- Recommended Company Practice Decks (Horizontal Bento Touch Scroller) -->
+<section class="flex flex-col space-y-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px] text-secondary">collections_bookmark</span>
+<h2 class="font-headline-md text-[18px] text-text-primary font-bold">Targeted Practice Decks</h2>
+</div>
+<a class="font-caption text-caption font-semibold text-secondary hover:underline" href="#">View All (8)</a>
+</div>
+<div class="flex gap-3 overflow-x-auto pb-2 -mx-space-md px-space-md scroll-smooth">
+<!-- Deck 1 -->
+<div class="min-w-[240px] max-w-[240px] bg-surface-container-lowest p-4 rounded-3xl shadow-sm flex flex-col justify-between space-y-3 flex-shrink-0">
+<div class="space-y-1.5">
+<div class="w-8 h-8 rounded-xl bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px] text-text-primary">star</span>
+</div>
+<h3 class="font-title-sm text-[14px] font-bold text-text-primary leading-tight">Google L5 Behavioral STAR</h3>
+<p class="font-caption text-caption text-text-secondary">8 Scenarios • Cross-functional conflict</p>
+</div>
+<div class="pt-2 flex items-center justify-between">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-success-pill-bg text-success-green font-label-pill text-[10px] font-bold">
+            89% Readiness
+          </span>
+<button aria-label="Start Google L5 Behavioral STAR deck" class="w-8 h-8 rounded-full bg-surface-dark text-on-primary flex items-center justify-center active:scale-95" type="button">
+<span class="material-symbols-outlined text-[16px]">play_arrow</span>
+</button>
+</div>
+</div>
+<!-- Deck 2 -->
+<div class="min-w-[240px] max-w-[240px] bg-surface-container-lowest p-4 rounded-3xl shadow-sm flex flex-col justify-between space-y-3 flex-shrink-0">
+<div class="space-y-1.5">
+<div class="w-8 h-8 rounded-xl bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px] text-text-primary">hub</span>
+</div>
+<h3 class="font-title-sm text-[14px] font-bold text-text-primary leading-tight">System Design Scalability</h3>
+<p class="font-caption text-caption text-text-secondary">12 Interactive Modules • Replay Logs</p>
+</div>
+<div class="pt-2 flex items-center justify-between">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-fixed font-label-pill text-[10px] font-bold">
+            High Priority
+          </span>
+<button aria-label="Start System Design Scalability deck" class="w-8 h-8 rounded-full bg-surface-dark text-on-primary flex items-center justify-center active:scale-95" type="button">
+<span class="material-symbols-outlined text-[16px]">play_arrow</span>
+</button>
+</div>
+</div>
+<!-- Deck 3 -->
+<div class="min-w-[240px] max-w-[240px] bg-surface-container-lowest p-4 rounded-3xl shadow-sm flex flex-col justify-between space-y-3 flex-shrink-0">
+<div class="space-y-1.5">
+<div class="w-8 h-8 rounded-xl bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px] text-text-primary">layers</span>
+</div>
+<h3 class="font-title-sm text-[14px] font-bold text-text-primary leading-tight">Stripe React Frameworks</h3>
+<p class="font-caption text-caption text-text-secondary">6 Scenarios • Micro-frontend bounds</p>
+</div>
+<div class="pt-2 flex items-center justify-between">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-success-pill-bg text-success-green font-label-pill text-[10px] font-bold">
+            94% Match
+          </span>
+<button aria-label="Start Stripe React Frameworks deck" class="w-8 h-8 rounded-full bg-surface-dark text-on-primary flex items-center justify-center active:scale-95" type="button">
+<span class="material-symbols-outlined text-[16px]">play_arrow</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+</div>
+<script>
+  // Simple micro-interaction for simulator mode switching
+  const voiceTab = document.getElementById('tab-voice');
+  const codeTab = document.getElementById('tab-code');
+
+  if (voiceTab && codeTab) {
+    voiceTab.addEventListener('click', () => {
+      voiceTab.className = "px-4 py-2 rounded-full bg-surface-dark text-on-primary font-title-sm text-[12px] shadow-sm flex items-center gap-1.5 transition-all";
+      codeTab.className = "px-4 py-2 rounded-full text-text-secondary font-title-sm text-[12px] flex items-center gap-1.5 transition-all hover:text-text-primary";
+    });
+
+    codeTab.addEventListener('click', () => {
+      codeTab.className = "px-4 py-2 rounded-full bg-surface-dark text-on-primary font-title-sm text-[12px] shadow-sm flex items-center gap-1.5 transition-all";
+      voiceTab.className = "px-4 py-2 rounded-full text-text-secondary font-title-sm text-[12px] flex items-center gap-1.5 transition-all hover:text-text-primary";
+    });
+  }
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(0,0,0,0.04)]" data-active-classes="text-primary font-semibold"><div class="flex justify-around items-center h-16 px-space-xs"><a class="flex flex-col items-center justify-center min-w-[56px] h-12 rounded-xl text-text-secondary hover:text-text-primary transition-all active:scale-95" data-path="dash" href="#"><span class="material-symbols-outlined text-[22px]">grid_view</span><span class="font-label-nav text-[11px] mt-0.5 tracking-tight">Dash</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-12 rounded-xl text-text-secondary hover:text-text-primary transition-all active:scale-95" data-path="resumes" href="#"><span class="material-symbols-outlined text-[22px]">description</span><span class="font-label-nav text-[11px] mt-0.5 tracking-tight">Resumes</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-12 rounded-xl text-text-secondary hover:text-text-primary transition-all active:scale-95" data-path="jobs" href="#"><span class="material-symbols-outlined text-[22px]">travel_explore</span><span class="font-label-nav text-[11px] mt-0.5 tracking-tight">Jobs</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-12 rounded-xl text-text-secondary hover:text-text-primary transition-all active:scale-95" data-path="pipeline" href="#"><span class="material-symbols-outlined text-[22px]">view_kanban</span><span class="font-label-nav text-[11px] mt-0.5 tracking-tight">Pipeline</span></a><a aria-current="page" class="flex flex-col items-center justify-center min-w-[56px] h-12 rounded-xl transition-all active:scale-95 text-primary font-semibold" data-path="prep" href="#"><span class="material-symbols-outlined text-[22px]">psychology</span><span class="font-label-nav text-[11px] mt-0.5 tracking-tight">Prep</span></a></div></nav></body></html>

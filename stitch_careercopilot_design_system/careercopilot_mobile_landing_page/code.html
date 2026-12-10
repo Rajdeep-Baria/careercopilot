@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100%;min-height:100%;margin:0;padding:0;}body{overscroll-behavior:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-surface-variant": "#46464b", "on-tertiary-container": "#7373fc", "surface-variant": "#e0e2e8", "on-secondary-fixed-variant": "#005143", "on-tertiary-fixed-variant": "#322ebc", "surface-dark": "#14151A", "on-error": "#ffffff", "primary-fixed": "#e3e1e9", "inverse-primary": "#c7c6cd", "error-container": "#ffdad6", "on-background": "#181c20", "on-surface": "#181c20", "secondary-container": "#73f9db", "surface-container": "#eceef4", "on-tertiary-fixed": "#0a006b", "on-primary": "#ffffff", "secondary-fixed": "#73f9db", "on-tertiary": "#ffffff", "surface-bright": "#f7f9ff", "primary-container": "#1a1b20", "surface-dim": "#d8dae0", "avatar-ring-coral": "#F0A98A", "tertiary-container": "#0a006b", "primary": "#000000", "on-primary-fixed-variant": "#46464c", "surface-tint": "#5e5e64", "tertiary": "#000000", "on-primary-container": "#83838a", "inverse-on-surface": "#eff1f7", "outline-variant": "#c7c6cb", "outline": "#77767b", "surface-light": "#FFFFFF", "text-primary": "#111114", "hero-mint": "#7CF0D6", "secondary-fixed-dim": "#53dcbf", "tertiary-fixed-dim": "#c1c1ff", "border-subtle": "#ECECEF", "secondary": "#006b5a", "success-pill-bg": "#E4F7EC", "on-secondary-fixed": "#00201a", "warning-amber": "#F59E0B", "text-secondary": "#8A8D98", "background": "#f7f9ff", "surface-container-lowest": "#ffffff", "error": "#ba1a1a", "surface-container-low": "#f1f3f9", "primary-fixed-dim": "#c7c6cd", "surface": "#f7f9ff", "tertiary-fixed": "#e2dfff", "success-green": "#1FAE5F", "surface-container-high": "#e6e8ee", "inverse-surface": "#2d3135", "surface-container-highest": "#e0e2e8", "on-secondary-container": "#007260", "text-tertiary": "#B0B3BD", "on-error-container": "#93000a", "on-primary-fixed": "#1a1b20", "on-secondary": "#ffffff", "warning-pill-bg": "#FEF3C7" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "gutter": "1.5rem", "space-xl": "2rem", "space-sm": "0.5rem", "margin": "2rem", "space-md": "1rem", "space-xs": "0.25rem", "space-lg": "1.5rem" }, fontFamily: { "caption": ["Inter"], "metric-display": ["Plus Jakarta Sans"], "headline-hero-mobile": ["Plus Jakarta Sans"], "label-pill": ["Plus Jakarta Sans"], "body-medium": ["Inter"], "label-nav": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "title-sm": ["Plus Jakarta Sans"], "body-base": ["Inter"], "headline-md": ["Plus Jakarta Sans"], "headline-hero": ["Plus Jakarta Sans"] }, fontSize: { "caption": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "400" }], "metric-display": ["26px", { "lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "headline-hero-mobile": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "label-pill": ["12px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "600" }], "body-medium": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "500" }], "label-nav": ["13px", { "lineHeight": "18px", "letterSpacing": "-0.005em", "fontWeight": "500" }], "headline-lg": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.025em", "fontWeight": "700" }], "title-sm": ["16px", { "lineHeight": "22px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "body-base": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }], "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "headline-hero": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.03em", "fontWeight": "700" }] } } } }</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface font-body-base text-body-base min-h-screen flex flex-col antialiased selection:bg-secondary-fixed selection:text-on-secondary-fixed"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-gutter flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><img alt="Minimalist geometric modern SaaS logo mark for CareerCopilot featuring a mint teal stylized dynamic dual-wing arrow or pilot chevron enclosed in an ultra-clean rounded geometric glyph, high contrast dark navy background with mint teal highlight.. Brand logo. - Primary color: #14151a - Font: plusJakartaSans - Mode: light - Roundness: rounded-md " class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1XFADY6848Z778hQBDPvzKS7yzV21ZCTpS4FUOpe0U8bfarsdHNe-jOMfxHnGrgoZW0qazr0diP6Mp66u5vC-uOYJ6q4es4ZJAEQNZwk9KqfIi43cj1ydktkrDVgJLcBfp0oOuJxjnZnbnANNeYrnGZzFNob3zmZETPRGv-PP7WT_0N4vlbl6ssRjNAc3z_nG_nc6aoJKGdffBeIVeZKR68bVWBjixj4xIvwcCKYsPByKICYFoJxb0HOpzt"/><span class="font-title-sm text-title-sm text-text-primary tracking-tight truncate">CareerCopilot</span></div><div class="hidden"><span class="font-label-pill text-label-pill text-text-secondary">Landing Page</span></div><div class="flex items-center gap-space-xs"><a class="h-11 px-space-sm flex items-center justify-center font-label-nav text-label-nav text-on-surface-variant hover:text-text-primary transition-colors" data-path="sign-in" href="#">Sign In</a><a class="h-11 px-space-md rounded-full bg-surface-dark text-on-primary font-label-pill text-label-pill flex items-center justify-center shadow-[0_1px_2px_rgba(0,0,0,0.08)] hover:bg-primary-container transition-all" data-path="get-started" href="#">Get Started</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ml-space-xs"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 w-full bg-surface pt-16 flex flex-col"><div class="flex flex-col w-full">
+<!-- Top Ambient Glow Pill Background -->
+<div class="relative w-full overflow-hidden px-gutter pt-space-md pb-space-lg flex flex-col items-center text-center">
+<div class="absolute -top-16 left-1/2 -translate-x-1/2 w-80 h-44 bg-secondary-container/40 rounded-full blur-3xl pointer-events-none -z-10"></div>
+<div class="absolute top-24 -right-12 w-48 h-48 bg-on-tertiary-container/15 rounded-full blur-2xl pointer-events-none -z-10"></div>
+<!-- Micro Pill Badge -->
+<div class="inline-flex items-center gap-space-xs px-3.5 py-1.5 rounded-full bg-surface-container-lowest shadow-sm mb-space-md">
+<span class="text-secondary font-label-pill text-label-pill flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] animate-pulse" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+        AI-Powered Job Search
+      </span>
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span class="font-caption text-caption text-text-secondary">v3.2 Released</span>
+</div>
+<!-- Punchy Mobile Headline -->
+<h1 class="font-headline-hero-mobile text-headline-hero-mobile text-text-primary tracking-tight max-w-sm">
+      Your AI copilot for getting hired.
+    </h1>
+<!-- Supporting Mobile Copy -->
+<p class="font-body-base text-body-base text-on-surface-variant mt-space-sm max-w-xs leading-relaxed">
+      Analyze every opportunity, tailor applications, and prepare smarter for interviews—all in one high-precision workspace.
+    </p>
+<!-- CTAs -->
+<div class="w-full flex flex-col gap-space-xs mt-space-lg max-w-xs">
+<a class="w-full h-12 rounded-full bg-surface-dark text-on-primary font-title-sm text-title-sm flex items-center justify-center gap-2 shadow-md hover:opacity-95 transition-all" data-path="get-started" href="#">
+<span>Get Started Free</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<a class="w-full h-11 rounded-full bg-surface-container-lowest text-text-primary font-body-medium text-body-medium flex items-center justify-center hover:bg-surface-container-low transition-colors shadow-sm" href="#how-it-works">
+        See How It Works
+      </a>
+</div>
+<!-- Assurance -->
+<div class="flex items-center justify-center gap-2 mt-space-sm">
+<span class="material-symbols-outlined text-secondary text-[16px]">verified_user</span>
+<span class="font-caption text-caption text-text-secondary">No credit card required • 14-day pro trial</span>
+</div>
+<!-- Interactive Bento Hero Mobile Card -->
+<div class="w-full mt-space-lg rounded-2xl bg-surface-container-lowest p-space-md shadow-[0_4px_24px_rgba(0,0,0,0.06)] text-left flex flex-col gap-space-md">
+<!-- Status Row -->
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-2 min-w-0">
+<div class="w-2.5 h-2.5 rounded-full bg-secondary animate-ping"></div>
+<span class="font-label-pill text-label-pill text-text-primary truncate">Target Pipeline: Senior Frontend</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-success-pill-bg text-success-green font-label-pill text-[11px] flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-success-green"></span>
+          Live Sync
+        </span>
+</div>
+<!-- 2-Stat Mini Pod Strip -->
+<div class="grid grid-cols-2 gap-space-sm">
+<!-- Match Stat -->
+<div class="p-space-sm rounded-xl bg-surface-container-low flex flex-col justify-between">
+<span class="font-caption text-caption text-text-secondary">Job Affinity</span>
+<div class="flex items-baseline justify-between mt-1">
+<span class="font-metric-display text-[24px] text-text-primary">82%</span>
+<span class="text-success-green font-label-pill text-[11px] bg-success-pill-bg px-1.5 py-0.5 rounded-full">+14% ATS</span>
+</div>
+<!-- Progress bar -->
+<div class="w-full bg-surface-container h-1.5 rounded-full mt-2 overflow-hidden">
+<div class="bg-secondary-fixed-dim h-full rounded-full" style="width: 82%;"></div>
+</div>
+</div>
+<!-- ATS Stat -->
+<div class="p-space-sm rounded-xl bg-surface-dark text-on-primary flex flex-col justify-between">
+<span class="font-caption text-caption text-on-primary-container">ATS Score</span>
+<div class="flex items-baseline justify-between mt-1">
+<span class="font-metric-display text-[24px] text-on-primary">87</span>
+<span class="text-hero-mint font-label-pill text-[11px]">Rank A+</span>
+</div>
+<!-- Mini SVG Sparkline -->
+<svg class="w-full h-4 mt-1" fill="none" preserveaspectratio="none" viewbox="0 0 100 20">
+<path d="M0,16 Q18,14 30,6 T65,9 T100,2" fill="none" stroke="#7CF0D6" stroke-linecap="round" stroke-width="2.5"></path>
+</svg>
+</div>
+</div>
+<!-- Target Role Pill/Card -->
+<div class="p-space-sm rounded-xl bg-surface-container-low flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-lg bg-surface-dark flex items-center justify-center text-hero-mint font-bold text-xs">
+              G
+            </div>
+<div>
+<p class="font-title-sm text-[13px] leading-tight text-text-primary">Google • Senior Frontend</p>
+<p class="font-caption text-[11px] text-text-secondary">Mountain View, CA • Full-time</p>
+</div>
+</div>
+<span class="font-label-pill text-label-pill px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container">91% Match</span>
+</div>
+<div class="mt-1 flex items-center justify-between font-caption text-caption text-text-primary bg-surface-container-lowest p-2 rounded-lg">
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-secondary">event_available</span>
+            Round 2: Live System Design
+          </span>
+<span class="font-label-pill text-label-pill text-text-secondary">Tomorrow</span>
+</div>
+</div>
+<!-- AI Smart Copilot Recommendation Preview -->
+<div class="p-space-sm rounded-xl bg-gradient-to-br from-surface-dark via-primary-container to-surface-dark text-on-primary flex flex-col gap-2">
+<div class="flex items-center gap-1.5 text-hero-mint font-label-pill text-label-pill">
+<span class="material-symbols-outlined text-[15px]">neurology</span>
+<span>Copilot Intelligence Diagnostic</span>
+</div>
+<p class="font-body-medium text-body-medium text-surface-container-high leading-snug">
+          "High affinity in React architecture. Add <span class="text-hero-mint font-semibold">TypeScript Generics</span> &amp; <span class="text-hero-mint font-semibold">Web Vitals</span> metrics to boost interview callbacks by +14%."
+        </p>
+<div class="flex flex-wrap gap-1 mt-1">
+<span class="px-2 py-0.5 rounded-full bg-warning-pill-bg text-warning-amber font-label-pill text-[11px] flex items-center gap-0.5">
+<span>+</span> TypeScript
+          </span>
+<span class="px-2 py-0.5 rounded-full bg-warning-pill-bg text-warning-amber font-label-pill text-[11px] flex items-center gap-0.5">
+<span>+</span> Docker
+          </span>
+<span class="px-2 py-0.5 rounded-full bg-warning-pill-bg text-warning-amber font-label-pill text-[11px] flex items-center gap-0.5">
+<span>+</span> AWS ECS
+          </span>
+<span class="px-2 py-0.5 rounded-full bg-success-pill-bg text-success-green font-label-pill text-[11px] flex items-center gap-0.5">
+<span>✓</span> Next.js 14
+          </span>
+</div>
+</div>
+</div>
+</div>
+<!-- Target Audience Ticker Bar -->
+<div class="w-full bg-surface-container-high py-space-sm px-gutter flex flex-col items-center gap-2 text-center">
+<p class="font-label-pill text-label-pill text-text-secondary uppercase tracking-wider">
+      Engineered for students, freshers &amp; ambitious tech leads
+    </p>
+<div class="flex items-center gap-2 overflow-x-auto w-full no-scrollbar pb-1 justify-start sm:justify-center">
+<span class="shrink-0 px-3 py-1 rounded-full bg-surface-container-lowest font-body-medium text-[13px] text-text-primary shadow-sm flex items-center gap-1.5">
+        🎯 ATS Diagnostic
+      </span>
+<span class="shrink-0 px-3 py-1 rounded-full bg-surface-container-lowest font-body-medium text-[13px] text-text-primary shadow-sm flex items-center gap-1.5">
+        ⚡ 1-Click Tailor
+      </span>
+<span class="shrink-0 px-3 py-1 rounded-full bg-surface-container-lowest font-body-medium text-[13px] text-text-primary shadow-sm flex items-center gap-1.5">
+        🎙️ Voice Mock Prep
+      </span>
+<span class="shrink-0 px-3 py-1 rounded-full bg-surface-container-lowest font-body-medium text-[13px] text-text-primary shadow-sm flex items-center gap-1.5">
+        📊 Kanban Sync
+      </span>
+</div>
+</div>
+<!-- The Bottleneck / Problem Cards Section -->
+<section class="px-gutter py-space-xl flex flex-col gap-space-lg">
+<div class="flex flex-col gap-1.5 text-left">
+<span class="font-label-pill text-label-pill text-secondary uppercase tracking-wider">The Problem</span>
+<h2 class="font-headline-md text-headline-md text-text-primary tracking-tight">
+        Applying to jobs shouldn't feel like guesswork.
+      </h2>
+<p class="font-body-base text-body-base text-on-surface-variant">
+        Standard job hunting drains hours with zero transparency. Here is why applications vanish into voids:
+      </p>
+</div>
+<div class="flex flex-col gap-space-sm">
+<!-- Card 1 -->
+<div class="p-space-md rounded-2xl bg-surface-container-lowest shadow-sm flex gap-space-sm items-start">
+<div class="w-10 h-10 rounded-xl bg-error-container text-error flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">content_paste_off</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="font-title-sm text-title-sm text-text-primary">Sending the same resume everywhere</h3>
+<p class="font-body-base text-body-base text-on-surface-variant">
+            Over <span class="font-semibold text-text-primary">84% of resumes</span> are culled by automated parser thresholds before reaching a hiring manager.
+          </p>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="p-space-md rounded-2xl bg-surface-container-lowest shadow-sm flex gap-space-sm items-start">
+<div class="w-10 h-10 rounded-xl bg-warning-pill-bg text-warning-amber flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">visibility_off</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="font-title-sm text-title-sm text-text-primary">Blind ghosting &amp; vague feedback</h3>
+<p class="font-body-base text-body-base text-on-surface-variant">
+            Automated rejections don't tell you which keywords were missing or if your bullet points lacked quantifiable metrics.
+          </p>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="p-space-md rounded-2xl bg-surface-container-lowest shadow-sm flex gap-space-sm items-start">
+<div class="w-10 h-10 rounded-xl bg-surface-container-highest text-on-surface-variant flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">timer_off</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="font-title-sm text-title-sm text-text-primary">Preparing too late for technical rounds</h3>
+<p class="font-body-base text-body-base text-on-surface-variant">
+            Candidates scramble for 48 hours once an interview invite lands, lacking custom question maps matching that exact company.
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 4-Step Orchestration Timeline -->
+<section class="px-gutter py-space-xl bg-surface-container-low flex flex-col gap-space-lg" id="how-it-works">
+<div class="flex flex-col gap-1">
+<span class="font-label-pill text-label-pill text-secondary uppercase tracking-wider">Precision Protocol</span>
+<h2 class="font-headline-md text-headline-md text-text-primary">How CareerCopilot lands offers</h2>
+<p class="font-body-base text-body-base text-on-surface-variant">
+        A continuous intelligence feedback loop tailored to each submission.
+      </p>
+</div>
+<!-- Timeline Container -->
+<div class="relative flex flex-col gap-space-md pl-4">
+<!-- Continuous vertical track -->
+<div class="absolute left-6 top-3 bottom-8 w-0.5 bg-secondary-fixed-dim/60"></div>
+<!-- Step 01 -->
+<div class="relative flex items-start gap-space-md">
+<div class="relative z-10 w-9 h-9 rounded-full bg-surface-dark text-hero-mint flex items-center justify-center font-metric-display text-[14px] shadow-sm shrink-0">
+          01
+        </div>
+<div class="flex-1 bg-surface-container-lowest p-space-md rounded-xl shadow-sm">
+<span class="font-label-pill text-[11px] text-secondary">Step 01 • Ingestion</span>
+<h4 class="font-title-sm text-title-sm text-text-primary mt-0.5">Upload Baseline Resume</h4>
+<p class="font-body-base text-body-base text-on-surface-variant mt-1">
+            Drop your PDF or DOCX. Copilot parses your career graph into verified nodes of impact, scope, and technical stacks.
+          </p>
+</div>
+</div>
+<!-- Step 02 -->
+<div class="relative flex items-start gap-space-md">
+<div class="relative z-10 w-9 h-9 rounded-full bg-surface-dark text-hero-mint flex items-center justify-center font-metric-display text-[14px] shadow-sm shrink-0">
+          02
+        </div>
+<div class="flex-1 bg-surface-container-lowest p-space-md rounded-xl shadow-sm">
+<span class="font-label-pill text-[11px] text-secondary">Step 02 • Role Parsing</span>
+<h4 class="font-title-sm text-title-sm text-text-primary mt-0.5">Ingest Target Opportunity</h4>
+<p class="font-body-base text-body-base text-on-surface-variant mt-1">
+            Paste any LinkedIn, Lever, Greenhouse, or Indeed URL. Copilot extracts implicit hiring manager criteria and ATS taxonomy.
+          </p>
+</div>
+</div>
+<!-- Step 03 -->
+<div class="relative flex items-start gap-space-md">
+<div class="relative z-10 w-9 h-9 rounded-full bg-secondary text-surface-dark flex items-center justify-center font-metric-display text-[14px] shadow-sm shrink-0">
+          03
+        </div>
+<div class="flex-1 bg-surface-container-lowest p-space-md rounded-xl shadow-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-pill text-[11px] text-secondary">Step 03 • AI Alignment</span>
+<span class="font-label-pill text-[10px] px-1.5 py-0.5 rounded bg-success-pill-bg text-success-green">Zero Hallucination</span>
+</div>
+<h4 class="font-title-sm text-title-sm text-text-primary mt-0.5">Tailor &amp; Refine Artifacts</h4>
+<p class="font-body-base text-body-base text-on-surface-variant mt-1">
+            Rephrase your experience into quantitative Google XYZ frameworks that pass automated screenings naturally.
+          </p>
+</div>
+</div>
+<!-- Step 04 -->
+<div class="relative flex items-start gap-space-md">
+<div class="relative z-10 w-9 h-9 rounded-full bg-surface-dark text-hero-mint flex items-center justify-center font-metric-display text-[14px] shadow-sm shrink-0">
+          04
+        </div>
+<div class="flex-1 bg-surface-container-lowest p-space-md rounded-xl shadow-sm">
+<span class="font-label-pill text-[11px] text-secondary">Step 04 • Closing</span>
+<h4 class="font-title-sm text-title-sm text-text-primary mt-0.5">Simulate &amp; Track Pipeline</h4>
+<p class="font-body-base text-body-base text-on-surface-variant mt-1">
+            Practice AI voice behavioral and live coding prompts scored against previous successful hires for that team.
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Core Capabilities Bento (Stacked Mobile Cards) -->
+<section class="px-gutter py-space-xl flex flex-col gap-space-lg">
+<div class="flex flex-col gap-1">
+<span class="font-label-pill text-label-pill text-secondary uppercase tracking-wider">Features</span>
+<h2 class="font-headline-md text-headline-md text-text-primary">Equipped for every hiring stage</h2>
+<p class="font-body-base text-body-base text-on-surface-variant">
+        High-yield tools calibrated to turn applications into signed offers.
+      </p>
+</div>
+<div class="flex flex-col gap-space-md">
+<!-- Capability 1: Resume Diagnostic -->
+<div class="p-space-md rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[24px]">troubleshoot</span>
+<h3 class="font-title-sm text-title-sm text-text-primary">Resume Diagnostic Engine</h3>
+</div>
+<span class="font-metric-display text-[20px] text-text-primary">88<span class="text-caption font-body-base text-text-secondary">/100</span></span>
+</div>
+<p class="font-body-base text-body-base text-on-surface-variant">
+          In-depth scoring on clarity, recruiter scan speeds, and XYZ impact formatting.
+        </p>
+<div class="p-space-sm rounded-xl bg-surface-container-low flex flex-col gap-2 mt-1">
+<div class="flex justify-between items-center font-caption text-caption">
+<span class="text-text-primary font-medium">ATS Parser Readability</span>
+<span class="text-success-green font-semibold">91%</span>
+</div>
+<div class="w-full bg-surface-container h-1.5 rounded-full overflow-hidden">
+<div class="bg-secondary-fixed-dim h-full rounded-full" style="width: 91%;"></div>
+</div>
+<div class="flex justify-between items-center font-caption text-caption">
+<span class="text-text-primary font-medium">Quantified XYZ Punch</span>
+<span class="text-success-green font-semibold">86%</span>
+</div>
+<div class="w-full bg-surface-container h-1.5 rounded-full overflow-hidden">
+<div class="bg-secondary-fixed-dim h-full rounded-full" style="width: 86%;"></div>
+</div>
+</div>
+</div>
+<!-- Capability 2: Interactive Before / After -->
+<div class="p-space-md rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[24px]">transform</span>
+<h3 class="font-title-sm text-title-sm text-text-primary">Dynamic Bullet Re-engineering</h3>
+</div>
+<p class="font-body-base text-body-base text-on-surface-variant">
+          Tap below to compare your initial draft with AI-boosted quantifiable metrics:
+        </p>
+<div class="p-space-md rounded-xl bg-surface-dark text-on-primary flex flex-col gap-2 transition-all" id="bullet-toggle-box">
+<div class="flex items-center justify-between">
+<span class="font-label-pill text-[11px] px-2 py-0.5 rounded-full bg-error-container text-error" id="bullet-tag">
+              Initial Draft
+            </span>
+<button class="font-label-pill text-[11px] text-hero-mint flex items-center gap-1 hover:underline" id="toggle-bullet-btn">
+<span>Toggle Preview</span>
+<span class="material-symbols-outlined text-[14px]">swap_horiz</span>
+</button>
+</div>
+<p class="font-body-medium text-body-medium text-surface-container-highest transition-all leading-snug" id="bullet-text">
+            "Built React app for user dashboard and connected API endpoints."
+          </p>
+<div class="flex items-center gap-2 text-caption text-text-tertiary pt-1">
+<span class="material-symbols-outlined text-[14px] text-hero-mint">trending_up</span>
+<span id="bullet-impact">Impact rating: Low • 0 metrics detected</span>
+</div>
+</div>
+</div>
+<!-- Capability 3: Interview Voice Simulator -->
+<div class="p-space-md rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[24px]">mic</span>
+<h3 class="font-title-sm text-title-sm text-text-primary">Mock Interview Simulator</h3>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-on-tertiary-container/15 text-on-tertiary-container font-label-pill text-[11px]">Audio AI</span>
+</div>
+<p class="font-body-base text-body-base text-on-surface-variant">
+          Real-time roleplay for behavioral &amp; system architecture questions.
+        </p>
+<div class="p-space-sm rounded-xl bg-surface-container-low flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-caption text-caption text-text-secondary">Simulated Prompt: "Tell me about a race condition..."</span>
+<span class="font-label-pill text-[11px] text-success-green">Score 78</span>
+</div>
+<!-- Waveform visualizer simulation -->
+<div class="h-8 flex items-center justify-between px-2 gap-1">
+<div class="w-1 bg-secondary rounded-full h-3 animate-pulse"></div>
+<div class="w-1 bg-secondary rounded-full h-6 animate-pulse"></div>
+<div class="w-1 bg-secondary rounded-full h-4"></div>
+<div class="w-1 bg-secondary rounded-full h-7 animate-pulse"></div>
+<div class="w-1 bg-surface-dark rounded-full h-8"></div>
+<div class="w-1 bg-secondary rounded-full h-5 animate-pulse"></div>
+<div class="w-1 bg-secondary rounded-full h-3"></div>
+<div class="w-1 bg-secondary rounded-full h-7"></div>
+<div class="w-1 bg-secondary rounded-full h-2"></div>
+<div class="w-1 bg-secondary rounded-full h-4 animate-pulse"></div>
+<div class="w-1 bg-surface-dark rounded-full h-6"></div>
+<div class="w-1 bg-secondary rounded-full h-3"></div>
+</div>
+<div class="flex items-center justify-between font-caption text-[12px] text-text-secondary pt-1">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-success-green text-[15px]">check</span>
+              STAR format followed
+            </span>
+<span class="text-text-primary font-medium">Confidence: 94%</span>
+</div>
+</div>
+</div>
+<!-- Capability 4: Pipeline Kanban Preview -->
+<div class="p-space-md rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[24px]">view_kanban</span>
+<h3 class="font-title-sm text-title-sm text-text-primary">Unified Opportunity Pipeline</h3>
+</div>
+<p class="font-body-base text-body-base text-on-surface-variant">
+          No more disorganized spreadsheets. Track rounds, follow-up timers, and note summaries.
+        </p>
+<div class="grid grid-cols-3 gap-2 text-center pt-1">
+<div class="p-2 rounded-lg bg-surface-container-low flex flex-col items-center">
+<span class="font-metric-display text-[18px] text-text-primary">12</span>
+<span class="font-caption text-[11px] text-text-secondary">Saved</span>
+</div>
+<div class="p-2 rounded-lg bg-surface-container-low flex flex-col items-center">
+<span class="font-metric-display text-[18px] text-text-primary">6</span>
+<span class="font-caption text-[11px] text-text-secondary">Applied</span>
+</div>
+<div class="p-2 rounded-lg bg-success-pill-bg flex flex-col items-center">
+<span class="font-metric-display text-[18px] text-success-green">2</span>
+<span class="font-caption text-[11px] text-success-green font-semibold">Offer Rec.</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Verified Testimonials & Social Proof -->
+<section class="px-gutter py-space-xl bg-surface-container-low flex flex-col gap-space-lg">
+<div class="flex flex-col gap-1 text-left">
+<span class="font-label-pill text-label-pill text-secondary uppercase tracking-wider">Candidate Success</span>
+<h2 class="font-headline-md text-headline-md text-text-primary">From ghosted to multi-offer</h2>
+<p class="font-body-base text-body-base text-on-surface-variant">
+        See how active tech job seekers turned their pipeline around.
+      </p>
+</div>
+<div class="flex flex-col gap-space-sm">
+<!-- Testimonial 1 -->
+<div class="p-space-md rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center gap-3">
+<img class="w-11 h-11 rounded-full object-cover shadow-sm" data-alt="Professional studio portrait headshot of a smiling South Asian male software engineer with glasses, clean modern lighting, navy aesthetic studio background matching modern tech executive profile." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJA6faQbgQrvLUHfZY5OVb26JRvb33vVGsaJHiXeyaJLV6m376bXr52gLjvSWK3WRYczfa3hQNKgnlNO6nVUHwHUdOZpjC8JYbaQf6wzvHQp-mLdgq0mPh-FI7HWpuH-fpszv0GFAhT3-bMDJQE7KRl9E33YPNyCf-RPwL7WDM__KI-Q7qI1XxDT2hRC_vY304KKkU8CpAr9UxBt_3GYOjerN_tZG8SF3BNUjnMMHCiwBsbWlvDAi38Q"/>
+<div>
+<h4 class="font-title-sm text-[14px] text-text-primary">Aman R.</h4>
+<p class="font-caption text-caption text-text-secondary">Software Engineer • Now at Stripe</p>
+</div>
+</div>
+<p class="font-body-base text-body-base text-on-surface-variant italic">
+          "I applied to 60+ companies and heard back from 2. With CareerCopilot, my ATS score went from 61 to 89, and I landed 5 first-round interviews within two weeks."
+        </p>
+<div class="flex items-center gap-1 text-warning-amber text-xs">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-text-secondary ml-1 font-caption text-[11px]">Verified Placement</span>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="p-space-md rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center gap-3">
+<img class="w-11 h-11 rounded-full object-cover shadow-sm" data-alt="Headshot of a modern female product manager with warm lighting, cheerful expression, blurred modern tech office background, high contrast professional styling." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8rD1XCeLcPeJa6cEcc2LGFO2XjTXSzrleaQfSeaghFgHSUvbVnPAjNBdBupcozAGZVwzh3M0QtfB3SPK76-ytdQZFZU5zb9DqzeFNhQhzrqZabgvG5ILOAAIM9sexzLjAAAn04GoRSk02FpTUCJIcsaFiMCjcjYwXwV3BQnvjb-z5IwD9zcpfZO9D0zR2JwOJkdhTy8NiIJM7bHgwZQ97FXKIcoLkzXlyNHhW6GJv_I_-8gPz8mLGDg"/>
+<div>
+<h4 class="font-title-sm text-[14px] text-text-primary">Pooja M.</h4>
+<p class="font-caption text-caption text-text-secondary">Associate Product Manager • Now at Uber</p>
+</div>
+</div>
+<p class="font-body-base text-body-base text-on-surface-variant italic">
+          "The interview audio simulator drilled the exact metrics questions Uber asked me. It didn't feel like a tool; it felt like having a senior mentor in my pocket."
+        </p>
+<div class="flex items-center gap-1 text-warning-amber text-xs">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-text-secondary ml-1 font-caption text-[11px]">Verified Placement</span>
+</div>
+</div>
+<!-- Testimonial 3 -->
+<div class="p-space-md rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center gap-3">
+<img class="w-11 h-11 rounded-full object-cover shadow-sm" data-alt="Modern close up portrait of young male tech professional in casual jacket, focused thoughtful expression, subtle mint and teal lighting reflections in creative tech studio." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6FZaUCDDk5SbqWbwGFAileT4EHxQ1-uFjvQelj9duYZxnt2SwJ5SwA_pvQNTt4XRE-Z0zpsEcZmSBIzx2bFQ0JbpUnI4xK9yrF9wijUl-_px2pTapw0tvvxjv5-YQ8KW5o7AVUznpPMCAAL0eXpxE60RBPWwsisVLwm6CDPFw3SzYVtbZgkBbPEYPMFhzbC7X8pipw3MC8sVA2qpn3q14A96MkNWNxn3mXEpgJM3F9iStwusOCAXDTg"/>
+<div>
+<h4 class="font-title-sm text-[14px] text-text-primary">Vikram K.</h4>
+<p class="font-caption text-caption text-text-secondary">Full Stack Developer • Now at Razorpay</p>
+</div>
+</div>
+<p class="font-body-base text-body-base text-on-surface-variant italic">
+          "The zero-hallucination guarantee is real. It tailored my real experience into punchy quantifiable achievements without adding fake skills."
+        </p>
+<div class="flex items-center gap-1 text-warning-amber text-xs">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-text-secondary ml-1 font-caption text-[11px]">Verified Placement</span>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ Accordion Section -->
+<section class="px-gutter py-space-xl flex flex-col gap-space-lg">
+<div class="flex flex-col gap-1">
+<span class="font-label-pill text-label-pill text-secondary uppercase tracking-wider">Answers</span>
+<h2 class="font-headline-md text-headline-md text-text-primary">Frequently asked questions</h2>
+</div>
+<div class="flex flex-col gap-space-xs" id="faq-container">
+<!-- Item 1 -->
+<div class="faq-item rounded-xl bg-surface-container-lowest shadow-sm overflow-hidden">
+<button class="faq-btn w-full p-space-md text-left flex items-center justify-between font-title-sm text-[15px] text-text-primary hover:bg-surface-container-low transition-colors" type="button">
+<span>Is CareerCopilot free to try?</span>
+<span class="material-symbols-outlined text-[20px] transition-transform faq-chevron">expand_more</span>
+</button>
+<div class="faq-content hidden px-space-md pb-space-md pt-0 text-on-surface-variant font-body-base text-body-base">
+          Yes! You can start with our complimentary tier, which includes 3 deep resume audits, 5 job tailored variations, and full access to our Kanban tracker. No credit card is required.
+        </div>
+</div>
+<!-- Item 2 -->
+<div class="faq-item rounded-xl bg-surface-container-lowest shadow-sm overflow-hidden">
+<button class="faq-btn w-full p-space-md text-left flex items-center justify-between font-title-sm text-[15px] text-text-primary hover:bg-surface-container-low transition-colors" type="button">
+<span>How does ATS match scoring work?</span>
+<span class="material-symbols-outlined text-[20px] transition-transform faq-chevron">expand_more</span>
+</button>
+<div class="faq-content hidden px-space-md pb-space-md pt-0 text-on-surface-variant font-body-base text-body-base">
+          We reverse-engineer parsing algorithms used by Workday, Greenhouse, Lever, and Taleo. We scan keyword frequency, contextual skill clusters, hard qualification benchmarks, and structure compliance.
+        </div>
+</div>
+<!-- Item 3 -->
+<div class="faq-item rounded-xl bg-surface-container-lowest shadow-sm overflow-hidden">
+<button class="faq-btn w-full p-space-md text-left flex items-center justify-between font-title-sm text-[15px] text-text-primary hover:bg-surface-container-low transition-colors" type="button">
+<span>Does the AI ever invent or fabricate experience?</span>
+<span class="material-symbols-outlined text-[20px] transition-transform faq-chevron">expand_more</span>
+</button>
+<div class="faq-content hidden px-space-md pb-space-md pt-0 text-on-surface-variant font-body-base text-body-base">
+          Never. CareerCopilot strictly enforces a strict Zero-Hallucination Policy. We reframe and spotlight your genuine accomplishments; we will never fabricate dates, credentials, or technologies you haven't approved.
+        </div>
+</div>
+<!-- Item 4 -->
+<div class="faq-item rounded-xl bg-surface-container-lowest shadow-sm overflow-hidden">
+<button class="faq-btn w-full p-space-md text-left flex items-center justify-between font-title-sm text-[15px] text-text-primary hover:bg-surface-container-low transition-colors" type="button">
+<span>Can I cancel Pro anytime?</span>
+<span class="material-symbols-outlined text-[20px] transition-transform faq-chevron">expand_more</span>
+</button>
+<div class="faq-content hidden px-space-md pb-space-md pt-0 text-on-surface-variant font-body-base text-body-base">
+          Yes, you can pause or cancel your subscription with a single click right from your account dashboard. You'll retain access through the remainder of your billing cycle.
+        </div>
+</div>
+</div>
+</section>
+<!-- Final Mobile Conversion CTA Card -->
+<section class="px-gutter pb-space-xl">
+<div class="relative w-full rounded-2xl bg-surface-dark text-on-primary p-space-lg overflow-hidden shadow-xl flex flex-col items-center text-center gap-space-md">
+<!-- Ambient Glow Shapes -->
+<div class="absolute -top-12 -right-12 w-48 h-48 bg-secondary-fixed-dim/20 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute -bottom-12 -left-12 w-48 h-48 bg-on-tertiary-container/25 rounded-full blur-3xl pointer-events-none"></div>
+<!-- Micro badge -->
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-highest/20 text-hero-mint font-label-pill text-label-pill">
+<span class="material-symbols-outlined text-[14px]">rocket_launch</span>
+<span>Fast-track your job search</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-primary tracking-tight">
+        Your next opportunity deserves a smarter application.
+      </h2>
+<p class="font-body-base text-body-base text-on-primary-container max-w-xs">
+        Stop pasting identical resumes. Let intelligent tailoring open doors to top-tier technical teams.
+      </p>
+<a class="w-full h-12 rounded-full bg-hero-mint text-surface-dark font-title-sm text-title-sm flex items-center justify-center gap-2 shadow-md hover:bg-secondary-fixed-dim transition-all" data-path="get-started" href="#">
+<span>Get Started Free</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<p class="font-caption text-caption text-text-tertiary flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-hero-mint text-[15px]">verified</span>
+<span>Join 12,400+ engineers landing offers faster.</span>
+</p>
+</div>
+</section>
+</div>
+<script>
+  // Simple micro-interaction for Before/After Bullet Toggle
+  const toggleBtn = document.getElementById('toggle-bullet-btn');
+  const bulletBox = document.getElementById('bullet-toggle-box');
+  const bulletTag = document.getElementById('bullet-tag');
+  const bulletText = document.getElementById('bullet-text');
+  const bulletImpact = document.getElementById('bullet-impact');
+
+  let isOptimized = false;
+
+  if (toggleBtn && bulletBox) {
+    toggleBtn.addEventListener('click', () => {
+      isOptimized = !isOptimized;
+      if (isOptimized) {
+        bulletTag.className = 'font-label-pill text-[11px] px-2 py-0.5 rounded-full bg-success-pill-bg text-success-green';
+        bulletTag.textContent = '✨ Copilot Optimized';
+        bulletText.textContent = '"Architected responsive React single-page app utilizing Redis caching and GraphQL APIs, reducing page load latency by 38% for 120k MAUs."';
+        bulletImpact.textContent = 'Impact rating: Exceptional • 2 quantitative metrics';
+      } else {
+        bulletTag.className = 'font-label-pill text-[11px] px-2 py-0.5 rounded-full bg-error-container text-error';
+        bulletTag.textContent = 'Initial Draft';
+        bulletText.textContent = '"Built React app for user dashboard and connected API endpoints."';
+        bulletImpact.textContent = 'Impact rating: Low • 0 metrics detected';
+      }
+    });
+  }
+
+  // FAQ Accordion Toggle Interaction
+  const faqButtons = document.querySelectorAll('.faq-btn');
+  faqButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const content = btn.nextElementSibling;
+      const chevron = btn.querySelector('.faq-chevron');
+      const isExpanded = !content.classList.contains('hidden');
+
+      // Close all
+      document.querySelectorAll('.faq-content').forEach(c => c.classList.add('hidden'));
+      document.querySelectorAll('.faq-chevron').forEach(icon => icon.style.transform = 'rotate(0deg)');
+
+      if (!isExpanded) {
+        content.classList.remove('hidden');
+        if (chevron) chevron.style.transform = 'rotate(180deg)';
+      }
+    });
+  });
+</script><footer class="w-full bg-surface-container-low px-gutter pt-space-xl pb-32 mt-space-xl shadow-[0_1px_8px_rgba(0,0,0,0.03)]"><div class="flex flex-col gap-space-lg"><div class="flex items-center justify-between"><div class="flex items-center gap-space-xs"><img alt="Minimalist geometric modern SaaS logo mark for CareerCopilot featuring a mint teal stylized dynamic dual-wing arrow or pilot chevron enclosed in an ultra-clean rounded geometric glyph, high contrast dark navy background with mint teal highlight.. Brand logo. - Primary color: #14151a - Font: plusJakartaSans - Mode: light - Roundness: rounded-md " class="h-7 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1XFADY6848Z778hQBDPvzKS7yzV21ZCTpS4FUOpe0U8bfarsdHNe-jOMfxHnGrgoZW0qazr0diP6Mp66u5vC-uOYJ6q4es4ZJAEQNZwk9KqfIi43cj1ydktkrDVgJLcBfp0oOuJxjnZnbnANNeYrnGZzFNob3zmZETPRGv-PP7WT_0N4vlbl6ssRjNAc3z_nG_nc6aoJKGdffBeIVeZKR68bVWBjixj4xIvwcCKYsPByKICYFoJxb0HOpzt"/><span class="font-title-sm text-title-sm text-text-primary">CareerCopilot</span></div><div class="inline-flex items-center gap-space-xs px-space-sm py-1 rounded-full bg-success-pill-bg text-success-green font-label-pill text-label-pill"><span class="w-2 h-2 rounded-full bg-success-green animate-pulse"></span><span>Systems Active</span></div></div><div class="grid grid-cols-2 gap-y-space-lg gap-x-space-md"><div class="flex flex-col gap-space-xs"><span class="font-label-pill text-label-pill text-text-primary uppercase tracking-wider">Product</span><a class="font-body-medium text-body-medium text-on-surface-variant hover:text-text-primary py-1" data-path="landing-page" href="#">Features</a><a class="font-body-medium text-body-medium text-on-surface-variant hover:text-text-primary py-1" data-path="pricing-plans" href="#">Pricing</a><a class="font-body-medium text-body-medium text-on-surface-variant hover:text-text-primary py-1" href="#">AI Copilot</a></div><div class="flex flex-col gap-space-xs"><span class="font-label-pill text-label-pill text-text-primary uppercase tracking-wider">Company</span><a class="font-body-medium text-body-medium text-on-surface-variant hover:text-text-primary py-1" href="#">About Us</a><a class="font-body-medium text-body-medium text-on-surface-variant hover:text-text-primary py-1" href="#">Careers</a><a class="font-body-medium text-body-medium text-on-surface-variant hover:text-text-primary py-1" href="#">Contact</a></div><div class="flex flex-col gap-space-xs"><span class="font-label-pill text-label-pill text-text-primary uppercase tracking-wider">Resources</span><a class="font-body-medium text-body-medium text-on-surface-variant hover:text-text-primary py-1" href="#">Interview Guide</a><a class="font-body-medium text-body-medium text-on-surface-variant hover:text-text-primary py-1" href="#">Resume Lab</a><a class="font-body-medium text-body-medium text-on-surface-variant hover:text-text-primary py-1" href="#">Community</a></div><div class="flex flex-col gap-space-xs"><span class="font-label-pill text-label-pill text-text-primary uppercase tracking-wider">Legal</span><a class="font-body-medium text-body-medium text-on-surface-variant hover:text-text-primary py-1" href="#">Privacy Policy</a><a class="font-body-medium text-body-medium text-on-surface-variant hover:text-text-primary py-1" href="#">Terms of Use</a><a class="font-body-medium text-body-medium text-on-surface-variant hover:text-text-primary py-1" href="#">Security</a></div></div><div class="pt-space-md flex flex-col gap-space-xs"><p class="font-caption text-caption text-text-secondary">© 2026 CareerCopilot Inc. Precise career navigation.</p><div class="flex items-center gap-space-sm"><span class="inline-flex items-center px-space-xs py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-pill text-label-pill">AI Engine v3.2</span><span class="font-caption text-caption text-text-tertiary">Fintech-grade Security</span></div></div></div></footer></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface-container-lowest/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]" data-active-classes="text-text-primary font-bold"><div class="h-16 px-space-md flex items-center justify-around"><a aria-current="page" class="min-h-[44px] min-w-[44px] px-space-xs flex flex-col items-center justify-center gap-0.5 transition-colors text-text-primary font-bold" data-path="landing-page" href="#"><span class="material-symbols-outlined text-[22px]">auto_awesome</span><span class="font-label-nav text-label-nav">Overview</span></a><a class="min-h-[44px] min-w-[44px] px-space-xs flex flex-col items-center justify-center gap-0.5 text-text-secondary hover:text-text-primary transition-colors" data-path="pricing-plans" href="#"><span class="material-symbols-outlined text-[22px]">payments</span><span class="font-label-nav text-label-nav">Pricing</span></a><a class="min-h-[44px] min-w-[44px] px-space-xs flex flex-col items-center justify-center gap-0.5 text-text-secondary hover:text-text-primary transition-colors" data-path="sign-in" href="#"><span class="material-symbols-outlined text-[22px]">login</span><span class="font-label-nav text-label-nav">Sign In</span></a><a class="min-h-[44px] min-w-[44px] px-space-xs flex flex-col items-center justify-center gap-0.5 text-text-secondary hover:text-text-primary transition-colors" data-path="get-started" href="#"><span class="material-symbols-outlined text-[22px]">rocket_launch</span><span class="font-label-nav text-label-nav">Start</span></a></div></nav></body></html>

@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+
+<html class="h-full" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Plus+Jakarta+Sans:wght@100..900&display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-surface": "#181c20", "error-container": "#ffdad6", "background": "#f7f9ff", "on-error": "#ffffff", "text-primary": "#111114", "warning-pill-bg": "#FEF3C7", "error": "#ba1a1a", "primary": "#000000", "inverse-surface": "#2d3135", "secondary-fixed-dim": "#53dcbf", "primary-fixed": "#e3e1e9", "secondary": "#006b5a", "tertiary-container": "#0a006b", "outline": "#77767b", "on-primary": "#ffffff", "on-tertiary-fixed": "#0a006b", "on-tertiary-fixed-variant": "#322ebc", "inverse-on-surface": "#eff1f7", "on-primary-fixed": "#1a1b20", "tertiary": "#000000", "success-pill-bg": "#E4F7EC", "text-tertiary": "#B0B3BD", "on-secondary-fixed": "#00201a", "surface": "#f7f9ff", "surface-container-low": "#f1f3f9", "surface-variant": "#e0e2e8", "on-secondary-fixed-variant": "#005143", "inverse-primary": "#c7c6cd", "surface-tint": "#5e5e64", "outline-variant": "#c7c6cb", "surface-dim": "#d8dae0", "on-surface-variant": "#46464b", "on-background": "#181c20", "tertiary-fixed-dim": "#c1c1ff", "text-secondary": "#8A8D98", "on-tertiary": "#ffffff", "on-error-container": "#93000a", "hero-mint": "#7CF0D6", "surface-container-lowest": "#ffffff", "surface-light": "#FFFFFF", "border-subtle": "#ECECEF", "secondary-fixed": "#73f9db", "primary-container": "#1a1b20", "on-tertiary-container": "#7373fc", "primary-fixed-dim": "#c7c6cd", "warning-amber": "#F59E0B", "surface-container": "#eceef4", "surface-container-highest": "#e0e2e8", "success-green": "#1FAE5F", "on-secondary-container": "#007260", "tertiary-fixed": "#e2dfff", "surface-container-high": "#e6e8ee", "on-primary-container": "#83838a", "on-primary-fixed-variant": "#46464c", "avatar-ring-coral": "#F0A98A", "on-secondary": "#ffffff", "surface-bright": "#f7f9ff", "surface-dark": "#14151A", "secondary-container": "#73f9db" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "margin": "2rem", "space-md": "1rem", "space-xl": "2rem", "gutter": "1.5rem", "space-sm": "0.5rem", "space-lg": "1.5rem", "space-xs": "0.25rem" }, fontFamily: { "headline-md": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "label-pill": ["Plus Jakarta Sans"], "headline-hero": ["Plus Jakarta Sans"], "title-sm": ["Plus Jakarta Sans"], "label-nav": ["Plus Jakarta Sans"], "caption": ["Inter"], "body-base": ["Inter"], "body-medium": ["Inter"], "metric-display": ["Plus Jakarta Sans"], "headline-hero-mobile": ["Plus Jakarta Sans"] }, fontSize: { "headline-md": ["24px", { lineHeight: "32px", letterSpacing: "-0.02em", fontWeight: "600" }], "headline-lg": ["30px", { lineHeight: "38px", letterSpacing: "-0.025em", fontWeight: "700" }], "label-pill": ["12px", { lineHeight: "14px", letterSpacing: "0.02em", fontWeight: "600" }], "headline-hero": ["36px", { lineHeight: "44px", letterSpacing: "-0.03em", fontWeight: "700" }], "title-sm": ["16px", { lineHeight: "22px", letterSpacing: "-0.01em", fontWeight: "600" }], "label-nav": ["13px", { lineHeight: "18px", letterSpacing: "-0.005em", fontWeight: "500" }], "caption": ["12px", { lineHeight: "16px", letterSpacing: "0.01em", fontWeight: "400" }], "body-base": ["14px", { lineHeight: "20px", letterSpacing: "0em", fontWeight: "400" }], "body-medium": ["14px", { lineHeight: "20px", letterSpacing: "0em", fontWeight: "500" }], "metric-display": ["26px", { lineHeight: "32px", letterSpacing: "-0.02em", fontWeight: "700" }], "headline-hero-mobile": ["28px", { lineHeight: "34px", letterSpacing: "-0.02em", fontWeight: "700" }] } } } }</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-base text-body-base text-on-surface min-h-full flex flex-col antialiased selection:bg-hero-mint selection:text-surface-dark"><header class="fixed top-0 inset-x-0 z-50 bg-surface-light/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-16 px-space-md flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="Minimalist geometric modern SaaS logo mark for CareerCopilot featuring a mint teal stylized dynamic dual-wing arrow or pilot chevron enclosed in an ultra-clean rounded geometric glyph, high contrast dark navy background with mint teal highlight.. Brand logo. - Primary color: #14151a - Font: plusJakartaSans - Mode: light - Roundness: rounded-md" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1XFADY6848Z778hQBDPvzKS7yzV21ZCTpS4FUOpe0U8bfarsdHNe-jOMfxHnGrgoZW0qazr0diP6Mp66u5vC-uOYJ6q4es4ZJAEQNZwk9KqfIi43cj1ydktkrDVgJLcBfp0oOuJxjnZnbnANNeYrnGZzFNob3zmZETPRGv-PP7WT_0N4vlbl6ssRjNAc3z_nG_nc6aoJKGdffBeIVeZKR68bVWBjixj4xIvwcCKYsPByKICYFoJxb0HOpzt"/><div class="flex flex-col"><span class="font-title-sm text-title-sm text-text-primary tracking-tight leading-none">CareerCopilot</span><span class="font-caption text-caption text-text-secondary leading-none mt-0.5">Jobs</span></div></div><div class="flex items-center gap-space-xs"><button aria-label="Notifications" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container-low transition-colors relative"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-hero-mint"></span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-28 bg-surface"><div class="flex flex-col w-full px-4 pt-2 pb-6 space-y-4">
+<!-- Top Action Header -->
+<div class="flex items-center justify-between gap-2">
+<div>
+<h1 class="font-headline-hero-mobile text-headline-hero-mobile text-text-primary">Jobs & Intelligence</h1>
+<p class="font-caption text-caption text-text-secondary mt-0.5 flex items-center gap-1.5">
+<span class="inline-block w-1.5 h-1.5 rounded-full bg-hero-mint"></span>
+        4 active neural JD calibrations
+      </p>
+</div>
+<button class="flex items-center gap-1.5 bg-surface-dark text-on-primary font-label-pill text-label-pill px-3.5 py-2.5 rounded-full shadow-sm active:scale-95 transition-transform shrink-0">
+<span class="material-symbols-outlined text-[16px]">add</span>
+<span>Analyze Job</span>
+</button>
+</div>
+<!-- Metric Summary Strip (Snap Carousel) -->
+<div class="flex gap-2.5 overflow-x-auto pb-1 -mx-4 px-4 snap-x snap-mandatory scrollbar-none">
+<!-- Metric 1 -->
+<div class="snap-start shrink-0 w-[148px] bg-surface-container-lowest rounded-2xl p-3.5 shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between mb-2">
+<span class="font-caption text-caption text-text-secondary">Avg ATS Match</span>
+<div class="w-6 h-6 rounded-full bg-surface-container-low flex items-center justify-center text-text-primary">
+<span class="material-symbols-outlined text-[14px]">tune</span>
+</div>
+</div>
+<div>
+<div class="flex items-baseline gap-1.5">
+<span class="font-metric-display text-metric-display text-text-primary leading-none">87.2%</span>
+</div>
+<div class="mt-2 inline-flex items-center gap-1 px-1.5 py-0.5 rounded-full bg-success-pill-bg text-success-green font-label-pill text-[10px]">
+<span class="material-symbols-outlined text-[11px]">trending_up</span>
+          +5.9%
+        </div>
+</div>
+</div>
+<!-- Metric 2 -->
+<div class="snap-start shrink-0 w-[148px] bg-surface-container-lowest rounded-2xl p-3.5 shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between mb-2">
+<span class="font-caption text-caption text-text-secondary">Tracked Jobs</span>
+<div class="w-6 h-6 rounded-full bg-surface-container-low flex items-center justify-center text-text-primary">
+<span class="material-symbols-outlined text-[14px]">send</span>
+</div>
+</div>
+<div>
+<div class="flex items-baseline gap-1.5">
+<span class="font-metric-display text-metric-display text-text-primary leading-none">12</span>
+</div>
+<div class="mt-2 inline-flex items-center gap-1 px-1.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-pill text-[10px]">
+<span class="w-1.5 h-1.5 rounded-full bg-hero-mint"></span>
+          3 Active
+        </div>
+</div>
+</div>
+<!-- Metric 3 -->
+<div class="snap-start shrink-0 w-[148px] bg-surface-dark text-on-primary rounded-2xl p-3.5 shadow-sm flex flex-col justify-between relative overflow-hidden">
+<div class="absolute -right-4 -bottom-4 w-16 h-16 rounded-full bg-hero-mint/10 pointer-events-none"></div>
+<div class="flex items-center justify-between mb-2">
+<span class="font-caption text-caption text-text-tertiary">Top Prospect</span>
+<span class="material-symbols-outlined text-[15px] text-hero-mint" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<div>
+<div class="flex items-baseline gap-1">
+<span class="font-metric-display text-metric-display text-on-primary leading-none">94%</span>
+</div>
+<div class="mt-2 text-[11px] font-title-sm text-hero-mint tracking-tight truncate">
+          Linear
+        </div>
+</div>
+</div>
+</div>
+<!-- Copilot Neural Recommendation Alert -->
+<div class="bg-surface-dark text-on-primary p-3.5 rounded-2xl shadow-sm flex items-center justify-between gap-2.5">
+<div class="flex items-center gap-2.5 min-w-0">
+<div class="w-7 h-7 rounded-full bg-hero-mint text-surface-dark flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[16px]">auto_awesome</span>
+</div>
+<div class="min-w-0">
+<p class="font-body-medium text-[12px] leading-tight text-surface-bright truncate">
+          Add AWS & Docker to Netflix JD
+        </p>
+<p class="font-caption text-[11px] text-hero-mint leading-none mt-0.5">
+          +14% match boost projected
+        </p>
+</div>
+</div>
+<button class="shrink-0 bg-surface-light/10 hover:bg-surface-light/20 text-on-primary px-2.5 py-1.5 rounded-full font-label-pill text-[11px] flex items-center gap-1 transition-colors">
+<span>Auto-Align</span>
+<span class="material-symbols-outlined text-[13px]">arrow_forward</span>
+</button>
+</div>
+<!-- Instant JD Ingestion Widget -->
+<div class="bg-surface-container-lowest p-3.5 rounded-2xl shadow-sm">
+<div class="flex items-center gap-2 mb-2.5">
+<span class="material-symbols-outlined text-text-secondary text-[18px]">link</span>
+<h2 class="font-title-sm text-[13px] text-text-primary">Instant Job Description Ingestion</h2>
+</div>
+<div class="flex flex-col gap-2">
+<div class="relative w-full">
+<input class="w-full bg-surface-container-low text-text-primary placeholder:text-text-tertiary text-caption font-body-base px-3 py-2.5 rounded-xl outline-none" placeholder="Paste job link (LinkedIn, Greenhouse, Lever)..." type="text"/>
+</div>
+<div class="flex items-center justify-between gap-2 pt-1">
+<span class="font-caption text-[11px] text-text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px] text-hero-mint" style="font-variation-settings: 'FILL' 1;">bolt</span>
+          Auto-parses ATS keywords & gaps
+        </span>
+<button class="bg-surface-dark text-on-primary font-label-pill text-label-pill px-4 py-2 rounded-full active:scale-95 transition-transform">
+          Analyze JD
+        </button>
+</div>
+</div>
+</div>
+<!-- Filter Segmented Bar -->
+<div class="flex items-center justify-between pt-1">
+<div class="inline-flex p-1 bg-surface-container-low rounded-full gap-1">
+<button class="px-3 py-1 rounded-full bg-surface-dark text-on-primary font-label-pill text-label-pill shadow-xs">
+        All (4)
+      </button>
+<button class="px-3 py-1 rounded-full text-text-secondary font-label-pill text-label-pill hover:text-text-primary transition-colors">
+        High >80%
+      </button>
+<button class="px-3 py-1 rounded-full text-text-secondary font-label-pill text-label-pill hover:text-text-primary transition-colors">
+        Needs Attention
+      </button>
+</div>
+<button class="w-8 h-8 rounded-full bg-surface-container-lowest text-text-secondary flex items-center justify-center shadow-xs">
+<span class="material-symbols-outlined text-[18px]">sort</span>
+</button>
+</div>
+<!-- Analyzed Jobs List -->
+<div class="flex flex-col space-y-3">
+<!-- Card 1: Active Detailed Inspection (Google) -->
+<div class="bg-surface-container-lowest rounded-2xl p-4 shadow-sm relative overflow-hidden">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-start gap-3 min-w-0">
+<div class="w-10 h-10 rounded-xl bg-surface-container-high flex items-center justify-center text-text-primary shrink-0 font-headline-md text-headline-md">
+            G
+          </div>
+<div class="min-w-0">
+<div class="flex items-center gap-1.5">
+<h3 class="font-title-sm text-title-sm text-text-primary truncate">Senior Frontend Developer</h3>
+</div>
+<p class="font-caption text-caption text-text-secondary truncate mt-0.5">Google · Mountain View, CA (Hybrid)</p>
+</div>
+</div>
+<!-- Circular/Pill Match Badge -->
+<div class="flex flex-col items-end shrink-0">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-success-pill-bg text-success-green font-title-sm text-[12px]">
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+            91%
+          </span>
+</div>
+</div>
+<!-- Match Score Progress Bar & Metrics -->
+<div class="mt-3.5 p-2.5 bg-surface-container-low rounded-xl flex items-center justify-between text-caption">
+<div class="flex flex-col">
+<span class="text-text-secondary text-[11px]">ATS Relevance</span>
+<span class="font-title-sm text-[13px] text-text-primary">87% ATS Score</span>
+</div>
+<div class="h-6 w-px bg-surface-variant"></div>
+<div class="flex flex-col">
+<span class="text-text-secondary text-[11px]">Skill Coverage</span>
+<span class="font-title-sm text-[13px] text-text-primary">82% Overall Match</span>
+</div>
+<div class="h-6 w-px bg-surface-variant"></div>
+<div class="flex flex-col">
+<span class="text-text-secondary text-[11px]">Calibration</span>
+<span class="font-label-pill text-[11px] text-success-green">Optimized</span>
+</div>
+</div>
+<!-- Skill Badges -->
+<div class="mt-3">
+<p class="font-caption text-[11px] text-text-secondary mb-1.5">Neural JD Calibration Alignment:</p>
+<div class="flex flex-wrap gap-1.5">
+<span class="px-2 py-0.5 rounded-full bg-success-pill-bg text-success-green font-label-pill text-[11px] flex items-center gap-1">
+            ✓ React 18
+          </span>
+<span class="px-2 py-0.5 rounded-full bg-success-pill-bg text-success-green font-label-pill text-[11px] flex items-center gap-1">
+            ✓ JavaScript
+          </span>
+<span class="px-2 py-0.5 rounded-full bg-success-pill-bg text-success-green font-label-pill text-[11px] flex items-center gap-1">
+            ✓ Web Performance
+          </span>
+<span class="px-2 py-0.5 rounded-full bg-warning-pill-bg text-warning-amber font-label-pill text-[11px] flex items-center gap-0.5">
+            + TypeScript AST
+          </span>
+<span class="px-2 py-0.5 rounded-full bg-warning-pill-bg text-warning-amber font-label-pill text-[11px] flex items-center gap-0.5">
+            + Docker
+          </span>
+</div>
+</div>
+<!-- Action Footer -->
+<div class="mt-4 pt-3 flex items-center justify-between gap-2">
+<button class="flex-1 bg-surface-dark text-on-primary font-label-pill text-label-pill py-2 px-3 rounded-full flex items-center justify-center gap-1.5 shadow-sm active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[15px] text-hero-mint">auto_fix_high</span>
+          1-Click Apply Tailoring
+        </button>
+<button class="px-3 py-2 rounded-full bg-surface-container-low text-text-primary font-label-pill text-label-pill flex items-center gap-1 hover:bg-surface-container-high transition-colors shrink-0">
+<span>Breakdown</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Card 2: Stripe -->
+<div class="bg-surface-container-lowest rounded-2xl p-3.5 shadow-sm">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-start gap-3 min-w-0">
+<div class="w-9 h-9 rounded-xl bg-surface-dark text-on-primary flex items-center justify-center font-title-sm text-title-sm shrink-0">
+            S
+          </div>
+<div class="min-w-0">
+<h3 class="font-title-sm text-title-sm text-text-primary truncate">Staff UI Engineer</h3>
+<p class="font-caption text-caption text-text-secondary truncate mt-0.5">Stripe · Remote (US/Canada)</p>
+</div>
+</div>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-success-pill-bg text-success-green font-label-pill text-label-pill shrink-0">
+          86% Match
+        </span>
+</div>
+<div class="mt-3 flex items-center justify-between text-caption text-text-secondary pt-1">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[14px] text-text-tertiary">description</span>
+<span>Resume: Frontend v3.2</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-text-primary font-label-pill text-[10px]">
+          Screening Stage
+        </span>
+</div>
+</div>
+<!-- Card 3: Linear -->
+<div class="bg-surface-container-lowest rounded-2xl p-3.5 shadow-sm">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-start gap-3 min-w-0">
+<div class="w-9 h-9 rounded-xl bg-surface-container-high text-text-primary flex items-center justify-center font-title-sm text-title-sm shrink-0">
+            L
+          </div>
+<div class="min-w-0">
+<div class="flex items-center gap-1.5">
+<h3 class="font-title-sm text-title-sm text-text-primary truncate">Product Engineer</h3>
+<span class="material-symbols-outlined text-[14px] text-hero-mint" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<p class="font-caption text-caption text-text-secondary truncate mt-0.5">Linear · Remote (Global)</p>
+</div>
+</div>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-hero-mint/30 text-secondary font-label-pill text-label-pill shrink-0">
+          94% Top Match
+        </span>
+</div>
+<div class="mt-3 flex items-center justify-between text-caption text-text-secondary pt-1">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[14px] text-text-tertiary">description</span>
+<span>Resume: Product Eng v4</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-success-pill-bg text-success-green font-label-pill text-[10px]">
+          Offer Stage
+        </span>
+</div>
+</div>
+<!-- Card 4: Netflix -->
+<div class="bg-surface-container-lowest rounded-2xl p-3.5 shadow-sm">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-start gap-3 min-w-0">
+<div class="w-9 h-9 rounded-xl bg-surface-container-high text-error flex items-center justify-center font-headline-md text-headline-md shrink-0">
+            N
+          </div>
+<div class="min-w-0">
+<h3 class="font-title-sm text-title-sm text-text-primary truncate">Lead Frontend Architect</h3>
+<p class="font-caption text-caption text-text-secondary truncate mt-0.5">Netflix · Los Gatos, CA</p>
+</div>
+</div>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-warning-pill-bg text-warning-amber font-label-pill text-label-pill shrink-0">
+          78% Gap
+        </span>
+</div>
+<div class="mt-3 flex items-center justify-between text-caption text-text-secondary pt-1">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[14px] text-text-tertiary">description</span>
+<span>Resume: Full Stack v2.0</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-warning-pill-bg text-warning-amber font-label-pill text-[10px]">
+          Needs Keyword Sync
+        </span>
+</div>
+</div>
+</div>
+<!-- ATS Engine Status Footer Pill -->
+<div class="pt-2 flex items-center justify-center">
+<div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container-low text-text-secondary text-caption font-caption shadow-xs">
+<span class="w-2 h-2 rounded-full bg-success-green animate-pulse"></span>
+<span>Neural ATS Calibration Engine v4.8 Active</span>
+</div>
+</div>
+</div></main><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface-light/90 backdrop-blur-xl shadow-[0_-1px_10px_rgba(0,0,0,0.05)]" data-active-classes="bg-surface-dark text-on-primary shadow-sm"><div class="h-16 px-space-xs flex items-center justify-around"><a class="flex flex-col items-center justify-center min-w-[58px] h-11 px-space-sm rounded-full text-text-secondary hover:text-text-primary transition-all duration-200" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[20px]">dashboard</span><span class="font-label-pill text-[10px] tracking-wide mt-0.5 leading-none">Dash</span></a><a class="flex flex-col items-center justify-center min-w-[58px] h-11 px-space-sm rounded-full text-text-secondary hover:text-text-primary transition-all duration-200" data-path="resumes" href="#"><span class="material-symbols-outlined text-[20px]">description</span><span class="font-label-pill text-[10px] tracking-wide mt-0.5 leading-none">Resumes</span></a><a aria-current="page" class="flex flex-col items-center justify-center min-w-[58px] h-11 px-space-sm rounded-full transition-all duration-200 bg-surface-dark text-on-primary shadow-sm" data-path="jobs" href="#"><span class="material-symbols-outlined text-[20px]">travel_explore</span><span class="font-label-pill text-[10px] tracking-wide mt-0.5 leading-none">Jobs</span></a><a class="flex flex-col items-center justify-center min-w-[58px] h-11 px-space-sm rounded-full text-text-secondary hover:text-text-primary transition-all duration-200" data-path="applications" href="#"><span class="material-symbols-outlined text-[20px]">send</span><span class="font-label-pill text-[10px] tracking-wide mt-0.5 leading-none">Pipeline</span></a><a class="flex flex-col items-center justify-center min-w-[58px] h-11 px-space-sm rounded-full text-text-secondary hover:text-text-primary transition-all duration-200" data-path="prep-more" href="#"><span class="material-symbols-outlined text-[20px]">psychology</span><span class="font-label-pill text-[10px] tracking-wide mt-0.5 leading-none">Prep</span></a></div></nav></body></html>

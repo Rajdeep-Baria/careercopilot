@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment Variables & Credentials
+.env
+.env.local
+.env.*.local
+*.env
+server/.env
+client/.env
+
+# Build outputs
+dist/
+build/
+client/dist/
+
+# Uploaded candidate files
+uploads/resumes/*.pdf
+!uploads/resumes/default-resume.pdf
+server/uploads/resumes/*.pdf
+!server/uploads/resumes/default-resume.pdf
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local scratch scripts & agent workspace metadata
+scratch/
+.aider-desk/

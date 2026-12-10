@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"primary":"#000000","surface-bright":"#f7f9ff","secondary-fixed-dim":"#53dcbf","hero-mint":"#7CF0D6","secondary":"#006b5a","on-secondary-fixed-variant":"#005143","surface-container":"#eceef4","secondary-container":"#73f9db","background":"#f7f9ff","on-primary-fixed-variant":"#46464c","surface-dim":"#d8dae0","on-error-container":"#93000a","surface-dark":"#14151A","success-pill-bg":"#E4F7EC","outline":"#77767b","on-primary":"#ffffff","surface-container-lowest":"#ffffff","success-green":"#1FAE5F","surface-variant":"#e0e2e8","on-secondary-container":"#007260","primary-fixed-dim":"#c7c6cd","tertiary-fixed-dim":"#c1c1ff","surface-container-high":"#e6e8ee","outline-variant":"#c7c6cb","on-tertiary":"#ffffff","primary-fixed":"#e3e1e9","surface-tint":"#5e5e64","on-surface-variant":"#46464b","secondary-fixed":"#73f9db","text-tertiary":"#B0B3BD","warning-amber":"#F59E0B","inverse-surface":"#2d3135","on-tertiary-fixed-variant":"#322ebc","surface-container-highest":"#e0e2e8","on-error":"#ffffff","on-surface":"#181c20","surface-container-low":"#f1f3f9","surface-light":"#FFFFFF","primary-container":"#1a1b20","avatar-ring-coral":"#F0A98A","on-tertiary-fixed":"#0a006b","warning-pill-bg":"#FEF3C7","error-container":"#ffdad6","on-primary-container":"#83838a","inverse-on-surface":"#eff1f7","on-primary-fixed":"#1a1b20","error":"#ba1a1a","on-tertiary-container":"#7373fc","text-secondary":"#8A8D98","tertiary":"#000000","surface":"#f7f9ff","border-subtle":"#ECECEF","on-background":"#181c20","inverse-primary":"#c7c6cd","tertiary-container":"#0a006b","on-secondary":"#ffffff","text-primary":"#111114","tertiary-fixed":"#e2dfff","on-secondary-fixed":"#00201a"},borderRadius:{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},spacing:{"space-lg":"1.5rem","space-xl":"2rem","space-xs":"0.25rem","space-md":"1rem","gutter":"1.5rem","margin":"2rem","space-sm":"0.5rem"},fontFamily:{"label-nav":["Plus Jakarta Sans"],"body-medium":["Inter"],"headline-hero":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"label-pill":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"body-base":["Inter"],"metric-display":["Plus Jakarta Sans"],"caption":["Inter"],"title-sm":["Plus Jakarta Sans"],"headline-hero-mobile":["Plus Jakarta Sans"]},fontSize:{"label-nav":["13px",{"lineHeight":"18px","letterSpacing":"-0.005em","fontWeight":"500"}],"body-medium":["14px",{"lineHeight":"20px","letterSpacing":"0em","fontWeight":"500"}],"headline-hero":["36px",{"lineHeight":"44px","letterSpacing":"-0.03em","fontWeight":"700"}],"headline-lg":["30px",{"lineHeight":"38px","letterSpacing":"-0.025em","fontWeight":"700"}],"label-pill":["12px",{"lineHeight":"14px","letterSpacing":"0.02em","fontWeight":"600"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.02em","fontWeight":"600"}],"body-base":["14px",{"lineHeight":"20px","letterSpacing":"0em","fontWeight":"400"}],"metric-display":["26px",{"lineHeight":"32px","letterSpacing":"-0.02em","fontWeight":"700"}],"caption":["12px",{"lineHeight":"16px","letterSpacing":"0.01em","fontWeight":"400"}],"title-sm":["16px",{"lineHeight":"22px","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-hero-mobile":["28px",{"lineHeight":"34px","letterSpacing":"-0.02em","fontWeight":"700"}]}}}}</script></head><body class="bg-surface font-body-base text-body-base text-on-surface antialiased min-h-screen flex flex-col"><header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between"><div class="flex items-center gap-3"><img alt="Minimalist geometric modern SaaS logo mark for CareerCopilot featuring a mint teal stylized dynamic dual-wing arrow or pilot chevron enclosed in an ultra-clean rounded geometric glyph, high contrast dark navy background with mint teal highlight.. Brand logo. - Primary color: #14151a
+- Font: plusJakartaSans
+- Mode: light
+- Roundness: rounded-md
+" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1XFADY6848Z778hQBDPvzKS7yzV21ZCTpS4FUOpe0U8bfarsdHNe-jOMfxHnGrgoZW0qazr0diP6Mp66u5vC-uOYJ6q4es4ZJAEQNZwk9KqfIi43cj1ydktkrDVgJLcBfp0oOuJxjnZnbnANNeYrnGZzFNob3zmZETPRGv-PP7WT_0N4vlbl6ssRjNAc3z_nG_nc6aoJKGdffBeIVeZKR68bVWBjixj4xIvwcCKYsPByKICYFoJxb0HOpzt"/><span class="font-title-sm text-title-sm text-text-primary tracking-tight">CareerCopilot</span></div><nav class="hidden sm:flex items-center gap-6" data-active-classes="bg-primary-container text-on-primary-container font-label-nav text-label-nav rounded-full px-3 py-1.5"><a class="font-label-nav text-label-nav text-on-surface-variant hover:text-on-surface transition-colors" data-path="overview" href="#">Overview</a><a class="font-label-nav text-label-nav text-on-surface-variant hover:text-on-surface transition-colors" data-path="pricing" href="#">Pricing</a><a class="font-label-nav text-label-nav text-on-surface-variant hover:text-on-surface transition-colors" data-path="help-and-support" href="#">Help &amp; Support</a></nav><div class="flex items-center gap-3"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-16 bg-surface flex-1 flex flex-col"><div class="flex flex-col w-full">
+<!-- Subtle decorative ambient orbs -->
+<div class="relative w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 py-8 sm:py-12">
+<div class="absolute top-10 left-1/4 w-96 h-96 bg-hero-mint/10 rounded-full blur-3xl pointer-events-none -z-10"></div>
+<div class="absolute top-40 right-1/4 w-96 h-96 bg-tertiary-container/5 rounded-full blur-3xl pointer-events-none -z-10"></div>
+<!-- Wizard Main Container -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<!-- Primary Multi-Step Card (Left 8 cols) -->
+<div class="lg:col-span-8 bg-surface-container-lowest rounded-xl shadow-sm p-6 sm:p-10 transition-all duration-300">
+<!-- Header & Micro Progress -->
+<div class="flex flex-col gap-4 mb-8">
+<div class="flex items-center justify-between">
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-surface-container rounded-full">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-label-pill text-label-pill text-on-surface" id="step-indicator">Step 1 of 4 • Personalize Your Copilot</span>
+</div>
+<span class="font-caption text-caption text-text-secondary" id="step-percentage">25% Complete</span>
+</div>
+<!-- Progress Bar -->
+<div class="w-full h-1.5 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-gradient-to-r from-hero-mint to-secondary rounded-full transition-all duration-500 ease-out" id="progress-bar-fill" style="width: 25%;"></div>
+</div>
+<!-- Step Titles -->
+<div class="mt-2">
+<h1 class="font-headline-lg text-headline-lg text-text-primary tracking-tight" id="step-title">What role are you targeting?</h1>
+<p class="font-body-base text-body-base text-text-secondary mt-1" id="step-subtitle">CareerCopilot calibrates your ATS scoring model and keyword analyzer to your target role.</p>
+</div>
+</div>
+<!-- Dynamic Step Containers -->
+<div id="wizard-steps-container">
+<!-- STEP 1: Target Role & Experience Level -->
+<div class="step-view flex flex-col gap-8" id="step-1">
+<!-- Search / Filter input -->
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-outline text-[20px]">search</span>
+<input class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-surface-container-low text-text-primary placeholder:text-text-tertiary text-body-base focus:outline-none focus:bg-surface-container transition-all" placeholder="Search specialized roles (e.g., Staff AI Engineer, Product Ops)..." type="text"/>
+</div>
+<!-- Role Cards Grid -->
+<div class="flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<span class="font-caption text-caption uppercase tracking-wider text-text-secondary font-semibold">Recommended Target Roles</span>
+<span class="font-caption text-caption text-text-tertiary">Select one or more</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="roles-grid">
+<!-- Selected Active Role Card -->
+<div class="role-card cursor-pointer p-4 rounded-xl bg-surface-container-low shadow-sm transition-all duration-200 flex flex-col gap-3 bg-surface-bright shadow-md" data-role="Frontend Developer">
+<div class="flex items-start justify-between">
+<div class="w-10 h-10 rounded-lg bg-surface-dark flex items-center justify-center text-hero-mint">
+<span class="material-symbols-outlined text-[20px]">terminal</span>
+</div>
+<span class="role-badge px-2 py-0.5 rounded-full bg-success-pill-bg text-success-green font-label-pill text-label-pill">Target Set</span>
+</div>
+<div>
+<h3 class="font-title-sm text-title-sm text-text-primary">Frontend Developer</h3>
+<p class="font-caption text-caption text-text-secondary mt-0.5">Focus on modern client frameworks &amp; web performance</p>
+</div>
+<div class="flex flex-wrap gap-1.5 mt-1">
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-caption text-caption">React</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-caption text-caption">TypeScript</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-caption text-caption">Tailwind</span>
+</div>
+</div>
+<!-- Role Card 2 -->
+<div class="role-card cursor-pointer p-4 rounded-xl bg-surface-container-low hover:bg-surface-container transition-all duration-200 flex flex-col gap-3" data-role="Full Stack Developer">
+<div class="flex items-start justify-between">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-text-primary">
+<span class="material-symbols-outlined text-[20px]">layers</span>
+</div>
+<span class="role-badge hidden px-2 py-0.5 rounded-full bg-success-pill-bg text-success-green font-label-pill text-label-pill">Target Set</span>
+</div>
+<div>
+<h3 class="font-title-sm text-title-sm text-text-primary">Full Stack Developer</h3>
+<p class="font-caption text-caption text-text-secondary mt-0.5">End-to-end web architectures, APIs, and data layers</p>
+</div>
+<div class="flex flex-wrap gap-1.5 mt-1">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-caption text-caption">Node.js</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-caption text-caption">Next.js</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-caption text-caption">PostgreSQL</span>
+</div>
+</div>
+<!-- Role Card 3 -->
+<div class="role-card cursor-pointer p-4 rounded-xl bg-surface-container-low hover:bg-surface-container transition-all duration-200 flex flex-col gap-3" data-role="Backend Engineer">
+<div class="flex items-start justify-between">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-text-primary">
+<span class="material-symbols-outlined text-[20px]">dns</span>
+</div>
+<span class="role-badge hidden px-2 py-0.5 rounded-full bg-success-pill-bg text-success-green font-label-pill text-label-pill">Target Set</span>
+</div>
+<div>
+<h3 class="font-title-sm text-title-sm text-text-primary">Backend Engineer (Go/Node)</h3>
+<p class="font-caption text-caption text-text-secondary mt-0.5">High-throughput microservices &amp; cloud scaling</p>
+</div>
+<div class="flex flex-wrap gap-1.5 mt-1">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-caption text-caption">Go</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-caption text-caption">Distributed Systems</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-caption text-caption">gRPC</span>
+</div>
+</div>
+<!-- Role Card 4 -->
+<div class="role-card cursor-pointer p-4 rounded-xl bg-surface-container-low hover:bg-surface-container transition-all duration-200 flex flex-col gap-3" data-role="UI/UX Designer">
+<div class="flex items-start justify-between">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-text-primary">
+<span class="material-symbols-outlined text-[20px]">palette</span>
+</div>
+<span class="role-badge hidden px-2 py-0.5 rounded-full bg-success-pill-bg text-success-green font-label-pill text-label-pill">Target Set</span>
+</div>
+<div>
+<h3 class="font-title-sm text-title-sm text-text-primary">UI/UX Designer</h3>
+<p class="font-caption text-caption text-text-secondary mt-0.5">Design systems, Figma tokens, and user research</p>
+</div>
+<div class="flex flex-wrap gap-1.5 mt-1">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-caption text-caption">Figma</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-caption text-caption">Design Systems</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-caption text-caption">Prototyping</span>
+</div>
+</div>
+<!-- Role Card 5 -->
+<div class="role-card cursor-pointer p-4 rounded-xl bg-surface-container-low hover:bg-surface-container transition-all duration-200 flex flex-col gap-3" data-role="Data Analyst">
+<div class="flex items-start justify-between">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-text-primary">
+<span class="material-symbols-outlined text-[20px]">query_stats</span>
+</div>
+<span class="role-badge hidden px-2 py-0.5 rounded-full bg-success-pill-bg text-success-green font-label-pill text-label-pill">Target Set</span>
+</div>
+<div>
+<h3 class="font-title-sm text-title-sm text-text-primary">Data Analyst</h3>
+<p class="font-caption text-caption text-text-secondary mt-0.5">Statistical inference, Tableau dashboards, and SQL modeling</p>
+</div>
+<div class="flex flex-wrap gap-1.5 mt-1">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-caption text-caption">SQL</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-caption text-caption">Python</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-caption text-caption">PowerBI</span>
+</div>
+</div>
+<!-- Role Card 6 -->
+<div class="role-card cursor-pointer p-4 rounded-xl bg-surface-container-low hover:bg-surface-container transition-all duration-200 flex flex-col gap-3" data-role="Product Manager">
+<div class="flex items-start justify-between">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-text-primary">
+<span class="material-symbols-outlined text-[20px]">hub</span>
+</div>
+<span class="role-badge hidden px-2 py-0.5 rounded-full bg-success-pill-bg text-success-green font-label-pill text-label-pill">Target Set</span>
+</div>
+<div>
+<h3 class="font-title-sm text-title-sm text-text-primary">Product Manager</h3>
+<p class="font-caption text-caption text-text-secondary mt-0.5">Roadmap execution, cross-functional sprints, PRDs</p>
+</div>
+<div class="flex flex-wrap gap-1.5 mt-1">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-caption text-caption">Agile</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-caption text-caption">Product Strategy</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-caption text-caption">Metrics</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Experience Level Pills -->
+<div class="flex flex-col gap-3 pt-2">
+<span class="font-caption text-caption uppercase tracking-wider text-text-secondary font-semibold">Your Experience Level</span>
+<div class="flex flex-wrap gap-2 p-1.5 bg-surface-container-low rounded-xl" id="exp-pill-container">
+<button class="exp-pill px-4 py-2 rounded-full font-label-pill text-label-pill text-text-secondary hover:text-text-primary transition-all" type="button">Student / Intern</button>
+<button class="exp-pill px-4 py-2 rounded-full font-label-pill text-label-pill text-text-secondary hover:text-text-primary transition-all" type="button">Fresher (0–1 yrs)</button>
+<button class="exp-pill px-4 py-2 rounded-full font-label-pill text-label-pill bg-surface-dark text-on-primary shadow-sm transition-all active-pill" type="button">1–2 years</button>
+<button class="exp-pill px-4 py-2 rounded-full font-label-pill text-label-pill text-text-secondary hover:text-text-primary transition-all" type="button">3–5 years</button>
+<button class="exp-pill px-4 py-2 rounded-full font-label-pill text-label-pill text-text-secondary hover:text-text-primary transition-all" type="button">5+ years</button>
+</div>
+</div>
+</div>
+<!-- STEP 2: Fast Resume Upload Dropzone (Hidden by default or toggled) -->
+<div class="step-view hidden flex flex-col gap-6" id="step-2">
+<div class="bg-surface-container-low p-8 rounded-xl flex flex-col items-center text-center relative group cursor-pointer hover:bg-surface-container transition-all">
+<div class="w-16 h-16 rounded-full bg-hero-mint/20 flex items-center justify-center text-secondary mb-4 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[32px]">cloud_upload</span>
+</div>
+<h3 class="font-title-sm text-title-sm text-text-primary">Drag and drop your current resume (PDF or DOCX)</h3>
+<p class="font-body-base text-body-base text-text-secondary mt-1 max-w-sm">We parse tech stacks, career chronologies, and structural bullet points automatically.</p>
+<div class="mt-5 flex items-center gap-3">
+<button class="px-5 py-2 rounded-full bg-surface-dark text-on-primary font-label-pill text-label-pill hover:bg-surface-dark/90 shadow-sm transition-all" type="button">Browse files</button>
+<span class="font-caption text-caption text-text-tertiary">Max file size: 10MB</span>
+</div>
+</div>
+<!-- Uploaded State Preview Chip -->
+<div class="p-4 rounded-xl bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-surface-dark flex items-center justify-center text-hero-mint">
+<span class="material-symbols-outlined text-[20px]">description</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<span class="font-title-sm text-title-sm text-text-primary">Alex_Morgan_Resume_2026.pdf</span>
+<span class="w-1.5 h-1.5 rounded-full bg-outline-variant"></span>
+<span class="font-caption text-caption text-text-secondary">1.2 MB</span>
+</div>
+<div class="flex items-center gap-1.5 text-success-green font-caption text-caption mt-0.5">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+<span>Ready for ATS benchmark analysis</span>
+</div>
+</div>
+</div>
+<button class="text-text-tertiary hover:text-error transition-colors p-1" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+<!-- Privacy & Security Tag -->
+<div class="flex items-center gap-2.5 px-4 py-3 rounded-lg bg-surface-container-high/40 text-text-secondary">
+<span class="material-symbols-outlined text-[18px] text-secondary">verified_user</span>
+<span class="font-caption text-caption">Encrypted &amp; strictly private. Analyzed only for your eyes. No data sharing with 3rd parties.</span>
+</div>
+</div>
+<!-- STEP 3: Career Goals Selection -->
+<div class="step-view hidden flex flex-col gap-6" id="step-3">
+<span class="font-caption text-caption uppercase tracking-wider text-text-secondary font-semibold">Select your top milestones for the next 6-12 months</span>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4" id="goals-container">
+<!-- Goal 1 -->
+<div class="goal-card cursor-pointer p-5 rounded-xl bg-surface-container-low hover:bg-surface-container transition-all flex items-start gap-4">
+<div class="checkbox-indicator w-5 h-5 mt-0.5 rounded-md bg-surface-dark text-on-primary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</div>
+<div>
+<h4 class="font-title-sm text-title-sm text-text-primary">Land role at high-growth tech startup</h4>
+<p class="font-caption text-caption text-text-secondary mt-1">Focus on Series A-C innovators with rapid equity &amp; velocity</p>
+</div>
+</div>
+<!-- Goal 2 -->
+<div class="goal-card cursor-pointer p-5 rounded-xl bg-surface-container-low hover:bg-surface-container transition-all flex items-start gap-4">
+<div class="checkbox-indicator w-5 h-5 mt-0.5 rounded-md bg-surface-dark text-on-primary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</div>
+<div>
+<h4 class="font-title-sm text-title-sm text-text-primary">Break into Tier-1 product company</h4>
+<p class="font-caption text-caption text-text-secondary mt-1">Deep preparation for system design, leetcode, and behavioral rounds</p>
+</div>
+</div>
+<!-- Goal 3 -->
+<div class="goal-card cursor-pointer p-5 rounded-xl bg-surface-container-low hover:bg-surface-container transition-all flex items-start gap-4">
+<div class="checkbox-indicator w-5 h-5 mt-0.5 rounded-md bg-surface-container flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[14px] opacity-0">check</span>
+</div>
+<div>
+<h4 class="font-title-sm text-title-sm text-text-primary">Remote international role</h4>
+<p class="font-caption text-caption text-text-secondary mt-1">Target US/EU remote compensation packages and asynchronous cultures</p>
+</div>
+</div>
+<!-- Goal 4 -->
+<div class="goal-card cursor-pointer p-5 rounded-xl bg-surface-container-low hover:bg-surface-container transition-all flex items-start gap-4">
+<div class="checkbox-indicator w-5 h-5 mt-0.5 rounded-md bg-surface-container flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[14px] opacity-0">check</span>
+</div>
+<div>
+<h4 class="font-title-sm text-title-sm text-text-primary">Salary negotiation &amp; level bump</h4>
+<p class="font-caption text-caption text-text-secondary mt-1">Leverage multiple concurrent offers with real-time compensation intelligence</p>
+</div>
+</div>
+</div>
+</div>
+<!-- STEP 4: Review & Final Calibration -->
+<div class="step-view hidden flex flex-col gap-6" id="step-4">
+<div class="p-6 rounded-xl bg-surface-container-low flex flex-col gap-4">
+<div class="flex items-center justify-between pb-4">
+<div>
+<span class="font-caption text-caption text-text-secondary uppercase tracking-wider font-semibold">Configured Archetype</span>
+<h4 class="font-headline-md text-headline-md text-text-primary mt-0.5">Mid Frontend Engineer (1–2 yrs)</h4>
+</div>
+<span class="px-3 py-1 rounded-full bg-success-pill-bg text-success-green font-label-pill text-label-pill">94% Confidence</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+<div class="p-3.5 rounded-lg bg-surface-container-lowest">
+<span class="font-caption text-caption text-text-secondary block">ATS Baseline</span>
+<span class="font-metric-display text-metric-display text-text-primary">82 / 100</span>
+<span class="font-caption text-caption text-success-green flex items-center gap-0.5 mt-1">
+<span class="material-symbols-outlined text-[14px]">trending_up</span> Above average
+                  </span>
+</div>
+<div class="p-3.5 rounded-lg bg-surface-container-lowest">
+<span class="font-caption text-caption text-text-secondary block">Active Target Matches</span>
+<span class="font-metric-display text-metric-display text-text-primary">48 Roles</span>
+<span class="font-caption text-caption text-text-secondary mt-1 block">San Francisco &amp; Remote</span>
+</div>
+<div class="p-3.5 rounded-lg bg-surface-container-lowest">
+<span class="font-caption text-caption text-text-secondary block">Median Compensation</span>
+<span class="font-metric-display text-metric-display text-text-primary">$138k</span>
+<span class="font-caption text-caption text-text-secondary mt-1 block">Base + Stock Est.</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Wizard Navigation Footer -->
+<div class="mt-10 pt-6 flex items-center justify-between">
+<button class="font-label-nav text-label-nav text-text-secondary hover:text-text-primary transition-colors" id="btn-skip" type="button">
+            Skip for now
+          </button>
+<div class="flex items-center gap-3">
+<button class="hidden px-5 py-2.5 rounded-full bg-surface-container text-text-primary font-label-pill text-label-pill hover:bg-surface-container-high transition-all" id="btn-prev" type="button">
+              Back
+            </button>
+<button class="px-7 py-2.5 rounded-full bg-surface-dark text-on-primary font-label-pill text-label-pill hover:bg-surface-dark/90 shadow-md transition-all flex items-center gap-2 group" id="btn-next" type="button">
+<span id="btn-next-label">Continue to Step 2</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-0.5 transition-transform">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Right Column: Live Copilot Preview & Intelligence Pod (4 cols) -->
+<div class="lg:col-span-4 flex flex-col gap-6">
+<!-- Live Calibration Monitor Bento Pod -->
+<div class="bg-surface-dark text-on-primary rounded-xl p-6 shadow-sm relative overflow-hidden flex flex-col gap-6">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-hero-mint animate-pulse"></span>
+<span class="font-label-pill text-label-pill text-hero-mint uppercase tracking-wider">Live Calibrator</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-primary-container text-on-primary-container font-caption text-caption">AI v2.4</span>
+</div>
+<div>
+<div class="flex items-baseline gap-2">
+<span class="font-headline-hero text-headline-hero text-on-primary font-bold">48</span>
+<span class="font-title-sm text-title-sm text-text-secondary font-normal">job matches indexed</span>
+</div>
+<p class="font-caption text-caption text-text-secondary mt-1">Refining market feeds across tech hubs matching your stack &amp; seniority.</p>
+</div>
+<!-- Micro Sparkline SVG Chart -->
+<div class="w-full bg-primary-container p-4 rounded-xl flex flex-col gap-2">
+<div class="flex items-center justify-between text-caption font-caption text-text-secondary">
+<span>Match Accuracy Curve</span>
+<span class="text-hero-mint font-semibold">+18.4%</span>
+</div>
+<div class="w-full h-14 flex items-end">
+<svg class="w-full h-12 overflow-visible" fill="none" viewbox="0 0 200 40">
+<path d="M0 35 C 30 35, 40 25, 70 28 C 100 32, 120 15, 150 18 C 170 20, 185 8, 200 4" fill="none" stroke="#7CF0D6" stroke-linecap="round" stroke-width="2.5"></path>
+<path d="M0 35 C 30 35, 40 25, 70 28 C 100 32, 120 15, 150 18 C 170 20, 185 8, 200 4 L 200 40 L 0 40 Z" fill="url(#sparkline-grad)" opacity="0.15"></path>
+<defs>
+<lineargradient id="sparkline-grad" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#7CF0D6"></stop>
+<stop offset="100%" stop-color="#7CF0D6" stop-opacity="0"></stop>
+</lineargradient>
+</defs>
+</svg>
+</div>
+</div>
+<!-- Real-Time Matched Skills Stack -->
+<div class="flex flex-col gap-2.5">
+<span class="font-caption text-caption text-text-secondary font-medium">Auto-Extracted Core Competencies</span>
+<div class="flex flex-wrap gap-1.5">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-primary-container text-hero-mint font-label-pill text-label-pill">
+<span class="material-symbols-outlined text-[14px]">check</span> TypeScript
+              </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-primary-container text-hero-mint font-label-pill text-label-pill">
+<span class="material-symbols-outlined text-[14px]">check</span> React 19
+              </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-primary-container text-hero-mint font-label-pill text-label-pill">
+<span class="material-symbols-outlined text-[14px]">check</span> Next.js SSR
+              </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-primary-container text-warning-amber font-label-pill text-label-pill">
+<span class="material-symbols-outlined text-[14px]">add</span> GraphQL (+12% score)
+              </span>
+</div>
+</div>
+</div>
+<!-- AI Insight Pod -->
+<div class="rounded-xl p-6 bg-gradient-to-br from-hero-mint via-secondary-fixed to-on-tertiary-container text-on-primary flex flex-col gap-4 shadow-sm relative overflow-hidden">
+<div class="w-8 h-8 rounded-full bg-surface-dark/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">auto_awesome</span>
+</div>
+<div>
+<h4 class="font-title-sm text-title-sm font-bold text-surface-dark">Instant Tailoring Engine</h4>
+<p class="font-caption text-caption text-surface-dark/80 mt-1">Completing your onboarding unlocks our 1-click tailored resume adaptation for every role you save.</p>
+</div>
+<div class="flex items-center gap-2 pt-2">
+<div class="flex -space-x-2 overflow-hidden">
+<img class="inline-block h-6 w-6 rounded-full ring-2 ring-surface-light object-cover" data-alt="Close up modern professional studio portrait of a female software engineer smiling with clean studio lighting and soft neutral background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAA1H4xdq3ptpGlgR-AQnqprrZp5MOhM3HnCCr-0sjtdjFry_OG8tnUMGdbuBKeHbHo2Lg8ELeT9kfKHqomq-0Ugb1wyC0zWkC-rxW5jNeqZCFqQb5wstCF8GSLMnDeapgK6Ke2khspaKH_s-SVvOanfhwASlFGRn1BCniN4zwqvloecCQqIyuiqU5Tz9HJgjH4A7Utfurh9XegqvOETMy0cFC89bfkA4mdMpKLFgbJCJ-QKlIuyWlbg"/>
+<img class="inline-block h-6 w-6 rounded-full ring-2 ring-surface-light object-cover" data-alt="Studio portrait of a young male tech worker in casual minimal apparel with focused confident expression." src="https://lh3.googleusercontent.com/aida-public/AB6AXuABV9Ka2F8Ake2PPJEn-s9cpwX-bQVvTZ5xMeirlXfkSfW-sRntAcPiCoSpvV5djJmj8ChuNMFlts6G7LMEUPhdGxtU98n4pg4Ol51I71P78tbo5c-e7Bi1uoPLO9Zfg4mUwwQ9EP7ZpaWaua5--q8sjn-ex-JdNqvooL2PJMWErCNgh_fJDymY65oqO5ctRaLNGJI3syaCPq5oNZWN5rnBbhK5Dlwi7C_ytWKr1miGhDEHKqZHTkMUog"/>
+<img class="inline-block h-6 w-6 rounded-full ring-2 ring-surface-light object-cover" data-alt="Portrait of an experienced woman engineering director in bright modern workspace with natural soft bokeh." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSWHLYRoVhUHJ1KdEKooi9puR0zwSwQqJScDvUxD_mVfSexjq9EZq428qOsTNZf6cZCJzQxN1GjtgQaDlUxx88JabD20WMmM9tUxHWvso46emqojwUH7nI9LvzzvLc2_6U4cegbqMEOifzkGD-GHDRpsCFhcbSjl4tIHi5vPUw7UvRf9glNX6lMU0mEd8pe3zH0q9ikNIsvXxyuQTqTqK8ku3kE237gg0QmJBZLUAdLWADtTVoGOHA2A"/>
+</div>
+<span class="font-caption text-caption text-surface-dark font-medium">Used by 12,400+ engineers</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive State Controller Script -->
+<script>
+    (function() {
+      let currentStep = 1;
+      const totalSteps = 4;
+
+      const titles = [
+        "What role are you targeting?",
+        "Import your credentials",
+        "What are your career goals?",
+        "Review & Copilot calibration"
+      ];
+
+      const subtitles = [
+        "CareerCopilot calibrates your ATS scoring model and keyword analyzer to your target role.",
+        "Drop your resume to prefill your skills inventory, chronology, and impact statistics.",
+        "Pick key career outcomes to train recommendations and personalized application tactics.",
+        "Here is how your copilot engine is tuned based on your inputs."
+      ];
+
+      const btnNext = document.getElementById('btn-next');
+      const btnNextLabel = document.getElementById('btn-next-label');
+      const btnPrev = document.getElementById('btn-prev');
+      const btnSkip = document.getElementById('btn-skip');
+      const stepIndicator = document.getElementById('step-indicator');
+      const stepPercentage = document.getElementById('step-percentage');
+      const progressBar = document.getElementById('progress-bar-fill');
+      const stepTitle = document.getElementById('step-title');
+      const stepSubtitle = document.getElementById('step-subtitle');
+
+      function updateView() {
+        for (let i = 1; i <= totalSteps; i++) {
+          const stepEl = document.getElementById(`step-${i}`);
+          if (stepEl) {
+            if (i === currentStep) {
+              stepEl.classList.remove('hidden');
+            } else {
+              stepEl.classList.add('hidden');
+            }
+          }
+        }
+
+        // Updates
+        stepIndicator.textContent = `Step ${currentStep} of ${totalSteps} • Personalize Your Copilot`;
+        const pct = Math.round((currentStep / totalSteps) * 100);
+        stepPercentage.textContent = `${pct}% Complete`;
+        progressBar.style.width = `${pct}%`;
+
+        stepTitle.textContent = titles[currentStep - 1];
+        stepSubtitle.textContent = subtitles[currentStep - 1];
+
+        // Back button visibility
+        if (currentStep > 1) {
+          btnPrev.classList.remove('hidden');
+        } else {
+          btnPrev.classList.add('hidden');
+        }
+
+        // CTA Label
+        if (currentStep === totalSteps) {
+          btnNextLabel.textContent = "Complete Setup & Go to Dashboard";
+        } else {
+          btnNextLabel.textContent = `Continue to Step ${currentStep + 1}`;
+        }
+      }
+
+      btnNext.addEventListener('click', () => {
+        if (currentStep < totalSteps) {
+          currentStep++;
+          updateView();
+        } else {
+          // Dashboard redirect trigger simulation
+          btnNext.innerHTML = `<span class="material-symbols-outlined text-[18px] animate-spin">progress_activity</span> Redirecting to Dashboard...`;
+          setTimeout(() => {
+            window.location.href = '#';
+          }, 600);
+        }
+      });
+
+      btnPrev.addEventListener('click', () => {
+        if (currentStep > 1) {
+          currentStep--;
+          updateView();
+        }
+      });
+
+      btnSkip.addEventListener('click', () => {
+        if (currentStep < totalSteps) {
+          currentStep++;
+          updateView();
+        }
+      });
+
+      // Role selection micro-interaction
+      const roleCards = document.querySelectorAll('.role-card');
+      roleCards.forEach(card => {
+        card.addEventListener('click', () => {
+          roleCards.forEach(c => {
+            c.classList.remove('bg-surface-bright', 'shadow-md');
+            c.classList.add('bg-surface-container-low');
+            const b = c.querySelector('.role-badge');
+            if (b) b.classList.add('hidden');
+          });
+          card.classList.remove('bg-surface-container-low');
+          card.classList.add('bg-surface-bright', 'shadow-md');
+          const badge = card.querySelector('.role-badge');
+          if (badge) badge.classList.remove('hidden');
+        });
+      });
+
+      // Exp pill micro-interaction
+      const expPills = document.querySelectorAll('.exp-pill');
+      expPills.forEach(pill => {
+        pill.addEventListener('click', () => {
+          expPills.forEach(p => {
+            p.classList.remove('bg-surface-dark', 'text-on-primary', 'shadow-sm');
+            p.classList.add('text-text-secondary');
+          });
+          pill.classList.remove('text-text-secondary');
+          pill.classList.add('bg-surface-dark', 'text-on-primary', 'shadow-sm');
+        });
+      });
+
+      // Goals multi-toggle micro-interaction
+      const goalCards = document.querySelectorAll('.goal-card');
+      goalCards.forEach(card => {
+        card.addEventListener('click', () => {
+          const indicator = card.querySelector('.checkbox-indicator');
+          const icon = indicator.querySelector('.material-symbols-outlined');
+          const isChecked = !icon.classList.contains('opacity-0');
+
+          if (isChecked) {
+            indicator.classList.remove('bg-surface-dark', 'text-on-primary');
+            indicator.classList.add('bg-surface-container');
+            icon.classList.add('opacity-0');
+          } else {
+            indicator.classList.remove('bg-surface-container');
+            indicator.classList.add('bg-surface-dark', 'text-on-primary');
+            icon.classList.remove('opacity-0');
+          }
+        });
+      });
+
+    })();
+  </script>
+</div></main><footer class="w-full bg-surface-container-low py-8"><div class="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col sm:flex-row items-center justify-between gap-4"><div class="flex items-center gap-2"><span class="font-caption text-caption text-text-secondary">© 2025 CareerCopilot Inc. Precise career navigation.</span></div><div class="flex items-center gap-6"><a class="font-caption text-caption text-text-secondary hover:text-on-surface transition-colors" href="#">Privacy Policy</a><a class="font-caption text-caption text-text-secondary hover:text-on-surface transition-colors" href="#">Terms of Service</a><a class="font-caption text-caption text-text-secondary hover:text-on-surface transition-colors" href="#">System Status</a></div></div></footer></body></html>
