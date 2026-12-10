@@ -6,12 +6,7 @@ const User = require('../models/User');
 const Generation = require('../models/Generation');
 const { parseResumeText } = require('./resumeParser');
 const { analyzeResumeWithAI } = require('./ai/aiClient');
-
-// Ensure uploads directory exists
-const uploadDir = path.join(__dirname, '..', 'uploads', 'resumes');
-if (!fs.existsSync(uploadDir)) {
-  fs.mkdirSync(uploadDir, { recursive: true });
-}
+const { getResumeUploadDir, ensureResumeUploadDir } = require('../utils/uploadPath');
 
 /**
  * Get all resumes for a user with authorization check
@@ -94,6 +89,7 @@ const createResume = async (userId, { name, fileUrl, fileData, fileName, parsedD
       throw typeError;
     }
 
+    const uploadDir = ensureResumeUploadDir();
     const filename = `resume_${userId}_${Date.now()}.pdf`;
     const filePath = path.join(uploadDir, filename);
 
@@ -262,7 +258,7 @@ const deleteResume = async (userId, resumeId) => {
   // Remove local file if exists in uploads
   if (resume.fileUrl && resume.fileUrl.startsWith('/uploads/resumes/')) {
     const filename = path.basename(resume.fileUrl);
-    const fullPath = path.join(uploadDir, filename);
+    const fullPath = path.join(getResumeUploadDir(), filename);
     if (fs.existsSync(fullPath)) {
       try {
         fs.unlinkSync(fullPath);

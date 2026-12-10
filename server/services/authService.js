@@ -1,5 +1,6 @@
 const fs = require('fs');
 const path = require('path');
+const { getResumeUploadDir } = require('../utils/uploadPath');
 const bcrypt = require('bcryptjs');
 const jwt = require('jsonwebtoken');
 const crypto = require('crypto');
@@ -677,7 +678,7 @@ const deleteAccount = async (userId) => {
   for (const r of resumes) {
     if (r.fileUrl && r.fileUrl.startsWith('/uploads/resumes/')) {
       const filename = path.basename(r.fileUrl);
-      const filePath = path.join(__dirname, '..', 'uploads', 'resumes', filename);
+      const filePath = path.join(getResumeUploadDir(), filename);
       if (fs.existsSync(filePath)) {
         try {
           fs.unlinkSync(filePath);

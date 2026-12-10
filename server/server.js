@@ -7,19 +7,23 @@ require('dotenv').config();
 
 const fs = require('fs');
 const path = require('path');
+const mongoose = require('mongoose');
 const connectDB = require('./config/db');
 const authRoutes = require('./routes/authRoutes');
 const errorHandler = require('./middleware/errorMiddleware');
 const { successResponse } = require('./utils/apiResponse');
+const { getUploadsRoot } = require('./utils/uploadPath');
 
 const app = express();
 
-if (process.env.NODE_ENV === 'production') {
+if (process.env.NODE_ENV === 'production' || process.env.VERCEL) {
   app.set('trust proxy', 1);
 }
 
-// Connect to Database
-connectDB();
+// Connect eagerly in standalone server mode; serverless mode connects lazily per request
+if (!process.env.VERCEL) {
+  connectDB();
+}
 
 // Security & Utility Middleware
 app.use(
@@ -40,10 +44,20 @@ app.use(
   })
 );
 
-const configuredOrigins = (process.env.CLIENT_URL || 'http://localhost:5173')
-  .split(',')
-  .map((origin) => origin.trim().replace(/\/+$/, ''))
-  .filter(Boolean);
+const vercelOrigins = [
+  process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : '',
+  process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : ''
+].filter(Boolean);
+
+const configuredOrigins = Array.from(
+  new Set([
+    ...(process.env.CLIENT_URL || 'http://localhost:5173')
+      .split(',')
+      .map((origin) => origin.trim().replace(/\/+$/, ''))
+      .filter(Boolean),
+    ...vercelOrigins
+  ])
+);
 
 const allowedOrigins =
   process.env.NODE_ENV === 'production'
@@ -77,7 +91,7 @@ app.use(sanitizeInput);
 // Serve static uploaded files safely
 app.use(
   '/uploads',
-  express.static(path.join(__dirname, 'uploads'), {
+  express.static(getUploadsRoot(), {
     dotfiles: 'ignore',
     etag: true,
     extensions: ['pdf'],
@@ -100,12 +114,32 @@ const apiLimiter = rateLimit({
 app.use('/api', apiLimiter);
 
 // Health check endpoint
-app.get('/api/health', (req, res) => {
+app.get('/api/health', async (req, res) => {
+  let database = mongoose.connection.readyState === 1 ? 'connected' : 'disconnected';
+  if (database !== 'connected') {
+    try {
+      await connectDB();
+      database = mongoose.connection.readyState === 1 ? 'connected' : 'disconnected';
+    } catch (err) {
+      database = `error: ${err.message}`;
+    }
+  }
   return successResponse(res, {
     status: 'healthy',
+    database,
     timestamp: new Date().toISOString(),
     service: 'CareerCopilot API'
   });
+});
+
+// Ensure MongoDB connection is ready before API route handlers (serverless-safe)
+app.use('/api', async (req, res, next) => {
+  try {
+    await connectDB();
+    next();
+  } catch (err) {
+    next(err);
+  }
 });
 
 // API Routes
@@ -127,10 +161,11 @@ app.use('/api', (req, res) => {
   });
 });
 
-// Serve built React client in single-service production deployments
+// Serve built React client in single-service non-Vercel deployments
 const clientDistPath = path.join(__dirname, '..', 'client', 'dist');
 const clientIndexHtml = path.join(clientDistPath, 'index.html');
 if (
+  !process.env.VERCEL &&
   process.env.NODE_ENV === 'production' &&
   process.env.SERVE_CLIENT !== 'false' &&
   fs.existsSync(clientIndexHtml)
@@ -144,9 +179,11 @@ if (
 // Centralized Error Middleware
 app.use(errorHandler);
 
-const PORT = process.env.PORT || 5000;
-const server = app.listen(PORT, () => {
-  console.log(`Server running in ${process.env.NODE_ENV || 'development'} mode on port ${PORT}`);
-});
+if (!process.env.VERCEL) {
+  const PORT = process.env.PORT || 5000;
+  app.listen(PORT, () => {
+    console.log(`Server running in ${process.env.NODE_ENV || 'development'} mode on port ${PORT}`);
+  });
+}
 
-module.exports = server;
+module.exports = app;

@@ -121,7 +121,12 @@ const sendOtpEmail = async ({ to, name, otp }) => {
 const sendPasswordResetEmail = async ({ to, name, resetToken, clientUrl }) => {
   const mailer = getTransporter();
   const from = process.env.EMAIL_FROM || '"CareerCopilot" <no-reply@careercopilot.com>';
-  const baseUrl = clientUrl || process.env.CLIENT_URL || 'http://localhost:5173';
+  const vercelOrigin = process.env.VERCEL_PROJECT_PRODUCTION_URL
+    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+    : process.env.VERCEL_URL
+      ? `https://${process.env.VERCEL_URL}`
+      : '';
+  const baseUrl = (clientUrl || process.env.CLIENT_URL || vercelOrigin || 'http://localhost:5173').replace(/\/+$/, '');
   const resetLink = `${baseUrl}/reset-password?token=${resetToken}`;
 
   const subject = 'Reset Your CareerCopilot Password';
